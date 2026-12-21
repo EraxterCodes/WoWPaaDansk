@@ -14,6 +14,10 @@ The game client must run in English. Hold Alt before you point at something to r
 - **Something still in English:** what it is and where you saw it. A screenshot helps.
 - **A bug:** what you did, what happened, and what *Vis status* on the settings page shows.
 
+**Share what your addon has found.** While you play, the addon notes the abilities, items and quests that
+are still in English. That list is the best help you can give, also if you never translate a word yourself,
+because nobody can play every class and every quest. See [Sharing your list](#sharing-your-list).
+
 **Pull requests are welcome too**, from one funny spell name to a whole dungeon of items. See
 [Adding translations](#adding-translations).
 
@@ -59,6 +63,17 @@ Danish one, and see how much is translated.
 
 There are no other commands. New options go on the settings page.
 
+## Sharing your list
+
+1. Play as usual, then type `/reload` or log out. That writes the file.
+2. Find `WoWPaaDansk.lua` in the game's folder, in `WTF\Account\<account>\SavedVariables`.
+3. Rename a copy to `WoWPaaDansk.txt`, because GitHub does not take `.lua` files.
+4. [Open an issue](https://github.com/EraxterCodes/WoWPaaDansk/issues/new?title=Missing%20translations) and drag the file into it.
+
+The file holds your settings for the addon and the English names and texts of abilities, items and quests.
+Your character's name is taken out of the quest texts. Share only the file, not its path: the folder is
+named after your account. The addon never sends anything by itself.
+
 ## Adding translations
 
 Everything is in the `Data` folder:
@@ -98,6 +113,8 @@ To find texts that need translating, just play. The addon notes your untranslate
 quests in `WTF\Account\<account>\SavedVariables\WoWPaaDansk.lua`, under `missing`. The file is written
 at `/reload` and logout, and nothing leaves your computer. The settings page has a button that adds the
 descriptions of all classes' abilities and talents.
+
+Making a pull request? Please [share your list](#sharing-your-list) as well, so the rest can be translated too.
 
 Check your change with `pip install lupa` and `python tests/test.py`.
 
