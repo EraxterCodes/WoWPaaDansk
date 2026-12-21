@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.0
+
+- Danish descriptions for the abilities and talents of all nine classes.
+- Texts with "1 hour" in them and texts with coloured lines, such as "Requires Cat Form", are translated too.
+
 ## 0.4.0
 
 - Danish names for named gear from the dungeons, Molten Core, Onyxia, Blackwing Lair and world drops.

@@ -145,3 +145,9 @@ ns.AddUI({
     ["Copy to Clipboard"] = "Kopiér til udklipsholderen", ["Post in Chat"] = "Vis i chatten",
     ["Show Ranks"] = "Vis rang",
 })
+
+-- Weapon headings in the talents Hack and Slash and Weaponmaster
+ns.AddUI({
+    ["Axe/Sword"] = "Økse/Sværd", ["Dagger/Fist"] = "Dolk/Knovåben", ["Axe/Polearm"] = "Økse/Stangvåben",
+    ["Mace/Staff"] = "Kølle/Stav",
+})

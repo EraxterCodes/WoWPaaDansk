@@ -24,7 +24,7 @@ ns.AddSpells({
 
 -- Talents
 ns.AddSpells({
-    ["Genesis"] = "Skabelse", ["Moonglow"] = "Måneskær", ["Nature's Majesty"] = "Naturens Majestæt",
+    ["Genesis"] = "Skabelse", ["Omen of Clarity"] = "Klarsynets Varsel", ["Moon and Stars"] = "Måne og Stjerner", ["Starlight Wrath"] = "Stjernelysets Vrede", ["Moonglow"] = "Måneskær", ["Nature's Majesty"] = "Naturens Majestæt",
     ["Nature's Reach"] = "Naturens Rækkevidde", ["Nature's Splendor"] = "Naturens Pragt",
     ["Overgrowth"] = "Tilgroet", ["Nature's Grace"] = "Naturens Ynde", ["Eclipse"] = "Formørkelse",
     ["Moonfury"] = "Måneraseri", ["Furor"] = "Furore", ["Feral Swiftness"] = "Rovdyrets Fart",
