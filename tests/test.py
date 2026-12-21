@@ -89,8 +89,9 @@ dups=0
 import glob
 read=lambda f:open(A+'Data/'+f,encoding='utf8').read()
 SP=''.join(open(f,encoding='utf8').read() for f in sorted(glob.glob(A+'Data/Spells/*.lua')))
+DE=''.join(open(f,encoding='utf8').read() for f in sorted(glob.glob(A+'Data/Descriptions/*.lua')))
 for f in ('Spells','Items','UI','Text'):
-    ks=re.findall(r'\["((?:[^"\\]|\\.)*)"\] = "((?:[^"\\]|\\.)*)"',SP if f=='Spells' else ''.join(map(read,('Items.lua','Sets.lua','Gear.lua'))) if f=='Items' else read(f+'.lua'))
+    ks=re.findall(r'\["((?:[^"\\]|\\.)*)"\] = "((?:[^"\\]|\\.)*)"',SP if f=='Spells' else ''.join(map(read,('Items.lua','Sets.lua','Gear.lua'))) if f=='Items' else read(f+'.lua')+(DE if f=='Text' else ''))
     d={}
     for k,v in ks:
         if k in d and d[k]!=v: print('DUP',f,k,d[k],v); bad+=1
@@ -126,6 +127,9 @@ for en,da in {
 eq('item',T("|cff1eff00Pattern: Tough Scorpid Boots|r",'item'),"|cff1eff00Mønster: Seje Skorpionstøvler|r")
 eq('set',T("Beaststalker Armor (3/8)"),"Bæstjægerens Rustning (3/8)")
 eq('set piece',T("|cffa335eeHelm of Might|r",'item'),"|cffa335eeMagtens Hjelm|r")
+eq('hour',T("Increases the target's Intellect by 31 for 1 |4hour:hrs;."),"Øger målets intellekt med 31 i 1 t.")
+eq('hours',T("Increases the target's Intellect by 31 for 2 |4hour:hrs;."),T("Increases the target's Intellect by 31 for 2 hrs."))
+eq('big C',T("|CFFFF2020Requires Cat Form, Bear Form|R\r\nMust be stealthed."),"|cFFFF2020Kræver Katteham, Bjørneham|r\nDu skal snige dig.")
 eq('suffix',T("Siege Bow of the Eagle",'item'),"Ørnens Belejringsbue")
 eq('improved',T("Improved Arcane Shot",'spell'),"Forbedret Mystisk Skud")
 eq('secret',ns.Translate(g.SECRET,'line'),None)

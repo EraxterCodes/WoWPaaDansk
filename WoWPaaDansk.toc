@@ -23,6 +23,16 @@ Data\Spells\Shaman.lua
 Data\Spells\Mage.lua
 Data\Spells\Warlock.lua
 Data\Spells\Druid.lua
+Data\Descriptions\Shared.lua
+Data\Descriptions\Warrior.lua
+Data\Descriptions\Paladin.lua
+Data\Descriptions\Hunter.lua
+Data\Descriptions\Rogue.lua
+Data\Descriptions\Priest.lua
+Data\Descriptions\Shaman.lua
+Data\Descriptions\Mage.lua
+Data\Descriptions\Warlock.lua
+Data\Descriptions\Druid.lua
 Data\Items.lua
 Data\Sets.lua
 Data\Gear.lua

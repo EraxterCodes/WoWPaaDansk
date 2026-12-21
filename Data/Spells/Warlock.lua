@@ -50,3 +50,12 @@ ns.AddSpells({
     ["Pyroclasm"] = "Pyroklasme", ["Bane of Havoc"] = "Ødelæggelsens Plage",
     ["Fire and Brimstone"] = "Ild og Svovl", ["Shadow and Flame"] = "Skygge og Flamme",
 })
+
+-- What the demons can do
+ns.AddSpells({
+    ["Firebolt"] = "Ildlyn", ["Fire Shield"] = "Ildskjold", ["Lash of Pain"] = "Smertens Pisk",
+    ["Soothing Kiss"] = "Beroligende Kys", ["Seduction"] = "Forførelse", ["Lesser Invisibility"] = "Mindre Usynlighed",
+    ["Torment"] = "Pinsel", ["Consume Shadows"] = "Fortær Skygger", ["Sacrifice"] = "Offer", ["Suffering"] = "Lidelse",
+    ["Tainted Blood"] = "Fordærvet Blod", ["Devour Magic"] = "Fortær Magi", ["Paranoia"] = "Paranoia",
+    ["Spell Lock"] = "Magilås",
+})

@@ -31,7 +31,7 @@ What we go for:
 | ✅ | Names of all class abilities and talents, for all nine classes |
 | ✅ | Names of the racials, including Skyborne |
 | ✅ | Common buttons, menus, stats and tooltip lines |
-| 🔨 | Descriptions of abilities and talents. Many hunter abilities are done, the other classes are next |
+| ✅ | Descriptions of class abilities and talents, for all nine classes |
 | 🔨 | Named gear: blue, epic and legendary. The class armor sets, the legendaries and most drops from the dungeons, Molten Core, Onyxia and Blackwing Lair are done |
 | ❌ | Consumables: potions, food, elixirs, scrolls |
 | ❌ | Crafting materials and recipes |
@@ -66,7 +66,8 @@ Everything is in the `Data` folder:
 | --- | --- |
 | `Data/Words.lua` | Classes, races and shared words such as Arcane |
 | `Data/Spells/` | Names of abilities and talents, one file per class |
-| `Data/Text.lua` | Descriptions (`AddDescriptions`) and short lines with numbers in them (`AddText`) |
+| `Data/Descriptions/` | Descriptions of abilities and talents, one file per class |
+| `Data/Text.lua` | Short lines with numbers in them (`AddText`) and what gear does (`AddDescriptions`) |
 | `Data/Items.lua` | Names of items |
 | `Data/Sets.lua` | Class armor sets and legendaries |
 | `Data/Gear.lua` | Other named gear, by dungeon and raid |

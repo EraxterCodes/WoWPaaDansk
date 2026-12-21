@@ -384,6 +384,15 @@ end
 
 local LOOKUPS = { line = Line, item = ItemName, spell = SpellName, title = function(s) return On("quests") and ns.titles[s] or nil end }
 
+-- What the game itself does to a text before it is shown: "1 |4hour:hrs;" is "1 hour", and
+-- colours may be written |CFFFFFFFF ... |R.
+local function Plain(s)
+    s = s:gsub("([%d%.,]+)( ?)|4([^:;|]*):([^;|]*);", function(n, space, one, many)
+        return n .. space .. (n == "1" and one or many:match("[^:]*$"))
+    end)
+    return (s:gsub("|C(%x%x%x%x%x%x%x%x)", "|c%1"):gsub("|R", "|r"))
+end
+
 -- ns.Translate(text, "item", "line") tries each kind in turn and returns the Danish text, or nil.
 -- A colour around the whole text is kept. Other markup inside a text only matches exactly.
 function ns.Translate(text, ...)
@@ -393,6 +402,8 @@ function ns.Translate(text, ...)
     local hit = cache[id]
     if hit ~= nil then return hit or nil end
 
+    local english = text
+    if text:find("|", 1, true) then text = Plain(text) end
     local open, core, close = text:match("^(|c%x%x%x%x%x%x%x%x)(.-)(|r)$")
     if not open then open, core, close = text:match("^(|cn[%w_]+:)(.-)(|r)$") end
     if not open or core:find("|", 1, true) then open, core, close = "", text, "" end
@@ -409,7 +420,7 @@ function ns.Translate(text, ...)
         if result then break end
     end
     if result then result = open .. Resolve(result) .. close end
-    if result == text then result = nil end
+    if result == text or result == english then result = nil end
 
     if cached > 20000 then ns.ClearCache() end
     cached = cached + 1
