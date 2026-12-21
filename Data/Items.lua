@@ -130,3 +130,10 @@ ns.AddItems({
     ["The Feast of Winter Veil"] = "Vinterslørets Fest", ["Metzen's Letters and Notes"] = "Metzens Breve og Noter",
     ["Morning Glory Dew"] = "Pragtsnerledug", ["Drakefire Amulet"] = "Drageildsamulet",
 })
+
+-- Noted by the addon in Oliver's bags
+ns.AddItems({
+    ["Waylaid Crate: Artisan Textiles"] = "Bortkommen Kasse: Håndværkertekstiler",
+    ["Waylaid Crate: Earthly Artisan Herbs"] = "Bortkommen Kasse: Jordiske Håndværkerurter",
+    ["Blueprint: Seed Hybridizer"] = "Tegning: Frøkrydser",
+})

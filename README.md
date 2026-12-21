@@ -34,7 +34,8 @@ What we go for:
 | ✅ | Descriptions of class abilities and talents, for all nine classes |
 | 🔨 | Named gear: blue, epic and legendary. The class armor sets, the legendaries and most drops from the dungeons, Molten Core, Onyxia and Blackwing Lair are done |
 | ✅ | Names of consumables: potions, elixirs, food and drink, scrolls, bandages, poisons, oils and bombs |
-| ❌ | Crafting materials and recipes |
+| ✅ | Names of crafting materials: metal, gems, herbs, leather, cloth, enchanting, parts, meat and fish |
+| 🔨 | Recipes. A recipe is translated when the thing it makes is |
 | ❌ | Green and white gear |
 | ❌ | Quests. 15 so far, most of them from the undead starting area |
 
@@ -72,6 +73,7 @@ Everything is in the `Data` folder:
 | `Data/Sets.lua` | Class armor sets and legendaries |
 | `Data/Gear.lua` | Other named gear, by dungeon and raid |
 | `Data/Consumables.lua` | Potions, food, scrolls and the like |
+| `Data/Materials.lua` | Crafting materials |
 | `Data/Quests.lua` | Quests |
 | `Data/UI.lua` | Buttons, headings, stats |
 
