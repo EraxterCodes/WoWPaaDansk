@@ -40,7 +40,7 @@ What we go for:
 | ✅ | Names of consumables: potions, elixirs, food and drink, scrolls, bandages, poisons, oils and bombs |
 | ✅ | Names of crafting materials: metal, gems, herbs, leather, cloth, enchanting, parts, meat and fish |
 | 🔨 | Recipes. A recipe is translated when the thing it makes is |
-| ❌ | Green and white gear |
+| 🔨 | Green and white gear, crafted gear and bags. Put together from two parts such as "Bandit" and "Boots", so most of it is done. What is left has a name of its own |
 | 🔨 | Quests. 42 so far: the undead starting area, Winter Veil, and quests around level 60. Hand-in texts are missing for some |
 
 These stay in English on purpose:
@@ -90,6 +90,7 @@ Everything is in the `Data` folder:
 | `Data/Raids.lua` | The raids that are new in Forever, and their tier 1 sets |
 | `Data/Consumables.lua` | Potions, food, scrolls and the like |
 | `Data/Materials.lua` | Crafting materials |
+| `Data/Greens.lua` | The parts of green, white and crafted gear: "Bandit" + "Boots" |
 | `Data/Quests.lua` | Quests |
 | `Data/UI.lua` | Buttons, headings, stats |
 
@@ -103,6 +104,8 @@ ns.AddQuests({ [4492] = { en = "Lost!", title = "Faret vild!", objective = "..."
                           progress = "...", done = "..." } })
 ```
 
+- Green and white gear needs only its parts: `ns.AddGearNames({ ["Bandit"] = "Banditens" })` and
+  `ns.AddGearTypes({ ["Boots"] = "p Støvler" })`. The top of `Data/Greens.lua` explains the forms.
 - `{Hunter}` or `{hunter}` becomes "Jæger" or "jæger" from `Data/Words.lua`, so one change there updates the
   whole addon. `{Aimed Shot}` gives the Danish name of an ability in the same way.
 - In `AddText` and `AddDescriptions`, `#` is a number and `@` a duration such as "15 sec". `{1}`, `{2}` put them back.
