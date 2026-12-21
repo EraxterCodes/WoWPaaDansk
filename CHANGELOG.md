@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.6.0
+
+- Danish names for about 300 more consumables: potions, elixirs, food and drink, scrolls, bandages, poisons, oils and bombs.
+- Items with a rank, such as Scroll of Stamina IV, only need one translation.
+
 ## 0.5.0
 
 - Danish descriptions for the abilities and talents of all nine classes.
