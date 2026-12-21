@@ -32,7 +32,7 @@ What we go for:
 | ✅ | Names of the racials, including Skyborne |
 | ✅ | Common buttons, menus, stats and tooltip lines |
 | ✅ | Descriptions of class abilities and talents, for all nine classes |
-| 🔨 | Named gear: blue, epic and legendary. The class armor sets, the legendaries and most drops from the dungeons, Molten Core, Onyxia and Blackwing Lair are done |
+| 🔨 | Named gear: blue, epic and legendary. The class armor sets, the legendaries and most drops from the dungeons, Hyjal Summit, The Barrow Deeps, Onyxia, Molten Core and Blackwing Lair are done |
 | ✅ | Names of consumables: potions, elixirs, food and drink, scrolls, bandages, poisons, oils and bombs |
 | ✅ | Names of crafting materials: metal, gems, herbs, leather, cloth, enchanting, parts, meat and fish |
 | 🔨 | Recipes. A recipe is translated when the thing it makes is |
@@ -72,6 +72,7 @@ Everything is in the `Data` folder:
 | `Data/Items.lua` | Names of items |
 | `Data/Sets.lua` | Class armor sets and legendaries |
 | `Data/Gear.lua` | Other named gear, by dungeon and raid |
+| `Data/Raids.lua` | The raids that are new in Forever, and their tier 1 sets |
 | `Data/Consumables.lua` | Potions, food, scrolls and the like |
 | `Data/Materials.lua` | Crafting materials |
 | `Data/Quests.lua` | Quests |

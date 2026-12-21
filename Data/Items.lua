@@ -117,7 +117,7 @@ ns.AddItems({
     ["Greater Mageblood Elixir"] = "Stor {Mage}blodseliksir", ["Mistletoe"] = "Mistelten",
     ["Invader's Scourgestone"] = "Angriberens Svøbesten", ["Globe of Water"] = "Vandkugle", ["Green Winter Hat"] = "Grøn Vinterhue",
     ["Swiftfeather Arrow"] = "Lynfjerspil", ["Bands of the Abyss"] = "Afgrundens Armbånd", ["Pouch of Reindeer Dust"] = "Pose med Rensdyrstøv",
-    ["Wildstalker's Gauntlets"] = "Vildtsnigerens Handsker", ["Doomshot"] = "Undergangsskud", ["Stout War Staff"] = "Solid Krigsstav",
+    ["Wildstalker's Gauntlets"] = "{Wildstalker}ens Handsker", ["Doomshot"] = "Undergangsskud", ["Stout War Staff"] = "Solid Krigsstav",
     ["Laminated Scale Gloves"] = "Laminerede Skælhandsker", ["Smooth Leather Bracers"] = "Glatte Læderarmskinner",
     ["Smooth Leather Gloves"] = "Glatte Læderhandsker", ["Seal of Ascension"] = "Opstigningens Segl",
     ["Unadorned Seal of Ascension"] = "Usmykket Opstigningssegl", ["Primed Musket"] = "Ladt Musket", ["Stoneshatter"] = "Stenknuseren",
