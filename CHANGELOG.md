@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.0
+
+- Danish names for about 250 more crafting materials: metal, gems, herbs, leather, cloth, enchanting, parts, meat and fish.
+
 ## 0.6.0
 
 - Danish names for about 300 more consumables: potions, elixirs, food and drink, scrolls, bandages, poisons, oils and bombs.
