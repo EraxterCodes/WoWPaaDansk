@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.12.0
+
+- Danish names for green and white gear, crafted gear and bags. The names are put together from their parts, so "Bandit Boots of the Eagle" is "Banditens Støvler af Ørnen".
+
 ## 0.11.0
 
 - Danish names for the rest of the loot in the dungeons from the Scarlet Monastery to Scholomance, Stratholme and Dire Maul, and their quest rewards.

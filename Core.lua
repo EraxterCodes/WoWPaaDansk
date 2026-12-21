@@ -5,6 +5,7 @@ local _, ns = ...
 
 ns.version = C_AddOns.GetAddOnMetadata("WoWPaaDansk", "Version") or "?"
 ns.ui, ns.text, ns.descriptions, ns.spells, ns.items, ns.quests, ns.titles = {}, {}, {}, {}, {}, {}, {}
+ns.gearTypes, ns.gearNames = {}, {} -- the two parts of a green or white name, see Data/Greens.lua
 ns.words = {} -- lower-case English word -> Danish word, see Data/Words.lua
 ns.wordKinds = {} -- English word -> the setting it belongs to
 
@@ -121,6 +122,8 @@ end
 ns.AddUI = Adder(ns.ui)
 ns.AddSpells = Adder(ns.spells)
 ns.AddItems = Adder(ns.items)
+ns.AddGearTypes = Adder(ns.gearTypes) -- see Data/Greens.lua
+ns.AddGearNames = Adder(ns.gearNames)
 ns.AddText = Adder(ns.text, true) -- short fixed lines, on the same switch as AddUI
 ns.AddDescriptions = Adder(ns.descriptions, true)
 
@@ -168,9 +171,22 @@ local function Phrase(s) -- fixed texts, classes and races
     return On("ui") and ns.ui[s] or nil
 end
 
+-- "Bandit Boots" and "Thick Leather Belt", from the parts in Data/Greens.lua
+local FORM = { c = 1, n = 2, p = 3 }
+local function GearName(s)
+    local name, kind = s:match("^(.+) (%S+ %S+)$")
+    if not (ns.gearTypes[kind] and ns.gearNames[name]) then name, kind = s:match("^(.+) (%S+)$") end
+    local danish, noun = ns.gearNames[name], ns.gearTypes[kind]
+    if not (danish and noun) then return end
+    danish = danish:gsub("([^/ ]+)/([^/ ]+)/([^/ ]+)", function(...) return (select(FORM[noun:sub(1, 1)], ...)) end)
+    noun = noun:sub(3)
+    if danish:sub(-1) == "-" then return danish:sub(1, -2) .. LowerFirst(noun) end
+    return danish .. " " .. noun
+end
+
 local function ItemName(s)
     if not On("items") then return end
-    local v = ns.items[s]
+    local v = ns.items[s] or not ns.spells[s] and GearName(s) -- "Lightning Shield" is an ability
     if v then return v end
     local kind, made = s:match("^(%a+): (.+)$")
     if kind and RECIPE[kind] then
@@ -185,9 +201,11 @@ local function ItemName(s)
     if plain and ns.items[plain] then return ns.items[plain] .. " " .. rank end
     local base, suffix = s:match("^(.-) (of the %a+)$")
     if not base then base, suffix = s:match("^(.-) (of %a+)$") end
-    if base and ITEM_SUFFIX[suffix] and ns.items[base] then
-        return ITEM_SUFFIX[suffix] .. " " .. ns.items[base]
-    end
+    local power = base and ITEM_SUFFIX[suffix]
+    if not power then return end
+    if ns.items[base] then return power .. " " .. ns.items[base] end
+    v = GearName(base) -- "Banditens Støvler af Ørnen", not two owners in a row
+    return v and (v .. " af " .. power:sub(1, -2))
 end
 
 local SPELL_PREFIX = { ["Teleport: "] = "Teleportér til ", ["Portal: "] = "Portal til " } -- place names stay English

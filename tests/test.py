@@ -91,11 +91,18 @@ read=lambda f:open(A+'Data/'+f,encoding='utf8').read()
 SP=''.join(open(f,encoding='utf8').read() for f in sorted(glob.glob(A+'Data/Spells/*.lua')))
 DE=''.join(open(f,encoding='utf8').read() for f in sorted(glob.glob(A+'Data/Descriptions/*.lua')))
 for f in ('Spells','Items','UI','Text'):
-    ks=re.findall(r'\["((?:[^"\\]|\\.)*)"\] = "((?:[^"\\]|\\.)*)"',SP if f=='Spells' else ''.join(map(read,('Items.lua','Sets.lua','Gear.lua','Raids.lua','Consumables.lua','Materials.lua'))) if f=='Items' else read(f+'.lua')+(DE if f=='Text' else ''))
+    ks=re.findall(r'\["((?:[^"\\]|\\.)*)"\] = "((?:[^"\\]|\\.)*)"',SP if f=='Spells' else ''.join(map(read,('Items.lua','Sets.lua','Gear.lua','Raids.lua','Consumables.lua','Materials.lua')))+read('Greens.lua').split('ns.AddItems(')[-1] if f=='Items' else read(f+'.lua')+(DE if f=='Text' else ''))
     d={}
     for k,v in ks:
         if k in d and d[k]!=v: print('DUP',f,k,d[k],v); bad+=1
         d[k]=v
+gr=open(A+'Data/Greens.lua',encoding='utf8').read(); seen=set()
+for part in gr.split('ns.AddGear')[1:]:
+    kind=part[:5]
+    for k,v in re.findall(r'\["([^"]+)"\] = "([^"]+)"',part):
+        if (kind,k) in seen: print('DUP greens',k); bad+=1
+        seen.add((kind,k)); forms=v.split(' ')[0].count('/')
+        if kind=='Types' and not re.match('[cnp] ',v) or kind=='Names' and forms not in (0,2): print('greens',k,v); bad+=1
 fields={}
 for i,q in ns.quests.items():
     for k in ('en','title','objective','text'): # done and progress are only seen when the quest is handed in
@@ -128,6 +135,9 @@ for en,da in {
 eq('item',T("|cff1eff00Pattern: Tough Scorpid Boots|r",'item'),"|cff1eff00Mønster: Seje Skorpionstøvler|r")
 eq('book',T("Codex: Prayer of Fortitude II",'item'),"Kodeks: Bøn om Standhaftighed II")
 eq('book',T("Tome of Frost Ward V",'item'),"Foliant: Frostskærm V")
+for en,da in {"Bandit Boots":"Banditens Støvler","Copper Axe":"Kobberøkse","Thick Leather Belt":"Tykt Læderbælte","Thick Leather Boots":"Tykke Læderstøvler",
+ "Bandit Shoulder Pads":"Banditens Skulderpuder","Bandit Boots of the Eagle":"Banditens Støvler af Ørnen","Royal Sash of Spirit":"Kongeligt Skærf af Ånden","Plans: Rough Bronze Boots":"Tegning: Grove Bronzestøvler",
+ "Runecloth Belt":"Runestofsbælte","Bandit Mailbox":None,"Unknown Boots":None,"Boots":None}.items(): eq('green '+en,T(en,'item'),da)
 eq('raid',T("Grovekeeper Cowl",'item'),"Lundvogterens Hætte")
 eq('raid',T("Yjn'raathma, Sword of the Still Wind",'item'),"Yjn'raathma, Den Stille Vinds Sværd")
 eq('set',T("Beaststalker Armor (3/8)"),"Bæstjægerens Rustning (3/8)")
