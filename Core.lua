@@ -1,0 +1,339 @@
+-- WoWPåDansk: translation engine.
+-- Data files only call ns.AddUI / AddText / AddSpells / AddItems / AddQuests, so new
+-- translations are new data files listed in the .toc. See README.md for the format.
+local _, ns = ...
+
+ns.version = C_AddOns.GetAddOnMetadata("WoWPaaDansk", "Version") or "?"
+ns.ui, ns.text, ns.spells, ns.items, ns.quests, ns.titles = {}, {}, {}, {}, {}, {}
+ns.words = {} -- lower-case English word -> Danish word, see Data/Words.lua
+
+-- Settings, readable before SavedVariables load. Windows, tooltips and quests ask ns.On(key).
+ns.defaults = { on = true, spells = true, items = true, quests = true, ui = true, english = false, collect = true }
+
+function ns.Setting(key)
+    local db = WoWPaaDanskDB
+    local v = db and db.settings and db.settings[key]
+    if v == nil then return ns.defaults[key] end
+    return v
+end
+
+function ns.On(key)
+    return ns.Setting("on") and ns.Setting(key)
+end
+
+-- Forever hides some texts from addons in combat ("secret values"). Those may not even be
+-- compared, so everything read from the game goes through here first.
+local issecret = issecretvalue or function() return false end
+function ns.Readable(s)
+    if issecret(s) then return nil end
+    if type(s) == "string" and s ~= "" then return s end
+end
+
+-------------------------------------------------------------------------------
+--  Numbers: "Lasts 15 sec." and "Lasts 20 sec." share one translation.
+--  In a key, # stands for a number and @ for a duration; the Danish text puts
+--  them back as {1}, {2}, ... in the order they stand in the English text.
+-------------------------------------------------------------------------------
+local UNITS = {
+    sec = "sek", secs = "sek", second = "sek", seconds = "sek",
+    min = "min", mins = "min", minute = "min", minutes = "min",
+    hr = "t", hrs = "t", hour = "t", hours = "t",
+    day = { "dag", "dage" }, days = { "dag", "dage" },
+}
+
+-- 1,300.5 is written 1.300,5 in Danish
+local function DanishNumber(n)
+    return (n:gsub("[%.,]", { ["."] = ",", [","] = "." }))
+end
+
+local function Tidy(s)
+    s = s:gsub("\194\160", " "):gsub("\r\n?", "\n"):gsub(" +", " ")
+    return s:match("^%s*(.-)%s*$")
+end
+
+local function Normalise(s)
+    local args = {}
+    local key = s:gsub("(%d[%d%.,]*)( ?)(%a*)", function(num, space, word)
+        local n, tail = num:match("^(.-)([%.,]*)$")
+        local unit = tail == "" and space == " " and UNITS[word:lower()]
+        if unit then
+            if type(unit) == "table" then unit = n == "1" and unit[1] or unit[2] end
+            args[#args + 1] = DanishNumber(n) .. " " .. unit
+            return "@"
+        end
+        args[#args + 1] = DanishNumber(n)
+        return "#" .. tail .. space .. word
+    end)
+    return key, args
+end
+ns.Normalise = Normalise
+
+local function Fill(danish, args)
+    return (danish:gsub("{(%d+)}", function(i) return args[tonumber(i)] end))
+end
+
+-------------------------------------------------------------------------------
+--  Adding data
+-------------------------------------------------------------------------------
+local cache, cached = {}, 0
+function ns.ClearCache()
+    cache, cached = {}, 0
+end
+
+-- One name in one place: {Hunter} or {hunter} in any Danish text becomes the word from
+-- Data/Words.lua, and {Aimed Shot} becomes the Danish name of that ability. The English
+-- word decides the first letter: {Hunter} = "Jæger", {hunter} = "jæger".
+local LOWER = { ["Æ"] = "æ", ["Ø"] = "ø", ["Å"] = "å" }
+local function LowerFirst(s)
+    return LOWER[s:sub(1, 2)] and (LOWER[s:sub(1, 2)] .. s:sub(3)) or (s:sub(1, 1):lower() .. s:sub(2))
+end
+
+local function Resolve(danish)
+    for _ = 1, 3 do -- an ability's name may itself hold a shared word
+        local n
+        danish, n = danish:gsub("{(%a[^{}]*)}", function(name)
+            local word = ns.words[name:lower()] or ns.spells[name]
+            return word and (name:find("^%l") and LowerFirst(word) or word)
+        end)
+        if n == 0 then break end
+    end
+    return danish
+end
+ns.Resolve = Resolve
+
+local function Adder(target, templated)
+    return function(entries)
+        for english, danish in pairs(entries) do
+            english = Tidy(english)
+            if templated then english = Normalise(english) end
+            target[english] = danish
+        end
+        ns.ClearCache()
+    end
+end
+ns.AddUI = Adder(ns.ui)
+ns.AddSpells = Adder(ns.spells)
+ns.AddItems = Adder(ns.items)
+ns.AddText = Adder(ns.text, true)
+
+-- Words are also plain texts of their own ("Hunter" in a list or a heading).
+function ns.AddWords(entries)
+    for english, danish in pairs(entries) do ns.words[english:lower()] = danish end
+    ns.AddUI(entries)
+end
+
+function ns.AddQuests(entries)
+    for id, q in pairs(entries) do
+        ns.quests[id] = q
+        if q.en and q.title then ns.titles[q.en] = q.title end
+    end
+    ns.ClearCache()
+end
+
+-------------------------------------------------------------------------------
+--  Looking up. Every function here returns nil when it has no full
+--  translation: a line is shown in Danish or left alone, never half and half.
+-------------------------------------------------------------------------------
+local ITEM_SUFFIX = {
+    ["of the Monkey"] = "Abens", ["of the Eagle"] = "Ørnens", ["of the Bear"] = "Bjørnens",
+    ["of the Whale"] = "Hvalens", ["of the Owl"] = "Uglens", ["of the Gorilla"] = "Gorillaens",
+    ["of the Falcon"] = "Falkens", ["of the Boar"] = "Vildsvinets", ["of the Wolf"] = "Ulvens",
+    ["of the Tiger"] = "Tigerens", ["of Strength"] = "Styrkens", ["of Agility"] = "Smidighedens",
+    ["of Stamina"] = "Udholdenhedens", ["of Intellect"] = "Intellektets", ["of Spirit"] = "Åndens",
+    ["of Power"] = "Kraftens", ["of Defense"] = "Forsvarets",
+}
+local RECIPE = {
+    Pattern = "Mønster", Recipe = "Opskrift", Plans = "Tegning", Formula = "Formel",
+    Schematic = "Skema", Manual = "Håndbog", Tome = "Foliant", Codex = "Kodeks", Guide = "Vejledning",
+}
+
+local function ItemName(s)
+    local v = ns.items[s]
+    if v then return v end
+    local kind, made = s:match("^(%a+): (.+)$")
+    if kind and RECIPE[kind] then
+        v = ItemName(made) or ns.spells[made]
+        return v and (RECIPE[kind] .. ": " .. v)
+    end
+    local base, suffix = s:match("^(.-) (of the %a+)$")
+    if not base then base, suffix = s:match("^(.-) (of %a+)$") end
+    if base and ITEM_SUFFIX[suffix] and ns.items[base] then
+        return ITEM_SUFFIX[suffix] .. " " .. ns.items[base]
+    end
+end
+
+local SPELL_PREFIX = { ["Teleport: "] = "Teleportér til ", ["Portal: "] = "Portal til " } -- place names stay English
+
+local function SpellName(s)
+    local v = ns.spells[s]
+    if v then return v end
+    local base = s:match("^Improved (.+)$")
+    if base and ns.spells[base] then return "Forbedret " .. ns.spells[base] end
+    local rank
+    base, rank = s:match("^(.+) ([IVX]+)$") -- "Deadly Poison IV"
+    if base and ns.spells[base] then return ns.spells[base] .. " " .. rank end
+    local prefix, place = s:match("^(%a+: )(.+)$")
+    if prefix and SPELL_PREFIX[prefix] then return SPELL_PREFIX[prefix] .. place end
+end
+
+local Line -- the full lookup for one line of text; used on its own parts below
+
+local function Word(s) -- a class, skill, stat, item or ability inside a longer line
+    return ns.ui[s] or ItemName(s) or SpellName(s)
+end
+
+-- "Warrior, Paladin" and "Rugged Leather (14), Runecloth (10)"
+local function List(s)
+    local out = {}
+    for part in (s .. ", "):gmatch("(.-), ") do
+        local name, count = part:match("^(.-)( %(%d+%))$")
+        local v = Word(name or part)
+        if not v then return end
+        out[#out + 1] = v .. (count or "")
+    end
+    return table.concat(out, ", ")
+end
+
+local TRIGGER = {
+    Use = "Brug", Equip = "Udstyret", ["Chance on hit"] = "Chance ved træf", Set = "Sæt",
+}
+local LIST_HEAD = { Classes = "Klasser", Races = "Racer", Reagents = "Materialer", Tools = "Værktøj" }
+
+-- Splits at the end of a sentence: a full stop, a space and a capital letter.
+local function Sentences(s)
+    local parts, from = {}, 1
+    while true do
+        local a, b = s:find("[%.!%?]%s+%f[%u]", from)
+        if not a then break end
+        parts[#parts + 1] = { s:sub(from, a), s:sub(a + 1, b) }
+        from = b + 1
+    end
+    parts[#parts + 1] = { s:sub(from), "" }
+    return parts
+end
+
+local function Composed(s)
+    local head, rest = s:match("^([%a ]+): (.+)$")
+    if head and TRIGGER[head] then
+        local v = Line(rest)
+        return v and (TRIGGER[head] .. ": " .. v)
+    elseif head and LIST_HEAD[head] then
+        local v = List(rest)
+        return v and (LIST_HEAD[head] .. ": " .. v)
+    end
+
+    local n, bonus = s:match("^%((%d+)%) Set: (.+)$")
+    if n then
+        local v = Line(bonus)
+        return v and ("(" .. n .. ") Sæt: " .. v)
+    end
+
+    local main, time = s:match("^(.-) %(([%d%a ,]-) [Cc]ooldown%)$")
+    if main then
+        local v = Line(main)
+        local key, args = Normalise(time)
+        if v and key:match("^@[ ,@]*$") then
+            return v .. " (" .. table.concat(args, " ") .. " nedkøling)"
+        end
+        return
+    end
+
+    local set, count = s:match("^(.+) (%(%d+/%d+%))$")
+    if set then
+        local v = Word(set)
+        return v and (v .. " " .. count)
+    end
+
+    local needs = s:match("^Requires:? (.+)$")
+    if needs then
+        local v = List(needs)
+        return v and ("Kræver " .. v)
+    end
+
+    local amount, stat = s:match("^([%+%-]%d[%d%.,]*%%?) (.+)$")
+    if amount then
+        local v = ns.ui[stat]
+        return v and (DanishNumber(amount) .. " " .. v)
+    end
+
+    local quote = s:match('^"(.+)"$')
+    if quote then
+        local v = Line(quote)
+        return v and ('"' .. v .. '"')
+    end
+end
+
+local function Templated(s)
+    local key, args = Normalise(s)
+    local v = ns.text[key]
+    return v and Fill(v, args)
+end
+
+function Line(s)
+    local v = ns.ui[s] or Templated(s) or Composed(s)
+    if v then return v end
+    if s:find("\n", 1, true) then
+        local out = {}
+        for part in (s .. "\n"):gmatch("(.-)\n") do
+            if part:find("%S") then
+                part = Line(Tidy(part))
+                if not part then return end
+            end
+            out[#out + 1] = part
+        end
+        return table.concat(out, "\n")
+    end
+    local parts = Sentences(s)
+    if #parts < 2 then return end
+    local out = {}
+    for _, p in ipairs(parts) do
+        local d = Templated(p[1])
+        if not d then return end
+        out[#out + 1] = d .. p[2]
+    end
+    return table.concat(out)
+end
+
+local LOOKUPS = { line = Line, item = ItemName, spell = SpellName, title = function(s) return ns.titles[s] end }
+
+-- ns.Translate(text, "item", "line") tries each kind in turn and returns the Danish text, or nil.
+-- A colour around the whole text is kept. Other markup inside a text only matches exactly.
+function ns.Translate(text, ...)
+    text = ns.Readable(text)
+    if not text then return end
+    local id = strjoin and strjoin("\1", text, ...) or table.concat({ text, ... }, "\1")
+    local hit = cache[id]
+    if hit ~= nil then return hit or nil end
+
+    local open, core, close = text:match("^(|c%x%x%x%x%x%x%x%x)(.-)(|r)$")
+    if not open then open, core, close = text:match("^(|cn[%w_]+:)(.-)(|r)$") end
+    if not open or core:find("|", 1, true) then open, core, close = "", text, "" end
+    core = Tidy(core)
+
+    local result
+    for i = 1, select("#", ...) do
+        local kind = select(i, ...)
+        if core:find("|", 1, true) then
+            result = ns.ui[core]
+        elseif core ~= "" then
+            result = LOOKUPS[kind](core)
+        end
+        if result then break end
+    end
+    if result then result = open .. Resolve(result) .. close end
+    if result == text then result = nil end
+
+    if cached > 20000 then ns.ClearCache() end
+    cached = cached + 1
+    cache[id] = result or false
+    return result
+end
+
+-- Runs fn and remembers the first error of each kind for /dansk status, so that one
+-- surprise in the game's windows cannot fill the screen with errors.
+ns.errors = {}
+function ns.Safely(label, fn, ...)
+    local ok, err = pcall(fn, ...)
+    if not ok and not ns.errors[label] then ns.errors[label] = tostring(err) end
+    return ok
+end

@@ -1,0 +1,33 @@
+## Interface: 16001
+## Title: WoW|cffc8102ePå|rDansk
+## Notes: Translates World of Warcraft: Forever into Danish: abilities, items, tooltips, quests and menus. Type /dansk
+## Author: Oliver
+## Version: @project-version@
+## X-Curse-Project-ID: 1893025
+## SavedVariables: WoWPaaDanskDB
+## OptionalDeps: EllesmereUI, EllesmereUIBlizzardSkin
+
+Core.lua
+Data\Words.lua
+Data\UI.lua
+Data\Text.lua
+Data\Spells\Shared.lua
+Data\Spells\General.lua
+Data\Spells\Racials.lua
+Data\Spells\Warrior.lua
+Data\Spells\Paladin.lua
+Data\Spells\Hunter.lua
+Data\Spells\Rogue.lua
+Data\Spells\Priest.lua
+Data\Spells\Shaman.lua
+Data\Spells\Mage.lua
+Data\Spells\Warlock.lua
+Data\Spells\Druid.lua
+Data\Items.lua
+Data\Quests.lua
+Tooltips.lua
+Quests.lua
+Windows.lua
+Collect.lua
+ClassTexts.lua
+Commands.lua

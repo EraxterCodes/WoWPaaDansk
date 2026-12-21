@@ -1,0 +1,7 @@
+package-as: WoWPaaDansk
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown
+ignore:
+  - tests
+  - CHANGELOG.md

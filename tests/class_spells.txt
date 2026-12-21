@@ -1,0 +1,871 @@
+Abolish Disease
+Abolish Poison
+Accelerant
+Adrenaline Rush
+Aftermath
+Aggression
+Agonizing Flames
+Aimed Shot
+Ambush
+Amplify Curse
+Amplify Magic
+Ancestral Healing
+Ancestral Knowledge
+Ancestral Spirit
+Anger Management
+Anticipation
+Aquatic Form
+Arcane Blast
+Arcane Brilliance
+Arcane Concentration
+Arcane Explosion
+Arcane Focus
+Arcane Geometry
+Arcane Impact
+Arcane Instability
+Arcane Intellect
+Arcane Meditation
+Arcane Mind
+Arcane Missiles
+Arcane Power
+Arcane Resilience
+Arcane Shielding
+Arcane Shot
+Arcane Subtlety
+Arcane Wrath
+Arctic Reach
+Aspect of the Beast
+Aspect of the Cheetah
+Aspect of the Hawk
+Aspect of the Monkey
+Aspect of the Pack
+Aspect of the Wild
+Astral Recall
+Backstab
+Bane
+Bane of Agony
+Bane of Doom
+Bane of Havoc
+Banish
+Barkskin
+Barrage
+Bash
+Bastion
+Battle Shout
+Bear Form
+Beast Lore
+Beast Training
+Benediction
+Berserk
+Berserker Rage
+Berserker Stance
+Bestial Discipline
+Bestial Swiftness
+Bestial Wrath
+Binding Heal
+Blackout
+Blade Flurry
+Blast Wave
+Blessed Recovery
+Blessing of Freedom
+Blessing of Kings
+Blessing of Might
+Blessing of Protection
+Blessing of Sacrifice
+Blessing of Wisdom
+Blind
+Blinding Powder
+Blink
+Blizzard
+Blood Craze
+Blood Frenzy
+Blood Splatter
+Bloodrage
+Bloodthirst
+Bloodthrill
+Bloom
+Booming Voice
+Boot Knife
+Boundless Light
+Boundless Rage
+Brutal Impact
+Burning Soul
+Call Pet
+Call of Flame
+Call of Thunder
+Call of the Ancestors
+Call of the Elements
+Call of the Spirits
+Camouflage
+Careful Aim
+Cat Form
+Cataclysm
+Chain Heal
+Chain Lightning
+Challenging Roar
+Challenging Shout
+Champion of the Light
+Charge
+Chastise
+Cheap Shot
+Claw
+Cleanse
+Cleave
+Clever Traps
+Cold Blood
+Cold Snap
+Combustion
+Composure
+Comprehend Scroll
+Concentration Aura
+Concussion
+Concussion Blow
+Concussive Shot
+Cone of Cold
+Conflagrate
+Confounding Flash
+Conjure Food
+Conjure Mana Agate
+Conjure Mana Citrine
+Conjure Mana Jade
+Conjure Mana Ruby
+Conjure Water
+Consecrated Ground
+Consecration
+Contingency Plan
+Convection
+Conviction
+Corruption
+Counterattack
+Counterspell
+Coup de Grace
+Cower
+Create Firestone
+Create Healthstone
+Create Soulstone
+Create Spellstone
+Crippling Poison
+Crippling Poison II
+Critical Mass
+Cruelty
+Cure Disease
+Cure Poison
+Curse of Exhaustion
+Curse of Recklessness
+Curse of Tongues
+Curse of Weakness
+Curse of the Elements
+Cutthroat
+Dampen Magic
+Dark Inspiration
+Dark Sacrifice
+Darkness
+Dash
+Deadly Aspects
+Deadly Poison
+Deadly Poison II
+Deadly Poison III
+Deadly Poison IV
+Deadly Poison V
+Death Coil
+Death Mark
+Death Wish
+Decimation
+Deep Wounds
+Defensive Stance
+Defiance
+Deflection
+Demon Armor
+Demon Skin
+Demonic Aegis
+Demonic Brand
+Demonic Embrace
+Demonic Energies
+Demonic Knowledge
+Demonic Pact
+Demonic Sacrifice
+Demoralizing Roar
+Demoralizing Shout
+Desperate Prayer
+Destructive Reach
+Detect Invisibility
+Deterrence
+Devotion Aura
+Devouring Contagion
+Devouring Plague
+Dire Bear Form
+Dirty Deeds
+Dirty Tricks
+Disarm
+Disarm Trap
+Disease Cleansing Totem
+Disengage
+Dismiss Pet
+Dispel Magic
+Distract
+Distracting Shot
+Divine Aegis
+Divine Favor
+Divine Fury
+Divine Grace
+Divine Intellect
+Divine Intervention
+Divine Precision
+Divine Protection
+Divine Shield
+Divine Spirit
+Divine Strength
+Drain Life
+Drain Mana
+Drain Soul
+Dual Wield Specialization
+Eagle Eye
+Early Demise
+Earth Shock
+Earth's Grasp
+Earthbind Totem
+Earthbound
+Eclipse
+Efficiency
+Efficient Strikes
+Elemental Alacrity
+Elemental Devastation
+Elemental Focus
+Elemental Fury
+Elemental Mastery
+Elemental Precision
+Elemental Reach
+Elemental Warding
+Elemental Weapons
+Elune's Grace
+Elusiveness
+Enchanted Flare
+Endurance
+Endurance Training
+Enrage
+Entangling Roots
+Entrapment
+Evasion
+Eviscerate
+Evocation
+Execute
+Exorcism
+Explosive Trap
+Expose Armor
+Expose Prey
+Eye for an Eye
+Eye of Kilrogg
+Eye of the Storm
+Eyes of the Beast
+Fade
+Faerie Fire
+Far Sight
+Fear
+Fear Ward
+Feed Pet
+Feedback
+Feign Death
+Feint
+Fel Concentration
+Fel Domination
+Fel Vitality
+Feral Charge
+Feral Instinct
+Feral Swiftness
+Ferocious Bite
+Ferocity
+Fingers of Frost
+Fire Blast
+Fire Nova
+Fire Power
+Fire Resistance Aura
+Fire Resistance Totem
+Fire Ward
+Fire and Brimstone
+Fireball
+Flame Shock
+Flame Throwing
+Flamestrike
+Flametongue Totem
+Flametongue Weapon
+Flare
+Flash Heal
+Flash of Light
+Flash of Steel
+Flawless Execution
+Flurry
+Focused Fire
+Focused Rage
+Freezing Trap
+Frenzied Regeneration
+Frenzy
+Frost Armor
+Frost Channeling
+Frost Nova
+Frost Resistance Aura
+Frost Resistance Totem
+Frost Shock
+Frost Trap
+Frost Ward
+Frost Warding
+Frostbite
+Frostbolt
+Frostbrand Weapon
+Frostfire Bolt
+Furious Precision
+Furor
+Garrote
+Genesis
+Ghost Wolf
+Ghostly Strike
+Gift of Nature
+Gift of the Earthmother
+Gift of the Wild
+Gore Drinker
+Gouge
+Grace of Air Totem
+Greater Blessing of Kings
+Greater Blessing of Might
+Greater Blessing of Wisdom
+Greater Heal
+Grim Reach
+Grounding Totem
+Growl
+Guardian Totems
+Guardian's Favor
+Hack and Slash
+Hammer of Justice
+Hammer of Wrath
+Hamstring
+Hawk Eye
+Heal
+Healing Focus
+Healing Light
+Healing Stream Totem
+Healing Touch
+Healing Wave
+Healing Way
+Health Funnel
+Heart of the Wild
+Heating Up
+Heightened Senses
+Hellfire
+Hemorrhage
+Heroic Strike
+Hex of Weakness
+Hibernate
+Holy Binding
+Holy Conduit
+Holy Fire
+Holy Light
+Holy Nova
+Holy Power
+Holy Precision
+Holy Reach
+Holy Shield
+Holy Shock
+Holy Specialization
+Holy Strike
+Holy Wrath
+Howl of Terror
+Hunter's Mark
+Hurricane
+Ice Armor
+Ice Barrier
+Ice Block
+Ice Lance
+Ice Shards
+Ignite
+Illumination
+Immolate
+Immolation Trap
+Impact
+Impale
+Improved Ambush
+Improved Arcane Shot
+Improved Aspect of the Monkey
+Improved Bane of Agony
+Improved Berserker Rage
+Improved Blizzard
+Improved Bloodrage
+Improved Channeling
+Improved Charge
+Improved Cleave
+Improved Concussive Shot
+Improved Cone of Cold
+Improved Corruption
+Improved Counterspell
+Improved Disarm
+Improved Distract
+Improved Drains
+Improved Entangling Roots
+Improved Eviscerate
+Improved Execute
+Improved Expose Armor
+Improved Fade
+Improved Felhunter
+Improved Fire Blast
+Improved Fire Ward
+Improved Fireball
+Improved Flamestrike
+Improved Frost Nova
+Improved Frostbolt
+Improved Ghost Wolf
+Improved Gouge
+Improved Hammer of Justice
+Improved Hamstring
+Improved Healing
+Improved Healing Wave
+Improved Health Funnel
+Improved Heroic Strike
+Improved Imp
+Improved Inner Fire
+Improved Intercept
+Improved Judgement
+Improved Kick
+Improved Kidney Shot
+Improved Life Tap
+Improved Lightning Shield
+Improved Mana Burn
+Improved Mend Pet
+Improved Mind Blast
+Improved Mind Flay
+Improved Moonfire
+Improved Overpower
+Improved Poisons
+Improved Power Word: Shield
+Improved Psychic Scream
+Improved Regrowth
+Improved Reincarnation
+Improved Rejuvenation
+Improved Rend
+Improved Renew
+Improved Revenge
+Improved Revive Pet
+Improved Righteous Fury
+Improved Sayaad
+Improved Scorch
+Improved Seal of Fury
+Improved Seals
+Improved Shadow Bolt
+Improved Shadow Word: Pain
+Improved Shield Bash
+Improved Shield Wall
+Improved Shifting Power
+Improved Sinister Strike
+Improved Slam
+Improved Slice and Dice
+Improved Sprint
+Improved Starfire
+Improved Stings
+Improved Stormstrike
+Improved Sunder Armor
+Improved Tactical Mastery
+Improved Thunder Clap
+Improved Tracking
+Improved Tranquility
+Improved Voidwalker
+Improved Whirlwind
+Improved Wing Clip
+Improved Wrath
+Incinerate
+Incineration
+Inferno
+Infusion of Light
+Initiative
+Inner Fire
+Inner Focus
+Innervate
+Insect Swarm
+Inspiration
+Instant Poison II
+Instant Poison III
+Instant Poison IV
+Instant Poison V
+Instant Poison VI
+Instrument of Law
+Intensity
+Intercept
+Intimidating Shout
+Intimidation
+Iron Creed
+Iron Will
+Judgement
+Kick
+Kidney Shot
+Lacerate
+Lacerating Strikes
+Last Stand
+Lava Burst
+Lay on Hands
+Leader of the Pack
+Lesser Heal
+Lesser Healing Wave
+Lethal Attacks
+Lethality
+Levitate
+Life Tap
+Light's Vigil
+Lightning Bolt
+Lightning Mastery
+Lightning Overload
+Lightning Reflexes
+Lightning Shield
+Lightwell
+Lingering Rage
+Litany of Light
+Living Spirit
+Lone Wolf
+Maelstrom Weapon
+Mage Armor
+Magic Absorption
+Magma Totem
+Malediction
+Malevolence
+Malice
+Mana Burn
+Mana Shield
+Mana Spring Totem
+Mana Tide Totem
+Mark of the Wild
+Martyrdom
+Master Demonologist
+Master Summoner
+Master of Deception
+Master of Defense
+Master of Elements
+Maul
+Meditation
+Mend Pet
+Mental Agility
+Mental Dexterity
+Mental Quickness
+Mental Strength
+Mind Blast
+Mind Control
+Mind Flay
+Mind Soothe
+Mind Vision
+Mind-numbing Poison
+Mind-numbing Poison II
+Mind-numbing Poison III
+Mindfulness
+Missile Barrage
+Mocking Blow
+Molten Skin
+Mongoose Bite
+Moonfire
+Moonfury
+Moonglow
+Moonkin Form
+Mortal Shots
+Mortal Strike
+Multi-Shot
+Murder
+Mutilate
+Natural Grace
+Natural Instinct
+Natural Reaction
+Natural Shapeshifter
+Naturalist
+Nature Resistance Totem
+Nature's Focus
+Nature's Grace
+Nature's Grasp
+Nature's Majesty
+Nature's Reach
+Nature's Splendor
+Nature's Swiftness
+Nightfall
+Oath of Light
+One-Handed Weapon Specialization
+Opportunity
+Overgrowth
+Overpower
+Pandemic
+Pathfinding
+Penance
+Permafrost
+Pick Pocket
+Piercing Howl
+Piercing Ice
+Poison Cleansing Totem
+Poisons
+Polymorph
+Polymorph: Cow
+Portal of Summoning
+Portal: Darnassus
+Portal: Ironforge
+Portal: Orgrimmar
+Portal: Stormwind
+Portal: Thunder Bluff
+Portal: Undercity
+Pounce
+Power Infusion
+Power Word: Fortitude
+Power Word: Shield
+Power in Light
+Prayer of Fortitude
+Prayer of Healing
+Prayer of Mending
+Prayer of Shadow Protection
+Prayer of Spirit
+Precision
+Predator's Edge
+Predatory Discipline
+Predatory Strikes
+Premeditation
+Preparation
+Presence of Mind
+Primal Bite
+Prowl
+Psychic Scream
+Pummel
+Puncturing Wounds
+Purge
+Purification
+Purify
+Purifying Power
+Pursuit of Justice
+Pyroblast
+Pyroclasm
+Quick Getaway
+Quietus
+Rage of the Farseer
+Raging Blows
+Rain of Fire
+Rake
+Ranged Weapon Specialization
+Rapid Fire
+Rapid Killing
+Rapid Recuperation
+Raptor Strike
+Ravage
+Rebirth
+Reckless Swings
+Recklessness
+Reckoning
+Redemption
+Redoubt
+Reflection
+Regrowth
+Reincarnation
+Rejuvenation
+Relentless Strikes
+Remorseless Attacks
+Remove Curse
+Remove Lesser Curse
+Rend
+Rend and Tear
+Renew
+Renewed Hope
+Repentance
+Resourcefulness
+Restorative Totems
+Resurrection
+Retaliation
+Retribution Aura
+Revenge
+Reverberation
+Reverence
+Revive
+Revive Pet
+Righteous Fury
+Rip
+Riposte
+Riptide
+Ritual of Doom
+Ritual of Summoning
+Rockbiter Weapon
+Ruin
+Rupture
+Ruthlessness
+Sacred Arbiter
+Sacred Duty
+Sanctified Judgement
+Sap
+Savage Fury
+Savage Strikes
+Scare Beast
+Scatter Shot
+Scorch
+Scorpid Sting
+Seal Fate
+Seal of Command
+Seal of Fury
+Seal of Justice
+Seal of Light
+Seal of Righteousness
+Seal of Wisdom
+Seal of the Crusader
+Searing Light
+Searing Pain
+Searing Totem
+Sense Demons
+Sentry Totem
+Serpent Sting
+Serrated Blades
+Setup
+Shackle Undead
+Shadow Affinity
+Shadow Bolt
+Shadow Focus
+Shadow Mastery
+Shadow Protection
+Shadow Reach
+Shadow Resistance Aura
+Shadow Ward
+Shadow Weaving
+Shadow Word: Death
+Shadow Word: Pain
+Shadow and Flame
+Shadowburn
+Shadowform
+Shadowguard
+Shamanistic Focus
+Shank
+Sharpened Claws
+Shatter
+Shield Bash
+Shield Block
+Shield Slam
+Shield Specialization
+Shield Wall
+Shieldsworn
+Shifting Power
+Shred
+Shredding Attacks
+Silence
+Silent Resolve
+Sinister Strike
+Siphon Life
+Slam
+Slice and Dice
+Slow Fall
+Smite
+Sniper Shot
+Soothe Animal
+Soul Fire
+Soul Harvest
+Soul Link
+Soul Siphon
+Soul Warding
+Spearing Strike
+Spell Warding
+Spirit Bond
+Spirit Tap
+Spirit Weapons
+Spirit of Redemption
+Spiritual Focus
+Spiritual Guidance
+Spiritual Healing
+Sprint
+Starfire
+Starshards
+Stealth
+Stoicism
+Stoneclaw Totem
+Stoneskin Totem
+Stormstrike
+Strength of Earth Totem
+Strider Kick
+Study
+Subjugate Demon
+Subtlety
+Summon Felhunter
+Summon Hawk
+Summon Imp
+Summon Incubus
+Summon Succubus
+Summon Voidwalker
+Sunder Armor
+Suppression
+Surefooted
+Survival Tactics
+Survivalist
+Survivalist's Discipline
+Sweeping Strikes
+Swift Judgement
+Swiftmend
+Swipe
+Tame Beast
+Taunt
+Teleport: Dalaran
+Teleport: Darnassus
+Teleport: Ironforge
+Teleport: Moonglade
+Teleport: Orgrimmar
+Teleport: Stormwind
+Teleport: Thunder Bluff
+Teleport: Undercity
+Templar's Bulwark
+Thick Hide
+Thorns
+Thousand Cuts
+Thunder Clap
+Thundering Strikes
+Tidal Focus
+Tidal Mastery
+Totemic Call
+Totemic Focus
+Totemic Recall
+Touch of Weakness
+Toughness
+Track Beasts
+Track Demons
+Track Dragonkin
+Track Elementals
+Track Giants
+Track Hidden
+Track Humanoids
+Track Undead
+Tranquil Spirit
+Tranquility
+Tranquilizing Shot
+Travel Form
+Tremor Totem
+Trial by Fire
+Trueshot Aura
+Turn Evil
+Turn Undead
+Twilight Focus
+Twin Disciplines
+Twist of Light
+Two-Handed Weapon Specialization
+Unbridled Wrath
+Unending Breath
+Unholy Power
+Unleashed Fury
+Unsealed Wrath
+Unyielding Faith
+Vampiric Embrace
+Vanguard
+Vanish
+Vengeance
+Venom
+Victory Rush
+Vigor
+Vile Poisons
+Vindication
+Viper Sting
+Voice of Truth
+Volley
+Wand Specialization
+Water Breathing
+Water Shield
+Water Walking
+Weapon Expertise
+Weaponmaster
+Whirlwind
+Wild Growth
+Windfury Totem
+Windfury Weapon
+Windwall Totem
+Wing Clip
+Winter's Chill
+Wound Poison
+Wound Poison II
+Wound Poison III
+Wound Poison IV
+Wrack
+Wrath

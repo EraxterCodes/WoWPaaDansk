@@ -1,0 +1,164 @@
+import re,sys
+from lupa import lua51
+A=__import__('os').path.dirname(__import__('os').path.dirname(__import__('os').path.abspath(__file__)))+'/'
+L=lua51.LuaRuntime(unpack_returned_tuples=True, encoding='utf8')
+L.execute(r'''
+unpack=unpack; strjoin=function(s,...) return table.concat({...},s) end
+hooks={}; posts={}; timers={}; alt=false; combat=false; printed={}
+SECRET=setmetatable({},{__eq=function() error("compared a secret") end,__index=function() error("indexed a secret") end})
+issecretvalue=function(v) return rawequal(v,SECRET) end
+print=function(s) printed[#printed+1]=s end
+hooksecurefunc=function(n,f) local o=_G[n]; _G[n]=function(...) o(...); f(...) end end
+IsAltKeyDown=function() return alt end
+InCombatLockdown=function() return combat end
+C_Timer={NewTicker=function(_,f) ticker=f; return {Cancel=function() cancelled=true end} end,After=function(_,f) timers[#timers+1]=f end}
+function flush() local t=timers; timers={}; for _,f in ipairs(t) do f() end end
+registry={}; EventRegistry={RegisterCallback=function(_,e,f) registry[e]=f end}
+Enum={TooltipDataType={Item=0,Spell=1,UnitAura=7,PetAction=11,Totem=18,Toy=19,Macro=25},SpellBookSpellBank={Player=0}}
+TooltipDataProcessor={AddTooltipPostCall=function(t,f) posts[t]=f end}
+SlashCmdList={}
+UnitName=function() return "Test-Navn" end
+UnitClass=function() return "Hunter","HUNTER" end
+UnitRace=function() return "Troll","Troll" end
+local F={}; F.__index=F
+function F:IsForbidden() return self.forbidden end
+function F:IsShown() return self.shown end
+F.IsVisible=F.IsShown
+function F:GetObjectType() return self.kind end
+function F:GetText() return self.text end
+function F:SetText(t) self.text=t; self.sets=(self.sets or 0)+1 end
+function F:GetRegions() return unpack(self.regions) end
+function F:GetChildren() return unpack(self.children) end
+function F:HookScript(s,f) self.scripts[s]=f end
+F.SetScript=F.HookScript
+function F:RegisterEvent() end
+function F:NumLines() return #self.lines end
+function F:GetLeftLine(i) return self.lines[i] end
+function F:GetRightLine(i) return self.rights[i] end
+function New(kind,name,parent) local f=setmetatable({kind=kind,shown=true,regions={},children={},scripts={},lines={},rights={}},F)
+ if name then _G[name]=f end
+ if parent then table.insert(kind=="FontString" and parent.regions or parent.children,f) end return f end
+CreateFrame=function(k) lastFrame=New("Frame"); return lastFrame end
+GameTooltip=New("GameTooltip")
+function Tip(lines) local t=New("GameTooltip"); for i,l in ipairs(lines) do t.lines[i]=New("FontString"); t.lines[i].text=l end return t end
+QuestInfoFrame={questLog=false}
+D=New("Frame"); for _,n in ipairs{"QuestInfoTitleHeader","QuestInfoObjectivesText","QuestInfoDescriptionText","QuestInfoRewardText","Heading"} do New("FontString",n,D) end
+QuestFrameProgressPanel=New("Frame"); New("FontString","QuestProgressTitleText",QuestFrameProgressPanel); New("FontString","QuestProgressText",QuestFrameProgressPanel)
+QID=363 QT="Rude Awakening"
+GetQuestID=function() return QID end; GetTitleText=function() return QT end
+GetQuestText=function() return "Hello Test-Navn, brave one." end GetObjectiveText=function() return "Kill it." end
+GetProgressText=function() return "Well?" end GetRewardText=function() return "Done, Test-Navn." end
+QuestInfo_Display=function(_,p) QuestInfoTitleHeader.text=QT; QuestInfoObjectivesText.text="Speak"; QuestInfoDescriptionText.text="About"; QuestInfoRewardText.text="Another"; Heading.text="Quest Objectives" end
+C_AddOns={GetAddOnMetadata=function() return 'test' end}
+C_Item={GetItemNameByID=function(i) return ({[1]="Hearthstone",[2]="Weird Thing"})[i] end}
+C_Spell={GetSpellName=function(i) return ({[10]="Arcane Shot",[11]="Odd Spell"})[i] end,GetSpellDescription=function(i) return ({[10]="An instant shot that causes 145 Arcane damage.",[11]="Does odd things."})[i] end,RequestLoadSpellData=function() end}
+C_SpellBook={GetNumSpellBookSkillLines=function() return 1 end,GetSpellBookSkillLineInfo=function() return {itemIndexOffset=0,numSpellBookItems=2} end,GetSpellBookItemInfo=function(s) return {spellID=9+s} end}
+GetInventoryItemID=function(_,s) return s<3 and s or nil end
+C_Container={GetContainerNumSlots=function() return 1 end,GetContainerItemID=function() return 2 end}
+C_QuestLog={GetNumQuestLogEntries=function() return 2 end,GetInfo=function(i) return i==1 and {isHeader=true} or {questID=999,title="New Quest"} end,GetSelectedQuest=function() return 363 end,GetTitleForQuestID=function() return "Rude Awakening" end}
+GetQuestLogQuestText=function() return "Text for Test-Navn","Obj" end
+ns={}
+''')
+files=[l.strip().replace('\\','/') for l in open(A+'WoWPaaDansk.toc',encoding='utf8') if l.strip() and not l.startswith('#')]
+frames=[]
+for f in files:
+    src=open(A+f,encoding='utf8').read()
+    fn=L.eval('function(s,n) local f,e=loadstring(s,n); if not f then error(e) end; return f end')(src,'@'+f)
+    fn('WoWPaaDansk',L.globals().ns)
+    if f=='Collect.lua': L.execute('collector=lastFrame')
+g=L.globals(); ns=g.ns
+bad=0
+def eq(name,got,want):
+    global bad
+    if got!=want: bad+=1; print('FAIL',name,'\n  got ',repr(got),'\n  want',repr(want))
+T=lambda s,*k: ns.Translate(s,*(k or ('line',)))
+# data checks
+for en,da in ns.text.items():
+    n=len(re.findall('[#@]',en)); used=set(map(int,re.findall(r'\{(\d+)\}',da)))
+    if used!=set(range(1,n+1)): bad+=1; print('PLACEHOLDER',en,'=>',da)
+dups=0
+import glob
+SP=''.join(open(f,encoding='utf8').read() for f in sorted(glob.glob(A+'Data/Spells/*.lua')))
+for f in ('Spells','Items','UI','Text'):
+    ks=re.findall(r'\["((?:[^"\\]|\\.)*)"\] = "((?:[^"\\]|\\.)*)"',SP if f=='Spells' else open(A+'Data/%s.lua'%f,encoding='utf8').read())
+    d={}
+    for k,v in ks:
+        if k in d and d[k]!=v: print('DUP',f,k,d[k],v); bad+=1
+        d[k]=v
+fields={}
+for i,q in ns.quests.items():
+    for k in ('en','title','objective','text','done'): 
+        if not q[k]: bad+=1; print('quest',i,'lacks',k)
+    for k in q: 
+        for w in re.findall(r'\{(\w+)\}',q[k]):
+            if w.lower() not in('navn','klasse','race'): bad+=1; print('quest',i,w)
+# lines
+for en,da in {
+ "Rank 8":"Rang 8","35 yd range":"35 m rækkevidde","6 sec cooldown":"6 sek. nedkøling","1.5 sec cast":"1,5 sek. kastetid",
+ "An instant shot that causes 145 Arcane damage.":"Et øjeblikkeligt skud, der giver 145 mystisk skade.",
+ "Stings the target, causing 490 Nature damage over 15 sec.  Only one Sting per Hunter can be active on any one target.":"Stikker målet og giver 490 naturskade over 15 sek. Hver jæger kan kun have ét stik ad gangen på samme mål.",
+ "+15 Agility":"+15 Smidighed","1,300 Armor":"1.300 rustning","100 - 186 Damage":"100 - 186 skade","(52.9 damage per second)":"(52,9 skade i sekundet)",
+ "Durability 55 / 60":"Holdbarhed 55 / 60","|cffff2020Requires Level 60|r":"|cffff2020Kræver niveau 60|r","Classes: Hunter, Rogue":"Klasser: Jæger, Slyngel",
+ "Requires Leatherworking (250)":"Kræver Læderarbejde (250)","Requires Rugged Leather (14), Runecloth (10)":"Kræver Robust Læder (14), Runestof (10)",
+ "Equip: Improves your chance to get a critical strike by 1%.":"Udstyret: Øger din chance for kritisk træf med 1%.",
+ "Use: Restores 1050 to 1750 health. (2 Min Cooldown)":"Brug: Giver 1050 til 1750 liv. (2 min nedkøling)",
+ "Equip: Does something unknown.":None,"Stings the target, causing 490 Nature damage over 15 sec. Unknown sentence.":None,"Kirkegårds-Kaj":None,
+ "Cooldown remaining: 45 sec":"Nedkøling tilbage: 45 sek.","+20 Fire Resistance":"+20 ildmodstand",
+}.items(): eq(en,T(en),da)
+eq('item',T("|cff1eff00Pattern: Tough Scorpid Boots|r",'item'),"|cff1eff00Mønster: Seje Skorpionstøvler|r")
+eq('suffix',T("Siege Bow of the Eagle",'item'),"Ørnens Belejringsbue")
+eq('improved',T("Improved Arcane Shot",'spell'),"Forbedret Mystisk Skud")
+eq('secret',ns.Translate(g.SECRET,'line'),None)
+# every trainer ability, talent and racial has a Danish name, and all {words} exist
+RACIALS="Stoneform|Find Treasure|Artisan's Precision|Big Game Hunter|Escape Artist|Eureka!|Expansive Mind|Engineering Specialization|Will to Survive|Perception|Ruthless|The Human Spirit|Elune's Light|Shadowmeld|Quickness|Wisp Spirit|Walk on Air|Read Ley Line|Wind Blessed|Elemental Insight|Blood Fury|Shatter Curse|Command|Hardiness|War Stomp|Cultivation|Plainsrunning|Endurance|Berserking|Rapid Regeneration|Beast Slaying|Regeneration|Will of the Forsaken|Cannibalize|Underwater Breathing|Touch of the Grave|Skysight".split('|')
+SAME={'Regeneration','Inspiration','Inferno','Ruin'} # the same word in Danish
+for n in open(A+'tests/class_spells.txt',encoding='utf8').read().split('\n')[:-1]+RACIALS:
+    if not T(n,'spell') and n not in SAME: bad+=1; print('NO DANISH NAME',n)
+known={w for w in ns.words.keys()}
+for kind in ('ui','text','spells','items'):
+    for en,da in ns[kind].items():
+        if 'arkan' in da.lower(): bad+=1; print('ARKAN',en)
+        for w in re.findall(r'\{([A-Za-z][^{}]*)\}',da):
+            if w.lower() not in known and not ns.spells[w]: bad+=1; print('UNKNOWN WORD',en,w)
+# one word changes everywhere
+L.execute('ns.AddWords({Hunter="Vildtdræber"})')
+eq('word ui',T('Classes: Hunter'),'Klasser: Vildtdræber'); eq('word spell',T("Hunter's Mark",'spell'),'Vildtdræberens Mærke'); eq('word quest',ns.FillQuestText('{klasse}, {Klasse}'),'vildtdræber, Vildtdræber')
+L.execute('ns.AddWords({Hunter="Jæger"})')
+eq('rank name',T('Deadly Poison IV','spell'),'Dødelig Gift IV'); eq('teleport',T('Teleport: Orgrimmar','spell'),'Teleportér til Orgrimmar')
+eq('race',ns.FillQuestText('{race}'),'trold')
+# talent tooltip: lines added after the ability data
+L.execute('t=Tip{"Improved Arcane Shot","Rank 1/5","Click to learn"}; t.Show=function() t.resized=true end; registry["TalentDisplay.TooltipCreated"](ns,{},t)')
+eq('talent',(g.t.lines[1].text,g.t.lines[2].text,g.t.lines[3].text,g.t.resized),('Forbedret Mystisk Skud','Rang 1/5','Klik for at lære',True))
+# tooltip
+L.execute('t=Tip{"Arcane Shot","235 Mana","unknown",SECRET}; posts[1](t); GameTooltip2=t')
+t=g.t; eq('tip1',t.lines[1].text,"Mystisk Skud"); eq('tip2',t.lines[2].text,"235 mana"); eq('tip3',t.lines[3].text,"unknown")
+L.execute('alt=true; t=Tip{"Arcane Shot"}; posts[1](t); alt=false'); eq('alt',g.t.lines[1].text,"Arcane Shot")
+# help tooltip
+L.execute('GameTooltip.lines={New("FontString")}; GameTooltip.lines[1].text="Quest Log |cffffd200(L)|r"; GameTooltip.scripts.OnShow(GameTooltip)')
+eq('help',g.GameTooltip.lines[1].text,"Questlog |cffffd200(L)|r")
+# db + quests
+L.execute('collector.scripts.OnEvent(collector,"ADDON_LOADED","WoWPaaDansk"); QuestInfo_Display({},D)')
+eq('q',g.QuestInfoTitleHeader.text,"En brat opvågnen"); eq('qh',g.Heading.text,"Questmål")
+L.execute('QT="Changed Quest"; QuestInfo_Display({},D)'); eq('changed quest untouched',g.QuestInfoDescriptionText.text,"About")
+L.execute('QID=3901 QT="Rattling the Rattlecages"; QuestInfo_Display({},D)'); assert 'Test-Navn' in g.QuestInfoRewardText.text and 'jæger' in g.QuestInfoRewardText.text
+L.execute('QuestProgressTitleText.text=QT; QuestProgressText.text="x"; QuestFrameProgressPanel.scripts.OnShow(QuestFrameProgressPanel)'); eq('prog',g.QuestProgressTitleText.text,"Rusk op i Rattlecage")
+# windows: edit boxes stay, changed text is redone, unchanged text is not rewritten
+L.execute('''GameMenuFrame=New("Frame"); b=New("Button",nil,GameMenuFrame); fs=New("FontString",nil,b); fs.text="Log Out"
+e=New("EditBox",nil,GameMenuFrame); es=New("FontString",nil,e); es.text="Name"; sf=New("FontString",nil,b); sf.text=SECRET
+ticker(); ticker()''')
+eq('menu',g.fs.text,"Log ud"); eq('once',g.fs.sets,1); eq('edit',g.es.text,"Name")
+L.execute('fs.text="Options"; ticker()'); eq('redo',g.fs.text,"Indstillinger")
+L.execute('SlashCmdList.WOWPAADANSK("menuer"); fs.text="Options"; ticker()'); eq('off',g.fs.text,"Options"); L.execute('SlashCmdList.WOWPAADANSK("menuer")')
+# collect
+L.execute('collector.scripts.OnEvent(collector,"PLAYER_LOGIN"); flush(); QID=1234 QT="Q"; collector.scripts.OnEvent(collector,"QUEST_DETAIL"); collector.scripts.OnEvent(collector,"QUEST_COMPLETE")')
+m=g.WoWPaaDanskDB.missing
+eq('items',dict(m['items']),{2:"Weird Thing"}); eq('spells',list(m.spells.keys()),[11]); eq('quests',sorted(m.quests.keys()),[999,1234])
+eq('name out',m.quests[1234].text+m.quests[1234].done+m.quests[999].text,"Hello <name>, brave one.Done, <name>.Text for <name>")
+L.execute('local keep=ticker; SlashCmdList.WOWPAADANSK("klasser"); while not cancelled do ticker() end; flush(); ticker=keep')
+assert 'med 1905' in g.printed[len(g.printed)], g.printed[len(g.printed)]
+L.execute('SlashCmdList.WOWPAADANSK("engelsk"); t=Tip{"Arcane Shot"}; posts[1](t)'); eq('eng',g.t.lines[1].text,"Mystisk Skud  |cff909090Arcane Shot|r")
+L.execute('SlashCmdList.WOWPAADANSK("engelsk"); SlashCmdList.WOWPAADANSK("status"); SlashCmdList.WOWPAADANSK("")')
+print('\n'.join(g.printed.values()))
+eq('errors',dict(ns.errors),{})
+print('counts',*(len(list(ns[k].keys())) for k in('spells','items','quests','text','ui')),'failures',bad)
+sys.exit(1 if bad else 0)

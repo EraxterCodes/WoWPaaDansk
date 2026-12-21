@@ -1,0 +1,108 @@
+-- Names of items. English name = Danish name.
+-- "Pattern: X", "Recipe: X" and "X of the Eagle" need no entry of their own when X is here.
+local _, ns = ...
+
+-- Gear
+ns.AddItems({
+    ["Backwood Helm"] = "Bagskovens Hjelm", ["Mark of Fordring"] = "Fordrings Mærke",
+    ["Stratholme Militia Shoulderguard"] = "Stratholme-militsens Skulderværn", ["Serpentskin Cloak"] = "Slangeskindskappe",
+    ["Dawn Armor"] = "Morgengryets Rustning", ["Devilsaur Gauntlets"] = "Djævlesaurhandsker",
+    ["Devilsaur Leggings"] = "Djævlesaurbukser", ["Marksman's Girdle"] = "Skyttens Bælte",
+    ["Don Julio's Band"] = "Don Julios Ring", ["Cutthroat's Signet"] = "Strubeskærerens Signetring",
+    ["Behemoth Bones"] = "Behemotknogler", ["Blackhand's Breadth"] = "Sorthånds Håndsbred",
+    ["Beastslayer's Trident"] = "Bæstdræberens Trefork", ["Bloodseeker"] = "Blodsøger",
+    ["Shapeshifter's Helm"] = "Hamskifterens Hjelm", ["Woven Ivy Necklace"] = "Halskæde af Flettet Vedbend",
+    ["Defias Enforcer's Shoulderpads"] = "Defias-håndhæverens Skulderpuder", ["Trapper's Shirt"] = "Pelsjægerens Skjorte",
+    ["Sacrificial Chain Vest"] = "Offerbrynje", ["Beaststalker's Belt"] = "Bæstjægerens Bælte",
+    ["Beaststalker's Bindings"] = "Bæstjægerens Armbind", ["Lord's Legguards"] = "Herrens Benskinner",
+    ["Savage Gladiator Greaves"] = "Den Vilde Gladiators Benskinner", ["Wrex's Pinky Ring"] = "Wrex' Lillefingerring",
+    ["Masons Fraternity Ring"] = "Murerlaugets Ring", ["Devilsaur Tooth"] = "Djævlesaurtand",
+    ["Devilsaur Eye"] = "Djævlesaurøje", ["Rune of the Guard Captain"] = "Vagtkaptajnens Rune",
+    ["Widowmaker"] = "Enkemageren", ["Dustwallow Dirk"] = "Dustwallow-daggert",
+    ["Gryphonwing Long Bow"] = "Grifvinge-langbue", ["Siege Bow"] = "Belejringsbue", ["Thrash Blade"] = "Tærskeklinge",
+    ["Outrider's Gloves"] = "Forpostrytterens Handsker", ["Erudite's Amulet"] = "Den Lærdes Amulet",
+    ["Chained Essence of Eranikus"] = "Eranikus' Lænkede Essens", ["Carrot on a Stick"] = "Gulerod på en Pind",
+    ["Albino Crocscale Boots"] = "Støvler af Albinokrokodilleskæl", ["Blue Suede Gloves"] = "Blå Ruskindshandsker",
+    ["Crochet Vest"] = "Hæklet Vest", ["Scepter of Celebras"] = "Celebras' Scepter",
+    ["Mallet of Zul'Farrak"] = "Zul'Farraks Hammer", ["Heavy Leather Ammo Pouch"] = "Ammunitionspung af Tungt Læder",
+    ["Tough Scorpid Leggings"] = "Seje Skorpionbukser", ["Tough Scorpid Boots"] = "Seje Skorpionstøvler",
+})
+
+-- Ammunition, potions, food and drink
+ns.AddItems({
+    ["Razor Arrow"] = "Barberbladspil", ["Jagged Arrow"] = "Takket Pil", ["Rockshard Pellets"] = "Stensplinthagl",
+    ["Rough Arrow"] = "Grov Pil", ["Sharp Arrow"] = "Skarp Pil", ["Thorium Headed Arrow"] = "Pil med Thoriumspids",
+    ["Minor Healing Potion"] = "Mindste Helbredelsesdrik", ["Lesser Healing Potion"] = "Mindre Helbredelsesdrik",
+    ["Healing Potion"] = "Helbredelsesdrik", ["Greater Healing Potion"] = "Større Helbredelsesdrik",
+    ["Superior Healing Potion"] = "Overlegen Helbredelsesdrik", ["Major Healing Potion"] = "Største Helbredelsesdrik",
+    ["Minor Mana Potion"] = "Mindste Manadrik", ["Lesser Mana Potion"] = "Mindre Manadrik",
+    ["Mana Potion"] = "Manadrik", ["Greater Mana Potion"] = "Større Manadrik",
+    ["Superior Mana Potion"] = "Overlegen Manadrik", ["Major Mana Potion"] = "Største Manadrik",
+    ["Invisibility Potion"] = "Usynlighedsdrik", ["Free Action Potion"] = "Fri Bevægelses Drik",
+    ["Limited Invulnerability Potion"] = "Drik af Begrænset Usårlighed",
+    ["Elixir of the Mongoose"] = "Mangustens Eliksir", ["Elixir of Greater Agility"] = "Eliksir af Større Smidighed",
+    ["Elixir of Agility"] = "Smidighedens Eliksir", ["Flask of the Titans"] = "Titanernes Flaske",
+    ["Flask of Mojo"] = "Flaske med Mojo", ["Flask of Big Mojo"] = "Flaske med Stor Mojo",
+    ["Noggenfogger Elixir"] = "Hjernetågeeliksir", ["Grilled Squid"] = "Grillet Blæksprutte",
+    ["Enchanted Water"] = "Fortryllet Vand", ["Moonberry Juice"] = "Månebærsaft",
+    ["Refreshing Spring Water"] = "Forfriskende Kildevand", ["Longjaw Mud Snapper"] = "Langkæbet Mudderbider",
+    ["Homemade Cherry Pie"] = "Hjemmebagt Kirsebærtærte", ["Red Wolf Meat"] = "Rødt Ulvekød",
+    ["Tender Wolf Meat"] = "Mørt Ulvekød", ["Roasted Quail"] = "Stegt Vagtel",
+    ["Heavy Runecloth Bandage"] = "Tung Forbinding af Runestof", ["Runecloth Bandage"] = "Forbinding af Runestof",
+})
+
+-- Materials
+ns.AddItems({
+    ["Light Leather"] = "Let Læder", ["Medium Leather"] = "Mellemtungt Læder", ["Heavy Leather"] = "Tungt Læder",
+    ["Thick Leather"] = "Tykt Læder", ["Rugged Leather"] = "Robust Læder", ["Ruined Leather Scraps"] = "Ødelagte Læderstumper",
+    ["Light Hide"] = "Let Skind", ["Medium Hide"] = "Mellemtungt Skind", ["Heavy Hide"] = "Tungt Skind",
+    ["Thick Hide"] = "Tykt Skind", ["Rugged Hide"] = "Robust Skind", ["Cured Heavy Hide"] = "Garvet Tungt Skind",
+    ["Cured Thick Hide"] = "Garvet Tykt Skind", ["Cured Rugged Hide"] = "Garvet Robust Skind",
+    ["Devilsaur Leather"] = "Djævlesaurlæder", ["Green Dragonscale"] = "Grønt Drageskæl",
+    ["Black Dragonscale"] = "Sort Drageskæl", ["Core Leather"] = "Kernelæder",
+    ["Linen Cloth"] = "Hørstof", ["Wool Cloth"] = "Uldstof", ["Silk Cloth"] = "Silkestof",
+    ["Mageweave Cloth"] = "Magivævet Stof", ["Runecloth"] = "Runestof", ["Felcloth"] = "Fel-stof", ["Mooncloth"] = "Månestof",
+    ["Coarse Thread"] = "Grov Tråd", ["Fine Thread"] = "Fin Tråd", ["Silken Thread"] = "Silketråd",
+    ["Heavy Silken Thread"] = "Tung Silketråd", ["Rune Thread"] = "Runetråd", ["Salt"] = "Salt",
+    ["Deeprock Salt"] = "Dybklippesalt", ["Refined Deeprock Salt"] = "Raffineret Dybklippesalt", ["Salt Shaker"] = "Saltbøsse",
+    ["Solid Stone"] = "Massiv Sten", ["Copper Ore"] = "Kobbermalm", ["Tin Ore"] = "Tinmalm", ["Iron Ore"] = "Jernmalm",
+    ["Mithril Ore"] = "Mithrilmalm", ["Thorium Ore"] = "Thoriummalm", ["Copper Bar"] = "Kobberbarre",
+    ["Bronze Bar"] = "Bronzebarre", ["Iron Bar"] = "Jernbarre", ["Mithril Bar"] = "Mithrilbarre",
+    ["Thorium Bar"] = "Thoriumbarre", ["Dark Iron Residue"] = "Mørkjernsrester", ["Moss Agate"] = "Mosagat", ["Jade"] = "Jade",
+    ["Malachite"] = "Malakit", ["Shadowgem"] = "Skyggeædelsten", ["Small Lustrous Pearl"] = "Lille Skinnende Perle",
+    ["Soul Dust"] = "Sjælestøv", ["Illusion Dust"] = "Illusionsstøv", ["Large Brilliant Shard"] = "Stort Funklende Skår",
+    ["Elemental Fire"] = "Elementarild", ["Elemental Attractor"] = "Elementarmagnet",
+    ["Mote of Unstable Magic"] = "Fnug af Ustabil Magi", ["Essence of the Elements"] = "Elementernes Essens",
+    ["Peacebloom"] = "Fredsblomst", ["Silverleaf"] = "Sølvblad", ["Dreamfoil"] = "Drømmeblad",
+    ["Mountain Silversage"] = "Bjergsølvsalvie", ["Gromsblood"] = "Groms Blod", ["Black Lotus"] = "Sort Lotus",
+})
+
+-- Odds and ends
+ns.AddItems({
+    ["Hearthstone"] = "Hjemsten", ["Skinning Knife"] = "Flåkniv", ["Flint and Tinder"] = "Fyrtøj",
+    ["Cozy Sleeping Bag"] = "Hyggelig Sovepose", ["Relic Coffer Key"] = "Nøgle til Relikviekiste",
+    ["The Heart of the Mountain"] = "Bjergets Hjerte", ["Tablet of Kurniya"] = "Kurniyas Tavle",
+    ["Encased Fiery Essence"] = "Indkapslet Ildessens", ["Faded Photograph"] = "Falmet Fotografi",
+    ["Goblin Transponder"] = "Goblintransponder", ["Fetish of Hakkar"] = "Hakkars Fetich", ["Black Tome"] = "Sort Foliant",
+    ["Spraggle's Canteen"] = "Spraggles Feltflaske", ["Krakle's Thermometer"] = "Krakles Termometer",
+    ["Super Sticky Tar"] = "Superklæbrig Tjære", ["Crystal Pylon User's Manual"] = "Brugsanvisning til Krystalpyloner",
+    ["Bloodpetal Zapper"] = "Blodblads-zapper", ["Large Trophy Paw"] = "Stor Trofæpote",
+    ["Thick Furry Mane"] = "Tyk Lodden Manke", ["Sleek Bat Pelt"] = "Glat Flagermusskind", ["Burning Pitch"] = "Brændende Beg",
+    ["Legal Documents"] = "Juridiske Dokumenter", ["Shiny Polished Stone"] = "Skinnende Poleret Sten",
+})
+
+-- Rewards and quest items from the undead starting area
+ns.AddItems({
+    ["Scavenger Paw"] = "Ådselæderpote", ["Duskbat Wing"] = "Skumringsflagermusvinge",
+    ["Scarlet Armband"] = "Skarlagenrødt Armbind", ["Scavenged Goods"] = "Indsamlet Gods",
+    ["Samuel Fipps' Remains"] = "Samuel Fipps' Jordiske Rester", ["Scarlet Crusade Documents"] = "Det Skarlagenrøde Korstogs Dokumenter",
+    ["Flax Gloves"] = "Hørhandsker", ["Flax Boots"] = "Hørstøvler", ["Flax Bracers"] = "Hørarmbind",
+    ["Flax Vest"] = "Hørvest", ["Flax Belt"] = "Hørbælte", ["Battered Cloak"] = "Medtaget Kappe",
+    ["Scavenger Tunic"] = "Ådselæderens Tunika", ["Roamer's Leggings"] = "Omstrejferens Bukser",
+    ["Old Leather Belt"] = "Gammelt Læderbælte", ["Rugged Mail Vest"] = "Robust Ringbrynjevest",
+    ["Zombie Skin Leggings"] = "Bukser af Zombiehud", ["Rustmetal Bracers"] = "Rustne Armskinner",
+    ["Short Duskbat Cape"] = "Kort Flagermuskappe", ["Forsaken Dagger"] = "De Forladtes Dolk",
+    ["Forsaken Maul"] = "De Forladtes Kølle", ["Forsaken Shortsword"] = "De Forladtes Kortsværd",
+    ["Forsaken Bastard Sword"] = "De Forladtes Halvandenhåndssværd", ["Executor Staff"] = "Eksekutørens Stav",
+    ["Deathguard Buckler"] = "Dødsvagtens Bukkel",
+})
