@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.0
+
+- Danish names for the class armor sets: the first dungeon set, tier 1 and tier 2 for all nine classes.
+- Danish names for the legendary items and the parts they are made from.
+
 ## 0.2.0
 
 - Danish names for every ability and talent of all nine classes, and for all racials.
