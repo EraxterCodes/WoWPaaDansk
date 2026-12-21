@@ -1,7 +1,7 @@
 # WoWPåDansk
 
 An addon that puts World of Warcraft: Forever into Danish. Spells, talents, items, tooltips, menus and
-quests, translated by hand with a bit of fantasy: Arcane Shot is *Mystisk Skud*, Blink is *Vips*, and
+quests, translated with a bit of fantasy: Arcane Shot is *Mystisk Skud*, Blink is *Vips*, and
 Cheap Shot is *Under Bæltestedet*.
 
 The game client must run in English. Hold Alt before you point at something to read the original.
@@ -22,7 +22,7 @@ What we go for:
 - Fun and fitting for a fantasy world beats word for word.
 - Real Danish. "Arkan" is not a word anybody says, so Arcane is "Mystisk".
 - The same English word gets the same Danish word everywhere.
-- Write your own translations. Please don't paste from other addons or from machine translation.
+- Write your own translations. Please don't paste from other addons.
 
 ## What is done and what is missing
 
