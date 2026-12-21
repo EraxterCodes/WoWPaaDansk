@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.11.0
+
+- Danish names for the rest of the loot in the dungeons from the Scarlet Monastery to Scholomance, Stratholme and Dire Maul, and their quest rewards.
+
 ## 0.10.2
 
 - The list of missing translations stays small: texts are taken off it once they are translated.
