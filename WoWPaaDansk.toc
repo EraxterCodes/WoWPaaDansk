@@ -36,6 +36,7 @@ Data\Descriptions\Druid.lua
 Data\Items.lua
 Data\Sets.lua
 Data\Gear.lua
+Data\Consumables.lua
 Data\Quests.lua
 Tooltips.lua
 Quests.lua

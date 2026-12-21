@@ -176,6 +176,8 @@ local function ItemName(s)
         v = ItemName(made) or ns.spells[made]
         return v and (RECIPE[kind] .. ": " .. v)
     end
+    local plain, rank = s:match("^(.+) ([IVX]+)$") -- "Scroll of Stamina IV"
+    if plain and ns.items[plain] then return ns.items[plain] .. " " .. rank end
     local base, suffix = s:match("^(.-) (of the %a+)$")
     if not base then base, suffix = s:match("^(.-) (of %a+)$") end
     if base and ITEM_SUFFIX[suffix] and ns.items[base] then
