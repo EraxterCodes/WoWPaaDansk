@@ -137,3 +137,13 @@ ns.AddItems({
     ["Waylaid Crate: Earthly Artisan Herbs"] = "Bortkommen Kasse: Jordiske Håndværkerurter",
     ["Blueprint: Seed Hybridizer"] = "Tegning: Frøkrydser",
 })
+
+-- What the quests in Quests.lua ask for
+ns.AddItems({
+    ["Lethtendris's Web"] = "Lethtendris' Net", ["Quel'Thalas Registry"] = "Quel'Thalas' Register",
+    ["Coldtooth Supplies"] = "Coldtooth-forsyninger", ["Irondeep Supplies"] = "Irondeep-forsyninger",
+    ["Pristine Yeti Horn"] = "Fejlfrit Yetihorn", ["Araj's Phylactery Shard"] = "Skår af Arajs Sjælekar",
+    ["Silithus Venom Sample"] = "Giftprøve fra Silithus", ["Frostmaul Shard"] = "Frostmaulskår",
+    ["Warsong Gulch Mark of Honor"] = "Warsong Gulchs Æresmærke", ["Book of Incantations"] = "Bog med Besværgelser",
+    ["Gryshka's Letter"] = "Gryshkas Brev",
+})

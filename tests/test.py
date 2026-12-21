@@ -98,7 +98,8 @@ for f in ('Spells','Items','UI','Text'):
         d[k]=v
 fields={}
 for i,q in ns.quests.items():
-    for k in ('en','title','objective','text','done'): 
+    for k in ('en','title','objective','text'): # done and progress are only seen when the quest is handed in
+        
         if not q[k]: bad+=1; print('quest',i,'lacks',k)
     for k in q: 
         for w in re.findall(r'\{(\w+)\}',q[k]):
@@ -201,6 +202,8 @@ L.execute('SlashCmdList.WOWPAADANSK("settings")'); eq('opens',g.opened,77)
 L.execute('opened=nil; combat=true; SlashCmdList.WOWPAADANSK("settings"); combat=false'); eq('not in combat',g.opened,None)
 # collect
 L.execute('collector.scripts.OnEvent(collector,"PLAYER_LOGIN"); flush(); QID=1234 QT="Q"; collector.scripts.OnEvent(collector,"QUEST_DETAIL"); collector.scripts.OnEvent(collector,"QUEST_COMPLETE")')
+L.execute('QID=8746 QT="Metzen the Reindeer"; collector.scripts.OnEvent(collector,"QUEST_DETAIL")'); eq('translated quest is not noted',g.WoWPaaDanskDB.missing.quests[8746],None)
+L.execute('collector.scripts.OnEvent(collector,"QUEST_COMPLETE")'); eq('but its hand-in text is',g.WoWPaaDanskDB.missing.quests[8746].done,"Done, <name>."); L.execute('WoWPaaDanskDB.missing.quests[8746]=nil')
 m=g.WoWPaaDanskDB.missing
 eq('items',dict(m['items']),{2:"Weird Thing"}); eq('spells',list(m.spells.keys()),[11]); eq('quests',sorted(m.quests.keys()),[999,1234])
 eq('name out',m.quests[1234].text+m.quests[1234].done+m.quests[999].text,"Hello <name>, brave one.Done, <name>.Text for <name>")

@@ -24,11 +24,18 @@ local function Clean(text)
 end
 
 local function Quest(id, fields)
-    if not id or id == 0 or ns.quests[id] then return end
+    if not id or id == 0 then return end
     local db = WoWPaaDanskDB.missing
     local entry = db.quests and db.quests[id] or {}
-    for field, text in pairs(fields) do entry[field] = Clean(text) or entry[field] end
-    if entry.title then Store("quests", id, entry) end
+    local known, new = ns.quests[id], false -- a translated quest may still lack its hand-in text
+    for field, text in pairs(fields) do
+        text = Clean(text)
+        if text then
+            entry[field] = text
+            if not known or not known[field] and field ~= "title" then new = true end
+        end
+    end
+    if entry.title and new then Store("quests", id, entry) end
 end
 
 local function Item(id)

@@ -175,3 +175,247 @@ done = [[Velkommen til Pestlandene, helt. Det er en af de farligste grænser i A
 
 Hvis du er klar til at få beskidte hænder, er der nok at gøre for villige og dygtige helte her på kanten af Pestlandene.]] },
 })
+
+-- The Feast of Winter Veil
+ns.AddQuests({
+[8746] = { en = "Metzen the Reindeer", title = "Rensdyret Metzen",
+objective = [[Find rensdyret Metzen. Brug de noter, du har fået, som spor til, hvor han bliver holdt fanget.
+
+Når du finder Metzen, skal du have posen med rensdyrstøv på dig, så du kan drysse lidt af støvet på ham. Det skulle befri ham for hans lænker.
+
+Bring posen med rensdyrstøv tilbage til Kaymard Copperpinch i Orgrimmar, når Metzen er fri.]],
+text = [[En KATASTROFE er sket! Rensdyret Metzen er blevet kidnappet!
+
+Metzen er et af Great-father Winters otte rensdyr og tilhører Smokywood Pastures. Vi har fået ikke ét, men TO breve med krav om løsepenge fra nogen, der påstår, at de har Metzen. Midt i højtiden er pengekassen helt tom! Vi beder dig: Find Metzen, og bring ham hjem til os!
+
+Se i brevene efter spor, og drys dette rensdyrstøv på ham. Det befrier ham for alle lænker!
+
+Åh, skynd dig!]] },
+
+[6963] = { en = "Stolen Winter Veil Treats", title = "Stjålne vinterslørsgodter",
+objective = "Find udsendingen fra Smokywood Pastures, der er forsvundet i de snedækte dele af Alterac Mountains.",
+text = [[Hør her ... Jeg vil nødig ødelægge højtidens magi, men Smokywood Pastures kunne godt bruge hjælp af den slags, I eventyrere er kendt for.
+
+Vi mangler en vigtig ladning godter, der skulle fylde lageret op til højtiden, og nu mangler vi også den mand, vi sendte ud for at finde den! Vær sød at hjælpe. Ladningen blev sidst set i Alterac Mountains, og det var der, vores mand tog hen for at lede.
+
+Se, om de begge er derude, og om de er i god behold!]] },
+
+[6962] = { en = "Treats for Great-father Winter", title = "Godter til Great-father Winter",
+objective = "Bring 5 peberkager og en iskold mælk til Greatfather Winter i Orgrimmar.",
+text = [[Hej, kan du gøre Greatfather Winter en tjeneste, øh, lille ven?
+
+Ikke for at tale om mig selv i tredje person, men Greatfather Winter har været i gang hele dagen, og han kunne selv trænge til noget godt. Nogle peberkager og et glas iskold mælk at skylle dem ned med ville virkelig ramme plet. Tror du, du kan være en god ven og hente det til mig?]] },
+
+[7061] = { en = "The Feast of Winter Veil", title = "Vinterslørets fest",
+objective = "Læs gerne bogen \"Vinterslørets Fest\" for at lære mere om højtiden. Aflever den til Cairne Bloodhoof i Thunder Bluff, når du er færdig med den.",
+text = [[Her. Læs denne bog, hvis du vil vide mere om Vinterslørets fest. Jeg synes selv, at vores måde at mindes legenden på er den rette, men jeg holder så meget af legender, at jeg sætter pris på at have det hele samlet ét sted.
+
+Når du er færdig, så tag bogen med til Cairne Bloodhoof i Thunder Bluff. Jeg ved med sikkerhed, at det vil glæde ham at høre, at andre interesserer sig for vores folks sagn.]] },
+})
+
+-- Dire Maul and Feralas
+ns.AddQuests({
+[7489] = { en = "Lethtendris's Web", title = "Lethtendris' net",
+objective = "Bring Lethtendris' net til Talo Thornhoof i Camp Mojache i Feralas.",
+text = [[Blodelveren Lethtendris er gået over stregen. Hun var så ivrig efter at samle magisk kraft, at hun trodsede sine egne og skabte en lumsk indretning: et net, der skal suge den besmittede magiske energi ud af Dire Maul. Selv nu samler hun den energi og har tænkt sig at slippe den løs mod sine fjender.
+
+Lethtendris skal stoppes. Find hende i Warpwood Quarter i Dire Maul, besejr hende, og bring mig hendes net, så mere besindige blodelvere kan få det tilbage og studere det.]] },
+
+[7441] = { en = "Pusillin and the Elder Azj'Tordin", title = "Pusillin og den gamle Azj'Tordin",
+objective = [[Rejs til Dire Maul, og find smådjævlen Pusillin. Få Pusillin til at give dig Azj'Tordins bog med besværgelser, koste hvad det vil.
+
+Vend tilbage til Azj'Tordin ved Lariss Pavilion i Feralas, hvis du får fat i bogen.]],
+text = [[Jeg sænkede paraderne et eneste øjeblik, fremmede. Da jeg i hast flygtede fra den faldne prins' greb, blev jeg bestjålet. En modbydelig dæmon, smådjævlen Pusillin, stjal min bog med besværgelser og nøglen til Eldre'Thalas' engang så prægtige sale.
+
+Nøglen interesserer mig ikke længere, for jeg har byttet min udødelighed for friheden, men jeg har desperat brug for min bog.
+
+Find smådjævlen Pusillin, og skaf mig min bog tilbage.
+
+Let efter Pusillin i Warpwood Quarter i Dire Maul.]] },
+})
+
+-- The Plaguelands and Alterac
+ns.AddQuests({
+[105] = { en = "Alas, Andorhal", title = "Ak, Andorhal",
+objective = "Bring et skår af Arajs sjælekar til High Executor Derrington ved Bulwark i Western Plaguelands.",
+text = [[Ak, tiden er kommet til at angribe Andorhal og drive den lich ud, der hersker over byen!
+
+Inde i byens ruiner regerer lichen Araj the Summoner. Han er bevogtet af en stor del af Svøben omkring resterne af byens centrum, og hans personlige livvagter er frygtindgydende. Du får brug for mange allierede for overhovedet at have en chance mod ham.
+
+Tilintetgør Araj, {navn}, og bring mig et skår af hans sjælekar som bevis!]] },
+
+[6133] = { en = "The Ranger Lord's Behest", title = "Rangerherrens bud",
+objective = [[Rejs til den nordlige grænse af Eastern Plaguelands, og find Quel'Thalas' register. Det er et sted i Quel'Lithien-hytten.
+
+Du skal også dræbe 8 Rangers, 8 Pathstriders og 8 Woodsmen.]],
+text = [[Højelverne i Quel'Lithien-hytten har noget, der tilhører mig, {klasse}: et dokument om mit liv som dødelig.
+
+Før du spørger: Nej, det kommer bestemt ikke dig ved. Gør bare, som jeg siger, orm: Skaf mig registret.
+
+Og så skal du, dit fjols, sørge for at efterlade så meget splid og sorg som muligt. Lad dem lide ...]] },
+
+[6026] = { en = "That's Asking A Lot", title = "Det er meget forlangt",
+objective = [[Smokey LaRue vil have dig til at skaffe 2 thoriumbarrer, 1 guldstav, 8 højeksplosive bomber og 8 ustabile udløsere.
+
+Du skal finde en smed og en ingeniør for at få fat i tingene.]],
+text = [[De der folk fra Argent Dawn har hyret gode gamle Smokey til at sprænge lidt i luften for dem. Smokeys mor har ikke opfostret nogen tåbe. Når der ligger guld på bordet, er Smokey til tjeneste. Det er mit motto!
+
+Jeg vil godt dele betalingen med dig, hvis du vil løbe lidt ærinder. Aftalen er sådan her: Jeg tager over til Plaguewood og mærker de bygninger, der skal væk. Du samler delene til bomberne. Vi mødes her, når du har det hele. Er det en aftale?]] },
+
+[5342] = { en = "The Last Barov", title = "Den sidste Barov",
+objective = [[Rejs til Chillwind Camp, som er Alliancens område, og snigmyrd Weldon Barov. Tag hans hoved, og vend tilbage til Alexi Barov.
+
+Vær advaret: Weldon er sikkert godt beskyttet af Alliancens afskum.]],
+text = [[Så længe min bror er i live, kan der naturligvis opstå tvivl om, hvem der er hovedarving til familiens formue. Det går ikke.
+
+Jeg håber ikke, at en ussel rendestensrotte som dig holder sig for god til et lille koldblodigt mord.
+
+Det er en enkel opgave, og jeg regner med, at du udfører den. Hvis du altså vil have din belønning.
+
+Weldon sidder under Alliancens beskyttelse i Chillwind Camp mod øst. Dræb ham, og bring mig hans hoved.
+
+<Alexi gaber.>
+
+Skynd dig nu af sted.]] },
+
+[518] = { en = "The Crown of Will", title = "Viljens krone",
+objective = "Dræb 14 Crushridge Maulers for Melisara i Tarren Mill.",
+text = [[Mug'Thol og hans Crushridge-ogere har løbet Alteracs ruiner over ende. Det bliver svært at straffe ham for alvor, før vi har tyndet ud i ogerne.
+
+Når de er mørnet, går vi videre.
+
+Forstået? Godt. Af sted med dig.]] },
+
+[5893] = { en = "Coldtooth Supplies", title = "Forsyninger fra Coldtooth",
+objective = "Bring 10 Coldtooth-forsyninger til Hordens kvartermester i Frostwolf Keep.",
+text = [[Coldtooth-minen mod nord var engang et ideelt sted at gemme ekstra forsyninger, men nu hvor kampen mod Stormpike raser, har vi ikke altid krigere nok til at bevogte den. Derfor falder minen ofte i hænderne på Alliancen eller på dem, der bor under jorden ...
+
+Men vi har stadig brug for vores forsyninger, {navn}! Gå til Coldtooth-minen, og hent en ladning til mig. Og hold øje med fjender undervejs. Krigslykken vender hurtigt dér ...]] },
+
+[6985] = { en = "Irondeep Supplies", title = "Forsyninger fra Irondeep",
+objective = "Bring 10 Irondeep-forsyninger til Hordens kvartermester i Frostwolf Keep.",
+text = [[Stormpike-dværgene bruger Irondeep-minen som lager. Jeg vil have dig til at plyndre den og bringe mig forsyningerne. Det bremser Stormpike i Alterac Valley og giver os udstyr, vi har brug for!
+
+Pas på, {navn}. Irondeep-minen ligger dybt inde i Alliancens område, og hvem der har magten over den, skifter lige så let som sneen i Alterac.]] },
+})
+
+-- Winterspring and Felwood
+ns.AddQuests({
+[977] = { en = "Are We There, Yeti?", title = "Er vi der snart, yeti?",
+objective = "Skaf 2 fejlfri yetihorn til Umi Rumplesnicker i Everlook.",
+text = [[Nu har jeg det, jeg skal bruge til at dække de mekaniske dele, så jeg mangler kun én ting. Eller faktisk to. To horn!
+
+De ældste hanner og hunner blandt Ice Thistle-yetierne har de største horn, så det er selvfølgelig dem, jeg vil have. De bor i en hule mod sydøst. Der er masser af dem, så du skulle ikke have svært ved at finde dem.
+
+Husk, at jeg kun vil have de flotteste. Ingen ødelagte eller skrammede horn, tak!]] },
+
+[969] = { en = "Luck Be With You", title = "Må lykken følge dig",
+objective = "Skaf 10 frostmaulskår til Witch Doctor Mau'ari i Everlook.",
+text = [[Ah, jeg ka' se det på dig, mon: Du vil ha' en lykkeamulet. Mau'ari ved det altid!
+
+Mod syd finder du en kløft og kæmper lavet af den hårde is. Nogle gange bærer kæmperne på skårene, men du ka' også selv samle dem op i kløften. De skår, de kaster lyset stærkt tilbage.
+
+Kom med 10 frostmaulskår, så er min lykkeamulet din.]] },
+
+[5054] = { en = "Ursius of the Shardtooth", title = "Ursius af Shardtooth",
+objective = "Storm Shadowhoof i Everlook i Winterspring vil have dig til at dræbe Ursius.",
+text = [[I Winterspring, i de snedækte bjerge mod nordvest, lister en dygtig jæger efter sit bytte ... Jeg taler om Ursius af Shardtooth-bjørnene, et adræt og kløgtigt bæst.
+
+Nu sender jeg dig ud efter ham. Han strejfer om på skråningerne nordvest for Everlook. Find ham, og nedlæg ham, før han opdager, hvad du vil.
+
+Alle, der har udfordret Ursius, fandt hurtigt ud af, at de var byttet, og at han var jægeren. Vær på vagt.]] },
+
+[8464] = { en = "Winterfall Activity", title = "Uro hos Winterfall",
+objective = "Salfa vil have dig til at dræbe 8 Winterfall Shaman, 8 Winterfall Den Watchers og 8 Winterfall Ursa. Salfa står lige uden for indgangen til Timbermaw Hold i Winterspring.",
+text = [[Timbermaw holder sig mest for sig selv, {navn}. Vi lader dem, vi stoler på, passere sikkert, men vi undgår de andre furbolgstammer, så godt vi kan.
+
+På det seneste er Winterfall-stammen blevet mere og mere fjendtlig over for os. De virker rasende, helt opslugt af frygt og had til alt, de ikke forstår.
+
+Jeg må bede dig tynde ud i dem, så de bliver en mindre trussel mod os. Find dem i Winterfall Village langt mod øst.]] },
+
+[5084] = { en = "Falling to Corruption", title = "I fordærvets vold",
+objective = "Led efter spor i Deadwood-furbolgernes lejr i det nordlige Felwood.",
+text = [[Den grønlige væske ... Den minder mig lidt om det slam, jeg så, da jeg rejste gennem Felwood. Og jeg har set Winterfall Runners gå ind i Timbermaw ... Måske har det noget med den flaske at gøre, som du fandt, {navn}.
+
+Der er en stor flok furbolger lige på den anden side af Timbermaw Hold, i Felwood. De kaldes Deadwood-stammen og er blevet fordærvet og drevet til vanvid af dæmonisk magi. Prøv at se dig om der, og find ud af, om Winterfall og Deadwood handler med hinanden.]] },
+
+[97490] = { en = "Halt the Hail", title = "Stop haglen",
+objective = "Led i bakkerne i det sydlige Winterspring efter kæmpen Hailspite, og tag det frostmos, der gror på ham.",
+text = [[Hey, makker, jeg prøver at skille noget skrot ad for at få dele til min maskine, men det hele bliver for varmt.
+
+Jeg ved godt, hvad du tænker. Winterspring? For varmt? Men som du kan se, kører min knuser og resten af maskineriet, og det hoster slemt! Det, de virkelig mangler, er noget til at køle dem ned, som ikke smelter, glider af eller brænder væk.
+
+I bakkerne mod syd vandrer en led kæmpe, vi kalder Hailspite. Gør det af med Hailspite, og bring mig det frostkolde mos, der gror på hans klippestykker.
+
+Det kunne være, det virkede!]] },
+
+[94479] = { en = "One Person's Trash", title = "Den enes skrot",
+objective = "Led i Tainted Foothills efter en, der er interesseret i det stykke metal, du fandt.",
+text = [[Da du samler det rustne metal op, får du øje på en anden og mere skinnende maskindel. Alt andet, der kunne bruges, ser ud til at være taget.
+
+Måske er der nogen i nærheden, som genkender delen eller gerne vil have den.]] },
+})
+
+-- Mount Hyjal
+ns.AddQuests({
+[96830] = { en = "Farsight Guided", title = "Ledt af fjernsynet",
+objective = "Led efter tegn på Horden i den nordvestlige del af Mount Hyjal.",
+text = [[Min økse dryppede stadig af dæmonblod, da jeg hørte et menneske skrige højt over mig.
+
+Jeg så op, og dér hang manden og dinglede i kløerne på en stor kimære. Han kæmpede så vildt imod, at bæstet mistede grebet og tabte ham.
+
+Fra den højde rejser ingen kriger sig igen. Selv fjender fortjener værdighed, så jeg slæbte ham ind i skyggen, hvor han kunne dø i fred.
+
+Selv følger jeg seernes syner. Der er stadig venner i Hyjal, langt mod nordvest.
+
+Find resten af Horden i mit sted. Æren kræver, at jeg bliver her.]] },
+
+[93314] = { en = "The Gods of the Summit", title = "Tindens guder",
+objective = "Udforsk hele Verdant Labyrinth, Undergrove og Southern Peaks på Hyjal Summit.",
+text = [[<Jereman flytter vægten. Fjerene stritter af vrede, og næbbet klaprer af mishag.>
+
+Jeg ved ikke, hvad der venter os her, men noget ved bjerget føles så forkert, som jeg ikke har mærket det i århundreder. Nu hvor jeg har fået Wild Kings magi at føle på egne kløer, ved jeg, at han må stoppes.
+
+Jeg beder blot til, at vi er kommet i tide til at redde de andre vilde guder, der bor her.]] },
+
+[97267] = { en = "Unsullied Owl Statuette", title = "Uplettet uglestatuette",
+objective = "Bring den uplettede uglestatuette til en, der er interesseret.",
+text = [[<Du har fundet en gådefuld uglefigur, mens du udforskede Barrow Deeps. Den er skåret af en usædvanlig og hård sten, og øjnene er to safirer. En svag summen af magi følger et blidt, døende skær fra de to ædelsten.
+
+De Watchers, der holder vagt uden for gangene, vil nok gerne høre om fundet.>]] },
+})
+
+-- Orgrimmar, Blackrock and the battlegrounds
+ns.AddQuests({
+[6385] = { en = "Doras the Wind Rider Master", title = "Vindryttermesteren Doras",
+objective = "Bring Gryshkas brev til Doras i Orgrimmar.",
+text = [[Jeg har skrevet et takkebrev til Zargh. Vil du aflevere det for mig? Hvis du allerede har været i Crossroads og talt med deres vindryttermester, kan du flyve derhen på en vindrytter.
+
+Tag mit brev med til Doras, vindryttermesteren i Orgrimmar, og tal med ham om en tur til Crossroads.]] },
+
+[84156] = { en = "An Earnest Proposition", title = "Et ærligt tilbud",
+objective = "Skaf 15 giftprøver fra Silithus og 20 guld, og bring dem sammen med et sæt af Bæstjægerens Armbind til Mokvar i Orgrimmar.",
+text = [[Hil dig, {klasse}! Jeg kan se på dig, at du har set og udrettet meget her i verden. Alligevel tør jeg vædde på, at du aldrig har set en rustningsdel som denne.
+
+Gør mig en lille tjeneste, så bytter jeg den gerne for et ganske almindeligt sæt armskinner.
+
+Jeg har brug for en god portion gift fra de edderkopper og skorpioner, der lever i Silithus. Bring mig den sammen med et par guldmønter, så klarer jeg byttet.]] },
+
+[4866] = { en = "Mother's Milk", title = "Modermælk",
+objective = "I hjertet af Blackrock Spire finder du Mother Smolderweb. Gå i kamp med hende, og få hende til at forgifte dig. Du bliver nok også nødt til at dræbe hende. Vend tilbage til Ragged John, mens du er forgiftet, så han kan \"malke\" dig.",
+text = [[Det er nok en af de kraftigste gifte i verden, {race}!
+
+På mine ture ind i Spire har jeg hørt Blackrock-folkene snakke om, hvor dødelig den er. De kalder den "Modermælk" efter Mother Smolderweb, den store, grimme edderkop i Skitterweb-hulen.
+
+Og nu til det, jeg skal bruge: en levende prøve af mælken, der flyder rundt i DINE årer. Det er ikke nok, at du bare kommer med kirtlen! Få hende til at forgifte dig, og kom så tilbage til mig!
+
+Og så ... skal du malkes!
+
+<Han gnider sig forventningsfuldt i hænderne.>]] },
+
+[8430] = { en = "Battle of Warsong Gulch", title = "Slaget om Warsong Gulch",
+objective = "Bring 3 af Warsong Gulchs æresmærker til en Horde Warbringer uden for slagmarkerne.",
+text = [[Slaget i Warsong Gulch mod Silverwing Sentinels er af stor betydning. Under dække af at beskytte en skov, der ikke er deres, prøver Alliancen at tage en af Hordens største kilder til tømmer fra os.
+
+Lad det ikke ske, {navn}! Kom tilbage til mig med bevis på, at du har tjent Horden med ære!]] },
+})

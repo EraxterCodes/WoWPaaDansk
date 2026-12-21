@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.8.0
+
+- 27 more quests in Danish, among them the Winter Veil quests.
+- The addon now also notes the hand-in text of a translated quest when that text is still missing.
+
 ## 0.7.0
 
 - Danish names for about 250 more crafting materials: metal, gems, herbs, leather, cloth, enchanting, parts, meat and fish.

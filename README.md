@@ -37,7 +37,7 @@ What we go for:
 | ✅ | Names of crafting materials: metal, gems, herbs, leather, cloth, enchanting, parts, meat and fish |
 | 🔨 | Recipes. A recipe is translated when the thing it makes is |
 | ❌ | Green and white gear |
-| ❌ | Quests. 15 so far, most of them from the undead starting area |
+| 🔨 | Quests. 42 so far: the undead starting area, Winter Veil, and quests around level 60. Hand-in texts are missing for some |
 
 These stay in English on purpose:
 
