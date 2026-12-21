@@ -215,6 +215,10 @@ L.execute('local keep=ticker; buttons.Klassetekster(); while not cancelled do ti
 assert 'med 1905' in g.printed[len(g.printed)], g.printed[len(g.printed)]
 L.execute('boxes.english.set(true); t=Tip{"Arcane Shot"}; posts[1](t)'); eq('eng',g.t.lines[1].text,"Mystisk Skud  |cff909090Arcane Shot|r")
 L.execute('boxes.english.set(false); buttons.Status(); SlashCmdList.WOWPAADANSK("x")')
+L.execute('WoWPaaDanskDB.missing={items={[1]="Hearthstone",[3]="Odd Thing"},spells={[5]={name="Arcane Shot"},[6]={name="Odd Spell"}},quests={[8746]={title="Metzen the Reindeer"},[7]={title="Odd"}}}; ns.CollectEverything()'); m=g.WoWPaaDanskDB.missing
+eq('translated texts leave the list',(m['items'][1],m.spells[5],m.quests[8746]),(None,None,None)); eq('others stay',(m['items'][3],m.spells[6].name,m.quests[7].title),("Odd Thing","Odd Spell","Odd"))
+L.execute('buttons["Manglende tekster"](); boxes.collect.set(false); buttons.Status(); QID=1234 QT="Q"; collector.scripts.OnEvent(collector,"QUEST_DETAIL"); collector.scripts.OnEvent(collector,"PLAYER_LOGIN"); flush()')
+eq('emptied and off',len(list(g.WoWPaaDanskDB.missing.keys())),0); L.execute('boxes.collect.set(true)')
 print('\n'.join(g.printed.values()))
 eq('errors',dict(ns.errors),{})
 print('counts',*(len(list(ns[k].keys())) for k in('spells','items','quests','text','descriptions','ui')),'failures',bad)

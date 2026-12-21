@@ -111,7 +111,8 @@ ns.AddQuests({ [4492] = { en = "Lost!", title = "Faret vild!", objective = "..."
 
 To find texts that need translating, just play. The addon notes your untranslated abilities, items and
 quests in `WTF\Account\<account>\SavedVariables\WoWPaaDansk.lua`, under `missing`. The file is written
-at `/reload` and logout, and nothing leaves your computer. The settings page has a button that adds the
+at `/reload` and logout, and nothing leaves your computer. Texts are taken off the list once they are
+translated. You can turn this off or empty the list on the settings page. The settings page has a button that adds the
 descriptions of all classes' abilities and talents.
 
 Making a pull request? Please [share your list](#sharing-your-list) as well, so the rest can be translated too.

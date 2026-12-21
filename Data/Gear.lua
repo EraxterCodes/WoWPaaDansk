@@ -619,7 +619,7 @@ ns.AddItems({
     ["Volcanic Rock Ring"] = "Ring af Vulkansk Sten", ["Prospector's Woolies"] = "Guldgraverens Uldunderbukser",
     ["Firebelcher"] = "Ildbøvser", ["Feyscale Cloak"] = "Feskælskappe", ["Gargoyle's Bite"] = "Gargoylens Bid",
     ["War Paint Bindings"] = "Krigsmalingens Armbind", ["Talbar Mantle"] = "Talbar-skulderkåbe",
-    ["Quagmire Galoshes"] = "Hængedyndsgaloscher", ["Slick Deviate Leggings"] = "Glatte Afvigerbukser",
+    ["Quagmire Galoshes"] = "Hængedyndsgalocher", ["Slick Deviate Leggings"] = "Glatte Afvigerbukser",
     ["Dagmire Gauntlets"] = "Dagmosens Handsker", ["Sizzle Stick"] = "Sydepind",
     ["Apothecary Gloves"] = "Apotekerhandsker", ["Heat Resistant Mitts"] = "Varmefaste Grydelapper",
     ["Safety Boots"] = "Sikkerhedsstøvler", ["Hammerbone"] = "Hammerknogle",
