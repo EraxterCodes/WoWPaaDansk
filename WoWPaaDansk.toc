@@ -25,6 +25,7 @@ Data\Spells\Warlock.lua
 Data\Spells\Druid.lua
 Data\Items.lua
 Data\Sets.lua
+Data\Gear.lua
 Data\Quests.lua
 Tooltips.lua
 Quests.lua

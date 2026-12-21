@@ -32,7 +32,7 @@ What we go for:
 | ✅ | Names of the racials, including Skyborne |
 | ✅ | Common buttons, menus, stats and tooltip lines |
 | 🔨 | Descriptions of abilities and talents. Many hunter abilities are done, the other classes are next |
-| 🔨 | Named gear: blue, epic and legendary. The class armor sets (dungeon set, tier 1 and tier 2) and the legendaries are done, the rest is next |
+| 🔨 | Named gear: blue, epic and legendary. The class armor sets, the legendaries and most drops from the dungeons, Molten Core, Onyxia and Blackwing Lair are done |
 | ❌ | Consumables: potions, food, elixirs, scrolls |
 | ❌ | Crafting materials and recipes |
 | ❌ | Green and white gear |
@@ -69,6 +69,7 @@ Everything is in the `Data` folder:
 | `Data/Text.lua` | Descriptions (`AddDescriptions`) and short lines with numbers in them (`AddText`) |
 | `Data/Items.lua` | Names of items |
 | `Data/Sets.lua` | Class armor sets and legendaries |
+| `Data/Gear.lua` | Other named gear, by dungeon and raid |
 | `Data/Quests.lua` | Quests |
 | `Data/UI.lua` | Buttons, headings, stats |
 

@@ -90,7 +90,7 @@ import glob
 read=lambda f:open(A+'Data/'+f,encoding='utf8').read()
 SP=''.join(open(f,encoding='utf8').read() for f in sorted(glob.glob(A+'Data/Spells/*.lua')))
 for f in ('Spells','Items','UI','Text'):
-    ks=re.findall(r'\["((?:[^"\\]|\\.)*)"\] = "((?:[^"\\]|\\.)*)"',SP if f=='Spells' else read('Items.lua')+read('Sets.lua') if f=='Items' else read(f+'.lua'))
+    ks=re.findall(r'\["((?:[^"\\]|\\.)*)"\] = "((?:[^"\\]|\\.)*)"',SP if f=='Spells' else ''.join(map(read,('Items.lua','Sets.lua','Gear.lua'))) if f=='Items' else read(f+'.lua'))
     d={}
     for k,v in ks:
         if k in d and d[k]!=v: print('DUP',f,k,d[k],v); bad+=1
