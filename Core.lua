@@ -4,11 +4,16 @@
 local _, ns = ...
 
 ns.version = C_AddOns.GetAddOnMetadata("WoWPaaDansk", "Version") or "?"
-ns.ui, ns.text, ns.spells, ns.items, ns.quests, ns.titles = {}, {}, {}, {}, {}, {}
+ns.ui, ns.text, ns.descriptions, ns.spells, ns.items, ns.quests, ns.titles = {}, {}, {}, {}, {}, {}, {}
 ns.words = {} -- lower-case English word -> Danish word, see Data/Words.lua
+ns.wordKinds = {} -- English word -> the setting it belongs to
 
--- Settings, readable before SavedVariables load. Windows, tooltips and quests ask ns.On(key).
-ns.defaults = { on = true, spells = true, items = true, quests = true, ui = true, english = false, collect = true }
+-- Settings, readable before SavedVariables load. The switches for them are in Settings.lua.
+ns.defaults = {
+    on = true,
+    classes = true, races = true, spells = true, descriptions = true, items = true, quests = true, ui = true,
+    english = false, collect = true,
+}
 
 function ns.Setting(key)
     local db = WoWPaaDanskDB
@@ -17,9 +22,11 @@ function ns.Setting(key)
     return v
 end
 
+local ignoreSettings = false -- while the collector asks what has a translation at all
 function ns.On(key)
-    return ns.Setting("on") and ns.Setting(key)
+    return ignoreSettings or (ns.Setting("on") and ns.Setting(key))
 end
+local On = ns.On
 
 -- Forever hides some texts from addons in combat ("secret values"). Those may not even be
 -- compared, so everything read from the game goes through here first.
@@ -114,12 +121,17 @@ end
 ns.AddUI = Adder(ns.ui)
 ns.AddSpells = Adder(ns.spells)
 ns.AddItems = Adder(ns.items)
-ns.AddText = Adder(ns.text, true)
+ns.AddText = Adder(ns.text, true) -- short fixed lines, on the same switch as AddUI
+ns.AddDescriptions = Adder(ns.descriptions, true)
 
 -- Words are also plain texts of their own ("Hunter" in a list or a heading).
-function ns.AddWords(entries)
-    for english, danish in pairs(entries) do ns.words[english:lower()] = danish end
-    ns.AddUI(entries)
+-- setting is the switch that turns those off: "classes", "races" or "ui".
+function ns.AddWords(setting, entries)
+    for english, danish in pairs(entries) do
+        ns.words[english:lower()] = danish
+        ns.wordKinds[english] = setting
+    end
+    ns.ClearCache()
 end
 
 function ns.AddQuests(entries)
@@ -133,6 +145,7 @@ end
 -------------------------------------------------------------------------------
 --  Looking up. Every function here returns nil when it has no full
 --  translation: a line is shown in Danish or left alone, never half and half.
+--  They also return nil for a category the player has turned off.
 -------------------------------------------------------------------------------
 local ITEM_SUFFIX = {
     ["of the Monkey"] = "Abens", ["of the Eagle"] = "Ørnens", ["of the Bear"] = "Bjørnens",
@@ -147,7 +160,14 @@ local RECIPE = {
     Schematic = "Skema", Manual = "Håndbog", Tome = "Foliant", Codex = "Kodeks", Guide = "Vejledning",
 }
 
+local function Phrase(s) -- fixed texts, classes and races
+    local kind = ns.wordKinds[s]
+    if kind then return On(kind) and ns.words[s:lower()] or nil end
+    return On("ui") and ns.ui[s] or nil
+end
+
 local function ItemName(s)
+    if not On("items") then return end
     local v = ns.items[s]
     if v then return v end
     local kind, made = s:match("^(%a+): (.+)$")
@@ -165,6 +185,7 @@ end
 local SPELL_PREFIX = { ["Teleport: "] = "Teleportér til ", ["Portal: "] = "Portal til " } -- place names stay English
 
 local function SpellName(s)
+    if not On("spells") then return end
     local v = ns.spells[s]
     if v then return v end
     local base = s:match("^Improved (.+)$")
@@ -179,7 +200,7 @@ end
 local Line -- the full lookup for one line of text; used on its own parts below
 
 local function Word(s) -- a class, skill, stat, item or ability inside a longer line
-    return ns.ui[s] or ItemName(s) or SpellName(s)
+    return Phrase(s) or ItemName(s) or SpellName(s)
 end
 
 -- "Warrior, Paladin" and "Rugged Leather (14), Runecloth (10)"
@@ -252,7 +273,7 @@ local function Composed(s)
 
     local amount, stat = s:match("^([%+%-]%d[%d%.,]*%%?) (.+)$")
     if amount then
-        local v = ns.ui[stat]
+        local v = Phrase(stat)
         return v and (DanishNumber(amount) .. " " .. v)
     end
 
@@ -265,12 +286,12 @@ end
 
 local function Templated(s)
     local key, args = Normalise(s)
-    local v = ns.text[key]
+    local v = On("ui") and ns.text[key] or On("descriptions") and ns.descriptions[key]
     return v and Fill(v, args)
 end
 
 function Line(s)
-    local v = ns.ui[s] or Templated(s) or Composed(s)
+    local v = Phrase(s) or Templated(s) or Composed(s)
     if v then return v end
     if s:find("\n", 1, true) then
         local out = {}
@@ -294,13 +315,13 @@ function Line(s)
     return table.concat(out)
 end
 
-local LOOKUPS = { line = Line, item = ItemName, spell = SpellName, title = function(s) return ns.titles[s] end }
+local LOOKUPS = { line = Line, item = ItemName, spell = SpellName, title = function(s) return On("quests") and ns.titles[s] or nil end }
 
 -- ns.Translate(text, "item", "line") tries each kind in turn and returns the Danish text, or nil.
 -- A colour around the whole text is kept. Other markup inside a text only matches exactly.
 function ns.Translate(text, ...)
     text = ns.Readable(text)
-    if not text then return end
+    if not text or not On("on") then return end
     local id = strjoin and strjoin("\1", text, ...) or table.concat({ text, ... }, "\1")
     local hit = cache[id]
     if hit ~= nil then return hit or nil end
@@ -314,7 +335,7 @@ function ns.Translate(text, ...)
     for i = 1, select("#", ...) do
         local kind = select(i, ...)
         if core:find("|", 1, true) then
-            result = ns.ui[core]
+            result = Phrase(core)
         elseif core ~= "" then
             result = LOOKUPS[kind](core)
         end
@@ -329,7 +350,17 @@ function ns.Translate(text, ...)
     return result
 end
 
--- Runs fn and remembers the first error of each kind for /dansk status, so that one
+-- Whether a text has a translation, whatever is turned off.
+function ns.IsTranslated(text, ...)
+    ignoreSettings = true
+    ns.ClearCache()
+    local danish = ns.Translate(text, ...)
+    ignoreSettings = false
+    ns.ClearCache()
+    return danish ~= nil
+end
+
+-- Runs fn and remembers the first error of each kind for the settings page, so that one
 -- surprise in the game's windows cannot fill the screen with errors.
 ns.errors = {}
 function ns.Safely(label, fn, ...)

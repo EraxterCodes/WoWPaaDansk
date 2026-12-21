@@ -4,18 +4,23 @@
 -- letter is kept. Endings go right after it: "{hunter}en" = "jægeren".
 local _, ns = ...
 
-ns.AddWords({
-    -- Classes
+-- Classes
+ns.AddWords("classes", {
     ["Warrior"] = "Kriger", ["Paladin"] = "Paladin", ["Hunter"] = "Jæger", ["Rogue"] = "Slyngel",
     ["Priest"] = "Præst", ["Shaman"] = "Shaman", ["Mage"] = "Magiker", ["Warlock"] = "Heksemester",
     ["Druid"] = "Druide",
+})
 
-    -- Races
+-- Races
+ns.AddWords("races", {
     ["Human"] = "Menneske", ["Dwarf"] = "Dværg", ["Night Elf"] = "Natelver", ["Gnome"] = "Gnom",
     ["Orc"] = "Ork", ["Undead"] = "Udød", ["Tauren"] = "Tauren", ["Troll"] = "Trold",
     ["Skyborne"] = "Himmelbåren",
-    ["Horde"] = "Horden", ["Alliance"] = "Alliancen",
+})
 
+-- Other words
+ns.AddWords("ui", {
+    ["Horde"] = "Horden", ["Alliance"] = "Alliancen",
     -- "Arkan" is not a word anybody says
     ["Arcane"] = "Mystisk",
 })

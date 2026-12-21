@@ -5,15 +5,24 @@
 local _, ns = ...
 
 local MAX_DEPTH = 12
-local seen = setmetatable({}, { __mode = "k" }) -- FontString -> the text it had after the last look
+-- FontString -> { english =, shown = }: what the game wrote, and what stands there now
+local seen = setmetatable({}, { __mode = "k" })
+
+function ns.SetDanish(region, danish)
+    seen[region] = { english = ns.Readable(region:GetText()), shown = danish }
+    region:SetText(danish)
+end
 
 local function TranslateRegion(region, ...)
     if region:GetObjectType() ~= "FontString" then return end
     local text = ns.Readable(region:GetText())
-    if not text or seen[region] == text then return end
+    if not text or (seen[region] and seen[region].shown == text) then return end
     local danish = ns.Translate(text, ...)
-    if danish then region:SetText(danish) end
-    seen[region] = danish or text
+    if danish then
+        ns.SetDanish(region, danish)
+    else
+        seen[region] = { english = text, shown = text }
+    end
 end
 
 -- Everything written in a window, except in boxes the player types in.
@@ -31,32 +40,44 @@ local function TranslateFrame(frame, ...)
 end
 ns.TranslateFrame = TranslateFrame
 
--- Window -> its setting, and what its texts can be. Not in the list on purpose:
+-- Window -> what its texts can be. Not in the list on purpose:
 --   the auction house, whose search only knows English names;
 --   the objective tracker, action bars, unit frames and nameplates, which the game protects.
 local WINDOWS = {
-    GameMenuFrame = { "ui", "line" },
-    CharacterFrame = { "ui", "line" },
-    PlayerSpellsFrame = { "spells", "line", "spell" },
-    ClassTrainerFrame = { "spells", "line", "spell", "item" },
-    MerchantFrame = { "items", "line", "item" },
-    GossipFrame = { "quests", "line", "title" },
-    QuestFrame = { "quests", "line", "title", "item", "spell" },
-    FriendsFrame = { "ui", "line" },
-    MailFrame = { "ui", "line" },
-    BankFrame = { "ui", "line" },
-    AddonList = { "ui", "line" },
+    GameMenuFrame = { "line" },
+    CharacterFrame = { "line" },
+    PlayerSpellsFrame = { "line", "spell" },
+    ClassTrainerFrame = { "line", "spell", "item" },
+    MerchantFrame = { "line", "item" },
+    GossipFrame = { "line", "title" },
+    QuestFrame = { "line", "title", "item", "spell" },
+    FriendsFrame = { "line" },
+    MailFrame = { "line" },
+    BankFrame = { "line" },
+    AddonList = { "line" },
 }
 
 local function Refresh()
     for name, w in pairs(WINDOWS) do
         local frame = _G[name]
-        if frame and frame:IsVisible() and ns.On(w[1]) then
-            ns.Safely(name, TranslateFrame, frame, unpack(w, 2))
+        if frame and frame:IsVisible() then
+            ns.Safely(name, TranslateFrame, frame, unpack(w))
         end
     end
 end
 ns.RefreshWindows = Refresh
+
+-- After a setting has changed: open windows go back to English and are then translated anew.
+function ns.SettingsChanged()
+    for region, was in pairs(seen) do
+        if was.english and was.english ~= was.shown and ns.Readable(region:GetText()) == was.shown then
+            region:SetText(was.english)
+        end
+    end
+    wipe(seen)
+    ns.ClearCache()
+    Refresh()
+end
 
 -- Pages, tabs and lists are filled again as the player clicks around in a window, so an open
 -- window is looked over a few times a second. Text that has not changed costs one comparison.

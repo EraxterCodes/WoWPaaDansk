@@ -17,6 +17,14 @@ registry={}; EventRegistry={RegisterCallback=function(_,e,f) registry[e]=f end}
 Enum={TooltipDataType={Item=0,Spell=1,UnitAura=7,PetAction=11,Totem=18,Toy=19,Macro=25},SpellBookSpellBank={Player=0}}
 TooltipDataProcessor={AddTooltipPostCall=function(t,f) posts[t]=f end}
 SlashCmdList={}
+wipe=function(t) for k in pairs(t) do t[k]=nil end end
+boxes={}; buttons={}; headers={}
+Settings={RegisterVerticalLayoutCategory=function(n) return {GetID=function() return 77 end},{AddInitializer=function(_,i) end} end,
+ RegisterProxySetting=function(c,v,t,n,d,get,set) assert(type(d)==t and type(n)=="string",v); return {v=v,get=get,set=set} end,
+ CreateCheckbox=function(c,x) boxes[#boxes+1]=x; boxes[x.v:sub(13)]=x end, RegisterAddOnCategory=function() registered=true end,
+ NotifyUpdate=function(v) notified=v end, OpenToCategory=function(id) opened=id end}
+CreateSettingsListSectionHeaderInitializer=function(n) return n end
+CreateSettingsButtonInitializer=function(n,t,f,tip,s) assert(s~=nil); buttons[n]=f end
 UnitName=function() return "Test-Navn" end
 UnitClass=function() return "Hunter","HUNTER" end
 UnitRace=function() return "Troll","Troll" end
@@ -73,7 +81,7 @@ def eq(name,got,want):
     if got!=want: bad+=1; print('FAIL',name,'\n  got ',repr(got),'\n  want',repr(want))
 T=lambda s,*k: ns.Translate(s,*(k or ('line',)))
 # data checks
-for en,da in ns.text.items():
+for en,da in list(ns.text.items())+list(ns.descriptions.items()):
     n=len(re.findall('[#@]',en)); used=set(map(int,re.findall(r'\{(\d+)\}',da)))
     if used!=set(range(1,n+1)): bad+=1; print('PLACEHOLDER',en,'=>',da)
 dups=0
@@ -115,15 +123,15 @@ SAME={'Regeneration','Inspiration','Inferno','Ruin'} # the same word in Danish
 for n in open(A+'tests/class_spells.txt',encoding='utf8').read().split('\n')[:-1]+RACIALS:
     if not T(n,'spell') and n not in SAME: bad+=1; print('NO DANISH NAME',n)
 known={w for w in ns.words.keys()}
-for kind in ('ui','text','spells','items'):
+for kind in ('ui','text','descriptions','spells','items'):
     for en,da in ns[kind].items():
         if 'arkan' in da.lower(): bad+=1; print('ARKAN',en)
         for w in re.findall(r'\{([A-Za-z][^{}]*)\}',da):
             if w.lower() not in known and not ns.spells[w]: bad+=1; print('UNKNOWN WORD',en,w)
 # one word changes everywhere
-L.execute('ns.AddWords({Hunter="Vildtdræber"})')
+L.execute('ns.AddWords("classes",{Hunter="Vildtdræber"})')
 eq('word ui',T('Classes: Hunter'),'Klasser: Vildtdræber'); eq('word spell',T("Hunter's Mark",'spell'),'Vildtdræberens Mærke'); eq('word quest',ns.FillQuestText('{klasse}, {Klasse}'),'vildtdræber, Vildtdræber')
-L.execute('ns.AddWords({Hunter="Jæger"})')
+L.execute('ns.AddWords("classes",{Hunter="Jæger"})')
 eq('rank name',T('Deadly Poison IV','spell'),'Dødelig Gift IV'); eq('teleport',T('Teleport: Orgrimmar','spell'),'Teleportér til Orgrimmar')
 eq('race',ns.FillQuestText('{race}'),'trold')
 # talent tooltip: lines added after the ability data
@@ -148,17 +156,38 @@ e=New("EditBox",nil,GameMenuFrame); es=New("FontString",nil,e); es.text="Name"; 
 ticker(); ticker()''')
 eq('menu',g.fs.text,"Log ud"); eq('once',g.fs.sets,1); eq('edit',g.es.text,"Name")
 L.execute('fs.text="Options"; ticker()'); eq('redo',g.fs.text,"Indstillinger")
-L.execute('SlashCmdList.WOWPAADANSK("menuer"); fs.text="Options"; ticker()'); eq('off',g.fs.text,"Options"); L.execute('SlashCmdList.WOWPAADANSK("menuer")')
+L.execute('fs.text="Options"; ticker(); boxes.ui.set(false); ticker()'); eq('off, back to English at once',g.fs.text,"Options"); L.execute('boxes.ui.set(true)'); eq('on again',g.fs.text,"Indstillinger")
+# one switch per category; the others keep working
+def off(key,*texts):
+    L.execute('boxes.%s.set(false)'%key)
+    for t,k in texts: eq(key+' off: '+t,T(t,k),None)
+    others={'classes':('Hunter','line'),'races':('Orc','line'),'spells':('Arcane Shot','spell'),'descriptions':("+10 Attack Power.",'line'),'items':('Hearthstone','item'),'quests':('Rude Awakening','title'),'ui':('Options','line')}
+    for o,(t,k) in others.items():
+        if (T(t,k) is None)!=(o==key): bad_(key,o)
+    L.execute('boxes.%s.set(true)'%key)
+def bad_(a,b):
+    global bad
+    bad+=1; print('SWITCH',a,'affects',b)
+off('classes',('Classes: Hunter, Rogue','line')); off('races',('Races: Orc','line')); off('spells',('Improved Arcane Shot','spell')); off('descriptions',('Equip: Improves your chance to get a critical strike by 1%.','line'))
+off('items',('Pattern: Tough Scorpid Boots','item')); off('quests'); off('ui',('35 yd range','line'))
+assert len(list(g.boxes.values()))==20 and g.registered
+L.execute('boxes.classes.set(false)'); eq('quest class',ns.FillQuestText('{klasse}'),'Hunter'.lower()); L.execute('boxes.classes.set(true)')
+L.execute('QID=363 QT="Rude Awakening"; QuestInfo_Display({},D); boxes.quests.set(false)'); eq('quest back',g.QuestInfoDescriptionText.text,"About"); L.execute('boxes.quests.set(true)')
+# commands
+L.execute('SlashCmdList.WOWPAADANSK("")'); eq('all off',(T('Hunter'),T('Arcane Shot','spell'),g.notified),(None,None,'WoWPaaDansk_on'))
+eq('known while off',ns.IsTranslated('Arcane Shot','spell'),True); L.execute('SlashCmdList.WOWPAADANSK("")'); eq('all on',T('Hunter'),'Jæger')
+L.execute('SlashCmdList.WOWPAADANSK("settings")'); eq('opens',g.opened,77)
+L.execute('opened=nil; combat=true; SlashCmdList.WOWPAADANSK("settings"); combat=false'); eq('not in combat',g.opened,None)
 # collect
 L.execute('collector.scripts.OnEvent(collector,"PLAYER_LOGIN"); flush(); QID=1234 QT="Q"; collector.scripts.OnEvent(collector,"QUEST_DETAIL"); collector.scripts.OnEvent(collector,"QUEST_COMPLETE")')
 m=g.WoWPaaDanskDB.missing
 eq('items',dict(m['items']),{2:"Weird Thing"}); eq('spells',list(m.spells.keys()),[11]); eq('quests',sorted(m.quests.keys()),[999,1234])
 eq('name out',m.quests[1234].text+m.quests[1234].done+m.quests[999].text,"Hello <name>, brave one.Done, <name>.Text for <name>")
-L.execute('local keep=ticker; SlashCmdList.WOWPAADANSK("klasser"); while not cancelled do ticker() end; flush(); ticker=keep')
+L.execute('local keep=ticker; buttons.Klassetekster(); while not cancelled do ticker() end; flush(); ticker=keep')
 assert 'med 1905' in g.printed[len(g.printed)], g.printed[len(g.printed)]
-L.execute('SlashCmdList.WOWPAADANSK("engelsk"); t=Tip{"Arcane Shot"}; posts[1](t)'); eq('eng',g.t.lines[1].text,"Mystisk Skud  |cff909090Arcane Shot|r")
-L.execute('SlashCmdList.WOWPAADANSK("engelsk"); SlashCmdList.WOWPAADANSK("status"); SlashCmdList.WOWPAADANSK("")')
+L.execute('boxes.english.set(true); t=Tip{"Arcane Shot"}; posts[1](t)'); eq('eng',g.t.lines[1].text,"Mystisk Skud  |cff909090Arcane Shot|r")
+L.execute('boxes.english.set(false); buttons.Status(); SlashCmdList.WOWPAADANSK("x")')
 print('\n'.join(g.printed.values()))
 eq('errors',dict(ns.errors),{})
-print('counts',*(len(list(ns[k].keys())) for k in('spells','items','quests','text','ui')),'failures',bad)
+print('counts',*(len(list(ns[k].keys())) for k in('spells','items','quests','text','descriptions','ui')),'failures',bad)
 sys.exit(1 if bad else 0)

@@ -3,11 +3,11 @@ local _, ns = ...
 
 -- {navn}, {klasse} and {race} in a quest text; {Klasse} at the start of a sentence
 local function Fill(text)
-    local class, race = UnitClass("player"):lower(), UnitRace("player"):lower()
+    local class, race = UnitClass("player"):lower(), UnitRace("player"):lower() -- "hunter", "night elf"
     local words = {
         navn = UnitName("player"),
-        klasse = ns.words[class] and ns.Resolve("{" .. class .. "}") or class,
-        race = ns.words[race] and ns.Resolve("{" .. race .. "}") or race,
+        klasse = ns.On("classes") and ns.words[class] and ns.Resolve("{" .. class .. "}") or class,
+        race = ns.On("races") and ns.words[race] and ns.Resolve("{" .. race .. "}") or race,
     }
     return (ns.Resolve(text):gsub("{(%a+)}", function(word)
         if words[word] then return words[word] end
@@ -27,7 +27,7 @@ end
 ns.QuestEntry = Entry
 
 local function Put(fs, danish)
-    if fs and danish and fs:IsShown() then fs:SetText(Fill(danish)) end
+    if fs and danish and fs:IsShown() then ns.SetDanish(fs, Fill(danish)) end
 end
 
 local function CurrentQuest()
@@ -39,8 +39,7 @@ local function CurrentQuest()
 end
 
 local function OnQuestInfo(_, parent)
-    if not ns.On("quests") then return end
-    local q = Entry(CurrentQuest())
+    local q = ns.On("quests") and Entry(CurrentQuest())
     if q then
         Put(QuestInfoTitleHeader, q.title)
         Put(QuestInfoObjectivesText, q.objective)
@@ -56,9 +55,8 @@ hooksecurefunc("QuestInfo_Display", function(...)
 end)
 
 QuestFrameProgressPanel:HookScript("OnShow", function(panel)
-    if not ns.On("quests") then return end
     ns.Safely("quest progress", function()
-        local q = Entry(GetQuestID(), GetTitleText())
+        local q = ns.On("quests") and Entry(GetQuestID(), GetTitleText())
         if q then
             Put(QuestProgressTitleText, q.title)
             Put(QuestProgressText, q.progress)

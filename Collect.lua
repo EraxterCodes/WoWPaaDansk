@@ -33,15 +33,15 @@ end
 
 local function Item(id)
     local name = id and ns.Readable(C_Item.GetItemNameByID(id))
-    if name and not ns.Translate(name, "item") then Store("items", id, name) end
+    if name and not ns.IsTranslated(name, "item") then Store("items", id, name) end
 end
 
 local function Spell(id)
     local name = id and ns.Readable(C_Spell.GetSpellName(id))
     if not name then return end
     local text = ns.Readable(C_Spell.GetSpellDescription(id))
-    local knowsText = not text or ns.Translate(text, "line")
-    if knowsText and ns.Translate(name, "spell") then return end
+    local knowsText = not text or ns.IsTranslated(text, "line")
+    if knowsText and ns.IsTranslated(name, "spell") then return end
     Store("spells", id, { name = name, text = text })
 end
 
@@ -88,6 +88,7 @@ events:SetScript("OnEvent", function(_, event, name)
         WoWPaaDanskDB = WoWPaaDanskDB or {}
         WoWPaaDanskDB.settings = WoWPaaDanskDB.settings or {}
         WoWPaaDanskDB.missing = WoWPaaDanskDB.missing or {}
+        ns.Safely("settings page", ns.RegisterSettings)
         return
     end
     if not ns.Setting("collect") then return end

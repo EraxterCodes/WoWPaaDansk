@@ -1,4 +1,4 @@
--- /dansk klasser: notes the English descriptions of every class ability and talent that has no
+-- A button on the settings page: notes the English descriptions of every class ability and talent that has no
 -- Danish yet, for all nine classes at once. The game knows them all, whatever class is played.
 -- A tool for translating: it only runs when asked, and the result is written at /reload.
 local _, ns = ...

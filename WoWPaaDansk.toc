@@ -1,6 +1,6 @@
 ## Interface: 16001
 ## Title: WoW|cffc8102ePå|rDansk
-## Notes: Translates World of Warcraft: Forever into Danish: abilities, items, tooltips, quests and menus. Type /dansk
+## Notes: Translates World of Warcraft: Forever into Danish: abilities, items, tooltips, quests and menus. Type /wpd settings
 ## Author: Oliver
 ## Version: @project-version@
 ## X-Curse-Project-ID: 1893025
@@ -30,4 +30,4 @@ Quests.lua
 Windows.lua
 Collect.lua
 ClassTexts.lua
-Commands.lua
+Settings.lua

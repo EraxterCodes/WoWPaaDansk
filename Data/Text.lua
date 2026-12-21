@@ -28,7 +28,7 @@ ns.AddText({
 })
 
 -- What gear does
-ns.AddText({
+ns.AddDescriptions({
     ["+# Attack Power."] = "+{1} angrebskraft.",
     ["+# ranged Attack Power."] = "+{1} angrebskraft på afstand.",
     ["Increases attack power by #."] = "Øger angrebskraften med {1}.",
@@ -55,7 +55,7 @@ ns.AddText({
 })
 
 -- Hunter abilities
-ns.AddText({
+ns.AddDescriptions({
     ["Automatically shoots the target until cancelled."] = "Skyder automatisk på målet, indtil du stopper.",
     ["An instant shot that causes # Arcane damage."] = "Et øjeblikkeligt skud, der giver {1} {arcane} skade.",
     ["An aimed shot that increases ranged damage by #."] = "Et sigtet skud, der øger skaden på afstand med {1}.",

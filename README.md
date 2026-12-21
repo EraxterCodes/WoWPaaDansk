@@ -12,7 +12,7 @@ The game client must run in English. Hold Alt before you point at something to r
 
 - **A better translation:** the English name, what it says now, and what you think it should say.
 - **Something still in English:** what it is and where you saw it. A screenshot helps.
-- **A bug:** what you did, what happened, and what `/dansk status` shows.
+- **A bug:** what you did, what happened, and what *Vis status* on the settings page shows.
 
 **Pull requests are welcome too**, from one funny spell name to a whole dungeon of items. See
 [Adding translations](#adding-translations).
@@ -45,17 +45,18 @@ These stay in English on purpose:
   protects or hides these from addons.
 - Names of places, creatures and people, for now.
 
-## Commands
+## Settings
 
 | Command | What it does |
 | --- | --- |
-| `/dansk` | Lists the commands |
-| `/dansk til`, `/dansk fra` | Turns the whole translation on or off |
-| `/dansk evner`, `ting`, `quests`, `menuer` | Turns one part on or off |
-| `/dansk engelsk` | Shows the English name next to the Danish one in tooltips |
-| `/dansk status` | How much is translated, what is missing, and any errors |
-| `/dansk saml` | Turns the list of missing texts (see below) on or off |
-| `/dansk klasser` | For translators: lists the untranslated descriptions of all classes' abilities and talents |
+| `/wpd` | Turns the whole translation on or off |
+| `/wpd settings` | Opens the settings |
+
+On the settings page you can turn each category on or off: class names, races, abilities and talents,
+descriptions, items, quests, and menus and fixed texts. You can also show the English name next to the
+Danish one, and see how much is translated.
+
+There are no other commands. New options go on the settings page.
 
 ## Adding translations
 
@@ -65,7 +66,7 @@ Everything is in the `Data` folder:
 | --- | --- |
 | `Data/Words.lua` | Classes, races and shared words such as Arcane |
 | `Data/Spells/` | Names of abilities and talents, one file per class |
-| `Data/Text.lua` | Descriptions and other lines with numbers in them |
+| `Data/Text.lua` | Descriptions (`AddDescriptions`) and short lines with numbers in them (`AddText`) |
 | `Data/Items.lua` | Names of items |
 | `Data/Quests.lua` | Quests |
 | `Data/UI.lua` | Buttons, headings, stats |
@@ -74,21 +75,22 @@ Everything is in the `Data` folder:
 ns.AddSpells({ ["Arcane Shot"] = "{Arcane} Skud" })
 ns.AddItems({ ["Hearthstone"] = "Hjemsten" })
 ns.AddUI({ ["Quest Log"] = "Questlog" })
-ns.AddText({ ["Stings the target, causing # Nature damage over @."] =
-             "Stikker målet og giver {1} naturskade over {2}." })
+ns.AddDescriptions({ ["Stings the target, causing # Nature damage over @."] =
+                     "Stikker målet og giver {1} naturskade over {2}." })
 ns.AddQuests({ [4492] = { en = "Lost!", title = "Faret vild!", objective = "...", text = "...",
                           progress = "...", done = "..." } })
 ```
 
 - `{Hunter}` or `{hunter}` becomes "Jæger" or "jæger" from `Data/Words.lua`, so one change there updates the
   whole addon. `{Aimed Shot}` gives the Danish name of an ability in the same way.
-- In `AddText`, `#` is a number and `@` a duration such as "15 sec". `{1}`, `{2}` put them back.
+- In `AddText` and `AddDescriptions`, `#` is a number and `@` a duration such as "15 sec". `{1}`, `{2}` put them back.
 - A line is translated completely or left in English, never half and half.
 - New files must be listed in `WoWPaaDansk.toc`, before `Tooltips.lua`.
 
 To find texts that need translating, just play. The addon notes your untranslated abilities, items and
 quests in `WTF\Account\<account>\SavedVariables\WoWPaaDansk.lua`, under `missing`. The file is written
-at `/reload` and logout, and nothing leaves your computer.
+at `/reload` and logout, and nothing leaves your computer. The settings page has a button that adds the
+descriptions of all classes' abilities and talents.
 
 Check your change with `pip install lupa` and `python tests/test.py`.
 

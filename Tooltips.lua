@@ -41,14 +41,14 @@ for name, kind in pairs(KINDS) do
     local type = Enum.TooltipDataType[name]
     if type then
         TooltipDataProcessor.AddTooltipPostCall(type, function(tip)
-            if ns.On(kind .. "s") then ns.Safely("tooltip " .. name, TranslateTooltip, tip, kind) end
+            ns.Safely("tooltip " .. name, TranslateTooltip, tip, kind)
         end)
     end
 end
 
 -- Button help ("Character Info") is written line by line, without tooltip data.
 GameTooltip:HookScript("OnShow", function(tip)
-    if tip.processingInfo or not ns.On("ui") then return end
+    if tip.processingInfo then return end
     ns.Safely("help tooltip", function()
         if tip:IsForbidden() or IsAltKeyDown() then return end
         for i = 1, tip:NumLines() do
@@ -66,7 +66,6 @@ end)
 
 -- Talents: the game adds the cost and the "Click to learn" line after everything above has run.
 EventRegistry:RegisterCallback("TalentDisplay.TooltipCreated", function(_, _, tip)
-    if not ns.On("spells") then return end
     ns.Safely("talent tooltip", function()
         TranslateTooltip(tip, "spell")
         tip:Show() -- fits the box to the Danish text
