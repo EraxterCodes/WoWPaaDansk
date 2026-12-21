@@ -96,7 +96,7 @@ ns.AddItems({
     ["Heart of Noxxion"] = "Noxxions Hjerte", ["Noxxion's Shackles"] = "Noxxions Lænker",
     ["Thornstone Sledgehammer"] = "Tornestensforhammer", ["Phytoskin Spaulders"] = "Plantehudsskulderstykker",
     ["Satyrmane Sash"] = "Satyrmankeskærf", ["Fist of Stone"] = "Stennæve",
-    ["Grovekeeper's Drape"] = "Lundvogterens Drapering", ["Claw of Celebras"] = "Celebras' Klo",
+    ["Grovekeeper's Drape"] = "{Grovekeeper}ens Drapering", ["Claw of Celebras"] = "Celebras' Klo",
     ["Soothsayer's Headdress"] = "Sandsigerens Hovedpynt",
     ["Infernal Trickster Leggings"] = "Den Djævelske Gavtyvs Bukser", ["Helm of the Mountain"] = "Bjergets Hjelm",
     ["Dragon's Call"] = "Dragens Kald", ["Horns of Eranikus"] = "Eranikus' Horn",

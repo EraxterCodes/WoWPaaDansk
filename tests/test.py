@@ -91,7 +91,7 @@ read=lambda f:open(A+'Data/'+f,encoding='utf8').read()
 SP=''.join(open(f,encoding='utf8').read() for f in sorted(glob.glob(A+'Data/Spells/*.lua')))
 DE=''.join(open(f,encoding='utf8').read() for f in sorted(glob.glob(A+'Data/Descriptions/*.lua')))
 for f in ('Spells','Items','UI','Text'):
-    ks=re.findall(r'\["((?:[^"\\]|\\.)*)"\] = "((?:[^"\\]|\\.)*)"',SP if f=='Spells' else ''.join(map(read,('Items.lua','Sets.lua','Gear.lua','Consumables.lua','Materials.lua'))) if f=='Items' else read(f+'.lua')+(DE if f=='Text' else ''))
+    ks=re.findall(r'\["((?:[^"\\]|\\.)*)"\] = "((?:[^"\\]|\\.)*)"',SP if f=='Spells' else ''.join(map(read,('Items.lua','Sets.lua','Gear.lua','Raids.lua','Consumables.lua','Materials.lua'))) if f=='Items' else read(f+'.lua')+(DE if f=='Text' else ''))
     d={}
     for k,v in ks:
         if k in d and d[k]!=v: print('DUP',f,k,d[k],v); bad+=1
@@ -126,6 +126,10 @@ for en,da in {
  "Distract the target, causing threat.  More effective than Distracting Shot (Rank 2).":"Afleder målet og skaber trussel. Mere effektiv end Afledende Skud (rang 2).",
 }.items(): eq(en,T(en),da)
 eq('item',T("|cff1eff00Pattern: Tough Scorpid Boots|r",'item'),"|cff1eff00Mønster: Seje Skorpionstøvler|r")
+eq('book',T("Codex: Prayer of Fortitude II",'item'),"Kodeks: Bøn om Standhaftighed II")
+eq('book',T("Tome of Frost Ward V",'item'),"Foliant: Frostskærm V")
+eq('raid',T("Grovekeeper Cowl",'item'),"Lundvogterens Hætte")
+eq('raid',T("Yjn'raathma, Sword of the Still Wind",'item'),"Yjn'raathma, Den Stille Vinds Sværd")
 eq('set',T("Beaststalker Armor (3/8)"),"Bæstjægerens Rustning (3/8)")
 eq('set piece',T("|cffa335eeHelm of Might|r",'item'),"|cffa335eeMagtens Hjelm|r")
 eq('glossary',(T('Behemoth Bones','item'),T('Behemoth'),T('Devilsaur Gauntlets','item')),('Stormonsterknogler',None,'Djævlesaurhandsker'))

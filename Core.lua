@@ -159,6 +159,7 @@ local ITEM_SUFFIX = {
 local RECIPE = {
     Pattern = "Mønster", Recipe = "Opskrift", Plans = "Tegning", Formula = "Formel",
     Schematic = "Skema", Manual = "Håndbog", Tome = "Foliant", Codex = "Kodeks", Guide = "Vejledning",
+    Book = "Bog",
 }
 
 local function Phrase(s) -- fixed texts, classes and races
@@ -174,6 +175,10 @@ local function ItemName(s)
     local kind, made = s:match("^(%a+): (.+)$")
     if kind and RECIPE[kind] then
         v = ItemName(made) or ns.spells[made]
+        if not v then
+            local spell, rank = made:match("^(.+) ([IVX]+)$") -- "Codex: Prayer of Fortitude II"
+            v = spell and ns.spells[spell] and (ns.spells[spell] .. " " .. rank)
+        end
         return v and (RECIPE[kind] .. ": " .. v)
     end
     local plain, rank = s:match("^(.+) ([IVX]+)$") -- "Scroll of Stamina IV"

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.0
+
+- Danish names for the raid loot that is new in Forever: Hyjal Summit, The Barrow Deeps and Onyxia's Lair.
+- Books that teach a rank of an ability, such as Codex: Prayer of Fortitude II, are translated.
+- Danish names for the new tier 1 sets of all nine classes, and the corrupted pieces they come from.
+
 ## 0.8.0
 
 - 27 more quests in Danish, among them the Winter Veil quests.

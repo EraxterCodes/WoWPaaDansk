@@ -35,4 +35,6 @@ ns.AddWords(nil, {
     ["Runecloth"] = "Runestof", ["Felcloth"] = "Dæmonstof", ["Dragonscale"] = "Drageskæl",
     ["Shadowcraft"] = "Skyggekunst", ["Dreadmist"] = "Rædselståge", ["Netherwind"] = "Nethervind",
     ["Bloodfang"] = "Blodtand", ["Felheart"] = "Dæmonhjerte", ["Scorpid"] = "Skorpion",
+    ["Wildstalker"] = "Vildtsniger", ["Grimstitch"] = "Dystersting", ["Spiritcaller"] = "Åndekalder",
+    ["Manaflare"] = "Manaflamme", ["Demonheart"] = "Djævlehjerte", ["Grovekeeper"] = "Lundvogter",
 })
