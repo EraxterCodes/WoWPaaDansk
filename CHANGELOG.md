@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.0
+
+- Danish names for named gear from the dungeons, Molten Core, Onyxia, Blackwing Lair and world drops.
+
 ## 0.3.0
 
 - Danish names for the class armor sets: the first dungeon set, tier 1 and tier 2 for all nine classes.
