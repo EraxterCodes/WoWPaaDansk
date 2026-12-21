@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.10.1
+
+- The README explains how to share the list of missing translations the addon makes while you play.
+
 ## 0.10.0
 
 - Danish names for the loot of the nine dungeons that are new in Forever.
