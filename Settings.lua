@@ -16,7 +16,8 @@ local CATEGORIES = {
 local OTHER = {
     { "english", "Vis også det engelske navn", "Skriver det engelske navn ved siden af det danske i værktøjstip." },
     { "collect", "Notér manglende tekster",
-        "Gemmer engelske tekster uden oversættelse i en fil på din egen computer, så de kan oversættes senere." },
+        "Gemmer engelske tekster uden oversættelse i en lille fil på din egen computer, så de kan oversættes senere. "
+        .. "Slå det fra, hvis du ikke vil have, at filen vokser. Tryk på Tøm liste for at slette det, der allerede er gemt." },
 }
 
 local function Say(text)
@@ -39,7 +40,7 @@ function ns.Set(key, value)
 end
 
 local function ShowStatus()
-    ns.Safely("collect", ns.CollectEverything)
+    if ns.Setting("collect") then ns.Safely("collect", ns.CollectEverything) end
     Say(("version %s er %s."):format(ns.version, ns.Setting("on") and "slået til" or "slået fra"))
     print(("  Oversat: %d evner, %d genstande, %d quests, %d beskrivelser, %d andre tekster."):format(
         Count(ns.spells), Count(ns.items), Count(ns.quests), Count(ns.descriptions),
@@ -85,6 +86,10 @@ function ns.RegisterSettings()
     Button("Status", "Vis status", ShowStatus, "Skriver i chatten, hvad der er oversat, hvad der mangler, og eventuelle fejl.")
     Button("Klassetekster", "Hent tekster", CollectClasses,
         "Til oversættere: noterer de engelske beskrivelser af alle klassers evner og talenter. Skriv /reload bagefter.")
+    Button("Manglende tekster", "Tøm liste", function()
+        ns.ForgetMissing()
+        Say("listen er tømt. Skriv /reload for at gøre filen mindre.")
+    end, "Sletter listen over engelske tekster uden oversættelse. Dine indstillinger og oversættelserne bliver.")
 
     Settings.RegisterAddOnCategory(category)
     categoryID = category:GetID()

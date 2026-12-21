@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.10.2
+
+- The list of missing translations stays small: texts are taken off it once they are translated.
+- New button on the settings page that empties the list. The switch *Notér manglende tekster* turns collecting off, and *Vis status* now respects it.
+
 ## 0.10.1
 
 - The README explains how to share the list of missing translations the addon makes while you play.

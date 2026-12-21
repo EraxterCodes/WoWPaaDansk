@@ -54,6 +54,30 @@ end
 
 ns.CollectSpell = Spell
 
+-- Takes out what has been translated since it was noted, so the file stays small.
+local function Prune()
+    local missing = WoWPaaDanskDB.missing
+    for id, name in pairs(missing.items or {}) do
+        if ns.IsTranslated(name, "item") then missing.items[id] = nil end
+    end
+    for id, spell in pairs(missing.spells or {}) do
+        if ns.IsTranslated(spell.name, "spell") and (not spell.text or ns.IsTranslated(spell.text, "line")) then
+            missing.spells[id] = nil
+        end
+    end
+    for id, quest in pairs(missing.quests or {}) do
+        local known, lacks = ns.quests[id], false
+        for field in pairs(quest) do
+            if not known or not known[field] and field ~= "title" then lacks = true end
+        end
+        if not lacks then missing.quests[id] = nil end
+    end
+end
+
+function ns.ForgetMissing()
+    WoWPaaDanskDB.missing = {}
+end
+
 -- What the character has: spellbook, worn gear, bags and quest log.
 local function EachSpell(fn)
     local bank = Enum.SpellBookSpellBank.Player
@@ -68,6 +92,7 @@ end
 
 local function Everything()
     if InCombatLockdown() then return end
+    Prune()
     EachSpell(Spell)
     for slot = 1, 19 do Item(GetInventoryItemID("player", slot)) end
     for bag = 0, 5 do
