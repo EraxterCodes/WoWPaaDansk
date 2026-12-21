@@ -127,6 +127,7 @@ for en,da in {
 eq('item',T("|cff1eff00Pattern: Tough Scorpid Boots|r",'item'),"|cff1eff00Mønster: Seje Skorpionstøvler|r")
 eq('set',T("Beaststalker Armor (3/8)"),"Bæstjægerens Rustning (3/8)")
 eq('set piece',T("|cffa335eeHelm of Might|r",'item'),"|cffa335eeMagtens Hjelm|r")
+eq('glossary',(T('Behemoth Bones','item'),T('Behemoth'),T('Devilsaur Gauntlets','item')),('Stormonsterknogler',None,'Djævlesaurhandsker'))
 eq('hour',T("Increases the target's Intellect by 31 for 1 |4hour:hrs;."),"Øger målets intellekt med 31 i 1 t.")
 eq('hours',T("Increases the target's Intellect by 31 for 2 |4hour:hrs;."),T("Increases the target's Intellect by 31 for 2 hrs."))
 eq('big C',T("|CFFFF2020Requires Cat Form, Bear Form|R\r\nMust be stealthed."),"|cFFFF2020Kræver Katteham, Bjørneham|r\nDu skal snige dig.")
