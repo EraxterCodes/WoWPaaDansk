@@ -36,7 +36,7 @@ What we go for:
 | ✅ | Names of the racials, including Skyborne |
 | ✅ | Common buttons, menus, stats and tooltip lines |
 | ✅ | Descriptions of class abilities and talents, for all nine classes |
-| 🔨 | Named gear: blue, epic and legendary. The class armor sets, the legendaries and most drops from the dungeons, Hyjal Summit, The Barrow Deeps, Onyxia, Molten Core and Blackwing Lair are done, and so is the loot of the new dungeons |
+| 🔨 | Named gear: blue, epic and legendary. The class armor sets, the legendaries and the loot of all dungeons, Hyjal Summit, The Barrow Deeps, Onyxia, Molten Core and Blackwing Lair are done |
 | ✅ | Names of consumables: potions, elixirs, food and drink, scrolls, bandages, poisons, oils and bombs |
 | ✅ | Names of crafting materials: metal, gems, herbs, leather, cloth, enchanting, parts, meat and fish |
 | 🔨 | Recipes. A recipe is translated when the thing it makes is |
