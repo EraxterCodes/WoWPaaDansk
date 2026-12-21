@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.10.0
+
+- Danish names for the loot of the nine dungeons that are new in Forever.
+- Danish names for the rest of the loot in the low-level Classic dungeons, from Ragefire Chasm to Razorfen Kraul.
+
 ## 0.9.0
 
 - Danish names for the raid loot that is new in Forever: Hyjal Summit, The Barrow Deeps and Onyxia's Lair.
