@@ -14,7 +14,7 @@ InCombatLockdown=function() return combat end
 C_Timer={NewTicker=function(_,f) ticker=f; return {Cancel=function() cancelled=true end} end,After=function(_,f) timers[#timers+1]=f end}
 function flush() local t=timers; timers={}; for _,f in ipairs(t) do f() end end
 registry={}; EventRegistry={RegisterCallback=function(_,e,f) registry[e]=f end}
-Enum={TooltipDataType={Item=0,Spell=1,UnitAura=7,PetAction=11,Totem=18,Toy=19,Macro=25},SpellBookSpellBank={Player=0}}
+Enum={TooltipDataType={Unit=2,Item=0,Spell=1,UnitAura=7,PetAction=11,Totem=18,Toy=19,Macro=25},SpellBookSpellBank={Player=0}}
 TooltipDataProcessor={AddTooltipPostCall=function(t,f) posts[t]=f end}
 SlashCmdList={}
 wipe=function(t) for k in pairs(t) do t[k]=nil end end
@@ -73,6 +73,7 @@ for f in files:
     src=open(A+f,encoding='utf8').read()
     fn=L.eval('function(s,n) local f,e=loadstring(s,n); if not f then error(e) end; return f end')(src,'@'+f)
     fn('WoWPaaDansk',L.globals().ns)
+    if f=='Tooltips.lua': L.execute('lastFrame.scripts.OnEvent(); flush()')
     if f=='Collect.lua': L.execute('collector=lastFrame')
 g=L.globals(); ns=g.ns
 bad=0
@@ -113,6 +114,14 @@ for en,da in {
  "Equip: Does something unknown.":None,"Stings the target, causing 490 Nature damage over 15 sec. Unknown sentence.":None,"Kirkegårds-Kaj":None,
  "Cooldown remaining: 45 sec":"Nedkøling tilbage: 45 sek.","+20 Fire Resistance":"+20 ildmodstand",
 }.items(): eq(en,T(en),da)
+for en,da in {
+ "Level 60 |cffaad372Hunter|r":"Niveau 60 |cffaad372Jæger|r","Level |cffffcc0060|r |cffaad372Hunter|r":"Niveau |cffffcc0060|r |cffaad372Jæger|r",
+ "Level 60 Troll (Player)":"Niveau 60 Trold (Spiller)","Level 60 Night Elf Hunter":"Niveau 60 Natelver Jæger","Level ?? (Boss)":"Niveau ?? (Boss)","Level 62 Elite Dragonkin":"Niveau 62 Elite Dragevæsen",
+ "Level 60 Zorblax":None,"Horde":"Horden","Hunter":"Jæger","Item Level:":"Genstandsniveau:","Agility +10":"Smidighed +10","+2% Crit":"+2% Krit","Movement Speed:":"Bevægelseshastighed:",
+ "Gamle Mænd På Nye PCer":None,"|cffffffff|Hitem:1|h[Hunter]|h|r":None,"Hunter |cffffffffUnknown|r":None,
+ "You are proficient in the use of the following armor types:\r\n|cffffffffCloth|r\r\n|cffffffffMail|r":"Du kan bruge disse typer rustning:\n|cffffffffStof|r\n|cffffffffRingbrynje|r",
+ "Distract the target, causing threat.  More effective than Distracting Shot (Rank 2).":"Afleder målet og skaber trussel. Mere effektiv end Afledende Skud (rang 2).",
+}.items(): eq(en,T(en),da)
 eq('item',T("|cff1eff00Pattern: Tough Scorpid Boots|r",'item'),"|cff1eff00Mønster: Seje Skorpionstøvler|r")
 eq('suffix',T("Siege Bow of the Eagle",'item'),"Ørnens Belejringsbue")
 eq('improved',T("Improved Arcane Shot",'spell'),"Forbedret Mystisk Skud")
@@ -137,6 +146,9 @@ eq('race',ns.FillQuestText('{race}'),'trold')
 # talent tooltip: lines added after the ability data
 L.execute('t=Tip{"Improved Arcane Shot","Rank 1/5","Click to learn"}; t.Show=function() t.resized=true end; registry["TalentDisplay.TooltipCreated"](ns,{},t)')
 eq('talent',(g.t.lines[1].text,g.t.lines[2].text,g.t.lines[3].text,g.t.resized),('Forbedret Mystisk Skud','Rang 1/5','Klik for at lære',True))
+# unit tooltip: the name stays, even when it is a word we know
+L.execute('t=Tip{"Hunter","Gamle Mænd","Level 60 Troll (Player)","Hunter",SECRET,"Item Level:"}; posts[2](t)')
+eq('unit',[g.t.lines[i].text for i in (1,2,3,4,6)],["Hunter","Gamle Mænd","Niveau 60 Trold (Spiller)","Jæger","Item Level:"])
 # tooltip
 L.execute('t=Tip{"Arcane Shot","235 Mana","unknown",SECRET}; posts[1](t); GameTooltip2=t')
 t=g.t; eq('tip1',t.lines[1].text,"Mystisk Skud"); eq('tip2',t.lines[2].text,"235 mana"); eq('tip3',t.lines[3].text,"unknown")

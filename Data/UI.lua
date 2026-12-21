@@ -116,6 +116,16 @@ ns.AddUI({
     ["Learn Spell:"] = "Lær evne:",
 })
 
+-- Character window, and tooltips of players and creatures
+ns.AddUI({
+    ["Level"] = "Niveau", ["Item Level"] = "Genstandsniveau", ["Equipment"] = "Udstyr", ["Weapons"] = "Våben",
+    ["Movement Speed"] = "Bevægelseshastighed", ["Crit"] = "Krit", ["Player"] = "Spiller", ["Corpse"] = "Lig",
+    ["Elite"] = "Elite", ["Boss"] = "Boss", ["Rare"] = "Sjælden", ["Beast"] = "Bæst", ["Humanoid"] = "Humanoid",
+    ["Demon"] = "Dæmon", ["Giant"] = "Kæmpe", ["Dragonkin"] = "Dragevæsen", ["Mechanical"] = "Mekanisk",
+    ["Critter"] = "Smådyr", ["Totem"] = "Totem", ["Orcish"] = "Orkisk", ["Common"] = "Fællessprog",
+    ["Known abilities:"] = "Kendte evner:",
+})
+
 -- Talent window
 ns.AddUI({
     ["Arms"] = "Våben", ["Fury"] = "Raseri", ["Protection"] = "Beskyttelse", ["Holy"] = "Hellig",

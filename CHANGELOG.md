@@ -6,6 +6,8 @@
 - "Arcane" is now "Mystisk" everywhere.
 - A settings page (`/wpd settings`) with a switch for each category. `/wpd` turns everything on or off.
 - The talent window and its tooltips are translated.
+- Class, race and level in the character window and in tooltips of players and creatures.
+- Most hunter descriptions, and about 50 more items.
 - Classes and races come from one shared word list.
 
 ## 0.1.0

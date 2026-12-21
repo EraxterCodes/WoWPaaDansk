@@ -46,6 +46,28 @@ for name, kind in pairs(KINDS) do
     end
 end
 
+-- Players and creatures. The first line is a name and stays; the rest is level, race, class and so on.
+local function TranslateUnit(tip)
+    if tip:IsForbidden() or IsAltKeyDown() then return end
+    for i = 2, tip:NumLines() do
+        local left = tip:GetLeftLine(i)
+        -- EllesmereUI looks for its own "Item Level:" line to know that it has added it.
+        if left and ns.Readable(left:GetText()) ~= "Item Level:" then TranslateFontString(left, "line") end
+        TranslateFontString(tip:GetRightLine(i), "line")
+    end
+end
+
+-- Signed up late, so that addons which colour the English "Level 60 ..." line have already done so.
+local login = CreateFrame("Frame")
+login:RegisterEvent("PLAYER_LOGIN")
+login:SetScript("OnEvent", function()
+    C_Timer.After(0, function()
+        TooltipDataProcessor.AddTooltipPostCall(Enum.TooltipDataType.Unit, function(tip)
+            ns.Safely("tooltip Unit", TranslateUnit, tip)
+        end)
+    end)
+end)
+
 -- Button help ("Character Info") is written line by line, without tooltip data.
 GameTooltip:HookScript("OnShow", function(tip)
     if tip.processingInfo then return end

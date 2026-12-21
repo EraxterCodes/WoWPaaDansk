@@ -146,3 +146,47 @@ ns.AddDescriptions({
     ["Claw the enemy, causing # damage."] = "Kradser fjenden og giver {1} skade.",
     ["Taunt the target, increasing the likelihood the creature will focus attacks on you."] = "Håner målet, så det er mere tilbøjeligt til at angribe dig.",
 })
+
+-- Hunter abilities as Forever words them
+ns.AddDescriptions({
+    ["A strong attack that deals melee weapon damage plus #."] = "Et kraftigt angreb, der giver våbenskade plus {1}.",
+    ["Inflicts # damage and reduces the enemy target's movement speed by #% for @."] = "Giver {1} skade og sænker fjendens bevægelseshastighed med {2}% i {3}.",
+    ["Place a Fire trap that explodes when an enemy approaches, causing # to # Fire damage and # additional Fire damage over @ to all within # yards."] = "Lægger en ildfælde, der eksploderer, når en fjende nærmer sig, og giver alle inden for {5} meter {1} til {2} ildskade og yderligere {3} ildskade over {4}.",
+    ["Increases ranged and melee attack speed by #% for @."] = "Øger angrebshastigheden på afstand og i nærkamp med {1}% i {2}.",
+    ["You take on the aspects of a beast, becoming untrackable and increasing Melee Attack Power by #."] = "Du tager bæstets skikkelse til dig, kan ikke spores og får {1} mere angrebskraft i nærkamp.",
+    ["Shows the location of all nearby beasts on the minimap."] = "Viser alle bæster i nærheden på minikortet.",
+    ["Shows the location of all nearby demons on the minimap."] = "Viser alle dæmoner i nærheden på minikortet.",
+    ["Shows the location of all nearby dragonkin on the minimap."] = "Viser alle dragevæsner i nærheden på minikortet.",
+    ["Shows the location of all nearby elementals on the minimap."] = "Viser alle elementarer i nærheden på minikortet.",
+    ["Shows the location of all nearby giants on the minimap."] = "Viser alle kæmper i nærheden på minikortet.",
+    ["Shows the location of all nearby humanoids on the minimap."] = "Viser alle humanoider i nærheden på minikortet.",
+    ["Shows the location of all nearby undead on the minimap."] = "Viser alle udøde i nærheden på minikortet.",
+    ["Increases stealth detection and shows hidden units within detection range on the minimap."] = "Gør det lettere at opdage dem, der sniger sig, og viser skjulte væsner inden for rækkevidde på minikortet.",
+    ["Only one form of tracking can be active at a time."] = "Du kan kun spore én slags ad gangen.",
+    ["Afflicting a target with Serpent Sting allows #% of your Mana Regeneration to continue while casting for @, increased to #% when Rapid Killing is consumed."] = "Når du rammer et mål med {Serpent Sting}, fortsætter {1}% af din manaregeneration, mens du kaster, i {2}. Det stiger til {3}%, når {Rapid Killing} bliver brugt.",
+    ["A long-range shot that deals ranged damage plus # and increases the range of your next # Shots by # yards for @."] = "Et skud på lang afstand, der giver våbenskade plus {1} og øger rækkevidden af dine næste {2} skud med {3} meter i {4}.",
+    ["Increases the Ranged Attack Power of party or raid members within # yds by #."] = "Øger angrebskraften på afstand med {2} for alle i gruppen eller raidet inden for {1} meter.",
+    ["More effective than Disengage (Rank #)."] = "Mere effektiv end {Disengage} (rang {1}).",
+    ["Distract the target, causing threat."] = "Afleder målet og skaber trussel.",
+    ["More effective than Distracting Shot (Rank #)."] = "Mere effektiv end {Distracting Shot} (rang {1}).",
+    ["Lets you train your pet with various abilities that you have learned how to teach."] = "Lader dig træne dit kæledyr i de evner, du har lært at lære fra dig.",
+    ["Dismiss your pet."] = "Sender dit kæledyr bort.",
+    ["Dismissing your pet will reduce its happiness by #."] = "Når du sender det bort, falder dets humør med {1}.",
+})
+
+-- Troll racials and things everybody can do
+ns.AddDescriptions({
+    ["Increases your spellcasting and attack speed by #% for @."] = "Øger din kaste- og angrebshastighed med {1}% i {2}.",
+    ["Health regeneration rate increased by #%."] = "Du regenererer liv {1}% hurtigere.",
+    ["In addition, #% of total Health regeneration will continue during combat."] = "Desuden fortsætter {1}% af din livsregeneration under kamp.",
+    ["Damage dealt versus Beasts increased by #%."] = "Du giver {1}% mere skade til bæster.",
+    ["Regenerate #% of your maximum Health over @."] = "Regenererer {1}% af dit maksimale liv over {2}.",
+    ["Any movement, action, or damage taken will cancel the effect."] = "Bevægelse, handlinger og skade afbryder virkningen.",
+    ["Gives a chance to dodge enemy melee attacks."] = "Giver en chance for at undvige fjendens nærkampsangreb.",
+    ["Gives a chance to parry enemy melee attacks."] = "Giver en chance for at parere fjendens nærkampsangreb.",
+    ["Hurl a thrown weapon at the target."] = "Slynger et kastevåben mod målet.",
+    ["Allows one-hand and off-hand weapons to be equipped in the off-hand."] = "Lader dig bære enhåndsvåben i den anden hånd.",
+    ["You are proficient in the use of the following armor types:"] = "Du kan bruge disse typer rustning:",
+    ["You are fluent in the following languages:"] = "Du taler disse sprog flydende:",
+    ["Allows you to ride basic ground mounts that require a riding skill of #."] = "Lader dig ride på almindelige ridedyr, der kræver {1} i ridning.",
+})

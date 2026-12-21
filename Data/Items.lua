@@ -106,3 +106,27 @@ ns.AddItems({
     ["Forsaken Bastard Sword"] = "De Forladtes Halvandenhåndssværd", ["Executor Staff"] = "Eksekutørens Stav",
     ["Deathguard Buckler"] = "Dødsvagtens Bukkel",
 })
+
+-- Found in the bags of a level 60 hunter
+ns.AddItems({
+    ["Frayed Abomination Stitching"] = "Flosset Vederstyggelighedssting", ["Crystallized Mana Shard"] = "Krystalliseret Manaskår",
+    ["Condensed Mana Fragment"] = "Fortættet Manafragment", ["Seal of the Dawn"] = "Morgengryets Segl",
+    ["Lesser Mana Oil"] = "Lille Manaolie", ["Elixir of Greater Intellect"] = "Eliksir med Stort Intellekt",
+    ["Celestial Handwraps"] = "Himmelske Håndbind", ["Swiftstrike Steak"] = "Lynhugsbøf", ["Pulsewalker Boots"] = "Pulsvandrerens Støvler",
+    ["Shadow Silk"] = "Skyggesilke", ["Wyrmhide Spaulders"] = "Skulderstykker af Lindormehud",
+    ["Greater Mageblood Elixir"] = "Stor {Mage}blodseliksir", ["Mistletoe"] = "Mistelten",
+    ["Invader's Scourgestone"] = "Angriberens Svøbesten", ["Globe of Water"] = "Vandkugle", ["Green Winter Hat"] = "Grøn Vinterhue",
+    ["Swiftfeather Arrow"] = "Lynfjerspil", ["Bands of the Abyss"] = "Afgrundens Armbånd", ["Pouch of Reindeer Dust"] = "Pose med Rensdyrstøv",
+    ["Wildstalker's Gauntlets"] = "Vildtsnigerens Handsker", ["Doomshot"] = "Undergangsskud", ["Stout War Staff"] = "Solid Krigsstav",
+    ["Laminated Scale Gloves"] = "Laminerede Skælhandsker", ["Smooth Leather Bracers"] = "Glatte Læderarmskinner",
+    ["Smooth Leather Gloves"] = "Glatte Læderhandsker", ["Seal of Ascension"] = "Opstigningens Segl",
+    ["Unadorned Seal of Ascension"] = "Usmykket Opstigningssegl", ["Primed Musket"] = "Ladt Musket", ["Stoneshatter"] = "Stenknuseren",
+    ["Smooth Stone Chip"] = "Glat Stensplint", ["Spectral Essence"] = "Spøgelsesessens", ["Eyestalk Cord"] = "Øjenstilkebælte",
+    ["Dripping Spider Mandible"] = "Dryppende Edderkoppekæbe", ["Windreaver Greaves"] = "Vindplyndrerens Benskinner",
+    ["Runecloth Pants"] = "Runestofbukser", ["Felcloth Shoulders"] = "Dæmonstofskuldre", ["Libram of Rapidity"] = "Hurtighedens Libram",
+    ["Dried King Bolete"] = "Tørret Karl Johan", ["Elder Magus Pendant"] = "Den Gamle Magus' Vedhæng", ["Ichor of Undeath"] = "Udødens Ikor",
+    ["Snowball"] = "Snebold", ["Bolt's Charged Eyeball"] = "Bolts Ladede Øjeæble", ["Fishing Pole"] = "Fiskestang",
+    ["Orphic Bracers"] = "Orfiske Armskinner", ["Unsullied Owl Statuette"] = "Uplettet Uglestatuette", ["Spare Part"] = "Reservedel",
+    ["The Feast of Winter Veil"] = "Vinterslørets Fest", ["Metzen's Letters and Notes"] = "Metzens Breve og Noter",
+    ["Morning Glory Dew"] = "Pragtsnerledug", ["Drakefire Amulet"] = "Drageildsamulet",
+})

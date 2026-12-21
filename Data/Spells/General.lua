@@ -19,5 +19,6 @@ ns.AddSpells({
     ["Enchanting"] = "Fortryllelse", ["Engineering"] = "Ingeniørkunst", ["Find Herbs"] = "Find Urter",
     ["Find Minerals"] = "Find Mineraler", ["Mining"] = "Minedrift", ["Herbalism"] = "Urtekundskab",
     ["Smelting"] = "Smeltning", ["Disenchant"] = "Affortryl", ["Drink"] = "Drikker", ["Food"] = "Spiser",
-    ["Well Fed"] = "Velnæret", ["Resurrection Sickness"] = "Genopstandelsessyge", ["Riding"] = "Ridning",
+    ["Well Fed"] = "Velnæret", ["Resurrection Sickness"] = "Genopstandelsessyge", ["Riding"] = "Ridning", ["Apprentice Riding"] = "Ridning for Lærlinge",
+    ["Raptor Riding"] = "Raptorridning", ["Armor Proficiency"] = "Rustningskendskab", ["Languages"] = "Sprog",
 })

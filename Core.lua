@@ -215,6 +215,21 @@ local function List(s)
     return table.concat(out, ", ")
 end
 
+-- "Elite Dragonkin", "Night Elf Hunter": words after each other, the longest known one first
+local function Words(s)
+    local upto = #s
+    while upto do
+        local v = Phrase(s:sub(1, upto))
+        if v then
+            if upto == #s then return v end
+            local rest = Words(s:sub(upto + 2))
+            if rest then return v .. " " .. rest end
+        end
+        upto = s:sub(1, upto):match("^.*() ")
+        upto = upto and upto - 1
+    end
+end
+
 local TRIGGER = {
     Use = "Brug", Equip = "Udstyret", ["Chance on hit"] = "Chance ved træf", Set = "Sæt",
 }
@@ -234,6 +249,27 @@ local function Sentences(s)
 end
 
 local function Composed(s)
+    local level, who = s:match("^Level ([%d%?]+) (.+)$") -- "Level 60 Troll (Player)"
+    if level then
+        local name, kind = who:match("^(.-) ?%((%a+)%)$")
+        local v = name == "" and "" or Words(name or who)
+        kind = kind and Phrase(kind)
+        if not v or not On("ui") or (name and not kind) then return end
+        return "Niveau " .. level .. (v ~= "" and " " .. v or "") .. (kind and " (" .. kind .. ")" or "")
+    end
+
+    local label = s:match("^(.+):$")
+    if label then
+        local v = Phrase(label)
+        return v and (v .. ":")
+    end
+
+    local what, bonusEnd = s:match("^(%a[%a ]*) ([%+%-]%d+%%?)$") -- "Agility +10"
+    if what then
+        local v = Phrase(what)
+        return v and (v .. " " .. bonusEnd)
+    end
+
     local head, rest = s:match("^([%a ]+): (.+)$")
     if head and TRIGGER[head] then
         local v = Line(rest)
@@ -315,6 +351,37 @@ function Line(s)
     return table.concat(out)
 end
 
+-- Texts with colours or icons inside: "Level 60 |cffaad372Hunter|r". Each piece between them is
+-- translated on its own. Links and other markup are left alone.
+local MARKUP = { "^|c%x%x%x%x%x%x%x%x", "^|cn[%w_]+:", "^|r", "^|T.-|t", "^|A.-|a" }
+
+local function Marked(s)
+    local out, at = {}, 1
+    while at <= #s do
+        local code
+        for _, pattern in ipairs(MARKUP) do
+            code = s:match(pattern, at)
+            if code then break end
+        end
+        if code then
+            out[#out + 1] = code
+            at = at + #code
+        else
+            local piece = s:match("^[^|\n]+", at) or s:match("^\n+", at)
+            if not piece then return end
+            at = at + #piece
+            if piece:find("%a") then
+                local before, core, after = piece:match("^(%s*)(.-)(%s*)$")
+                core = Line(core) or Word(core)
+                if not core then return end
+                piece = before .. core .. after
+            end
+            out[#out + 1] = piece
+        end
+    end
+    return table.concat(out)
+end
+
 local LOOKUPS = { line = Line, item = ItemName, spell = SpellName, title = function(s) return On("quests") and ns.titles[s] or nil end }
 
 -- ns.Translate(text, "item", "line") tries each kind in turn and returns the Danish text, or nil.
@@ -335,7 +402,7 @@ function ns.Translate(text, ...)
     for i = 1, select("#", ...) do
         local kind = select(i, ...)
         if core:find("|", 1, true) then
-            result = Phrase(core)
+            result = Phrase(core) or Marked(core)
         elseif core ~= "" then
             result = LOOKUPS[kind](core)
         end
