@@ -125,7 +125,8 @@ ns.AddText = Adder(ns.text, true) -- short fixed lines, on the same switch as Ad
 ns.AddDescriptions = Adder(ns.descriptions, true)
 
 -- Words are also plain texts of their own ("Hunter" in a list or a heading).
--- setting is the switch that turns those off: "classes", "races" or "ui".
+-- setting is the switch that turns those off: "classes", "races" or "ui". Without a setting they
+-- are only used inside other Danish texts.
 function ns.AddWords(setting, entries)
     for english, danish in pairs(entries) do
         ns.words[english:lower()] = danish

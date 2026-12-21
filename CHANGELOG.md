@@ -4,6 +4,7 @@
 
 - Danish descriptions for the abilities and talents of all nine classes.
 - Texts with "1 hour" in them and texts with coloured lines, such as "Requires Cat Form", are translated too.
+- Words that come back in many item names are shared, so one change covers them all. A Behemoth is now a Stormonster.
 
 ## 0.4.0
 

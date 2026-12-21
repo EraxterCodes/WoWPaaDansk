@@ -64,7 +64,7 @@ Everything is in the `Data` folder:
 
 | File | What is in it |
 | --- | --- |
-| `Data/Words.lua` | Classes, races and shared words such as Arcane |
+| `Data/Words.lua` | Classes, races and shared words such as Arcane and Behemoth |
 | `Data/Spells/` | Names of abilities and talents, one file per class |
 | `Data/Descriptions/` | Descriptions of abilities and talents, one file per class |
 | `Data/Text.lua` | Short lines with numbers in them (`AddText`) and what gear does (`AddDescriptions`) |
