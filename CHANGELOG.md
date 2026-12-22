@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.46.0
+
+- 122 quests that start in Stormwind
+- 101 quests that start in Orgrimmar
+- 55 quests that start in the Undercity
+- 126 quests that start in Tanaris
+- 43 quests that start in Azshara
+- 61 quests that start in Winterspring
+- 35 quests that start in Moonglade
+
 ## 0.45.0
 
 - 399 quests that several cities and zones share: donations, commendation signets, class quests and holidays
