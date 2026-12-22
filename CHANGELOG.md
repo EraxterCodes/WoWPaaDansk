@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.43.0
+
+- 31 quests that start in Thunder Bluff
+
 ## 0.42.0
 
 - 75 quests that start in Western Plaguelands

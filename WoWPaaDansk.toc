@@ -80,6 +80,7 @@ Data\Quests\SearingGorge.lua
 Data\Quests\UnGoro.lua
 Data\Quests\Felwood.lua
 Data\Quests\WesternPlaguelands.lua
+Data\Quests\ThunderBluff.lua
 Tooltips.lua
 Quests.lua
 Windows.lua
