@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.20.0
+
+- 43 more quests in Danish: Silverpine Forest and the road to Shadowfang Keep.
+
 ## 0.19.0
 
 - 77 more quests in Danish: the rest of Tirisfal Glades and the Bulwark.
