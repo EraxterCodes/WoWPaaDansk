@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.17.0
+
+- About 2,000 quest items in Danish: letters, keys, totems, heads, and everything else you collect or carry for quests.
+
 ## 0.16.0
 
 - About 1,000 more items in Danish: keys, mounts, pets, lockboxes, junk, food, fish and other odds and ends, and the grimoires and tomes that teach abilities.
