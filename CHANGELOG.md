@@ -1,9 +1,14 @@
 # Changelog
 
+## 0.25.0
+
+- 73 quests from Darkshore, from Wizbang's buzzboxes to the Tower of Althalaxx, with the strange creatures washed up on the shore.
+- 45 quests from Loch Modan, including the troggs, Thelsamar blood sausages and the threat to the Stonewrought Dam.
+
 ## 0.24.0
 
 - 86 quests from Dun Morogh, from the first runes in Coldridge Valley to the Sparklematic 5200 in Gnomeregan.
-- 74 quests from Teldrassil. All the races now start out in Danish.
+- 74 quests from Teldrassil. All eight old races now start out in Danish.
 
 ## 0.23.0
 
