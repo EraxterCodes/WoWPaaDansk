@@ -57,6 +57,8 @@ Data\Quests\Elwynn.lua
 Data\Quests\Westfall.lua
 Data\Quests\DunMorogh.lua
 Data\Quests\Teldrassil.lua
+Data\Quests\Darkshore.lua
+Data\Quests\LochModan.lua
 Tooltips.lua
 Quests.lua
 Windows.lua

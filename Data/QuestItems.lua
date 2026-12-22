@@ -959,7 +959,7 @@ ns.AddItems({
     ["Treated Ancient Blade"] = "Behandlet Oldgammel Klinge", ["Trelane's Ember Agate"] = "Trelanes Glødeagat",
     ["Trelane's Orb"] = "Trelanes Kugle", ["Trelane's Phylactery"] = "Trelanes Sjælekar",
     ["Trelane's Wand of Invocation"] = "Trelanes Påkaldelsestryllestav", ["Treshala's Pendant"] = "Treshalas Vedhæng",
-    ["Triage Bandage"] = "Nødforbinding", ["Trogg Stone Tooth"] = "Troggstentand", ["Troll Charm"] = "Troldeamulet",
+    ["Triage Bandage"] = "Nødforbinding", ["Trogg Stone Tooth"] = "Trogstentand", ["Troll Charm"] = "Troldeamulet",
     ["Troll Temper"] = "Troldehærdning", ["Trophy Swoop Quill"] = "Styrtdykkertrofæfjer",
     ["Troyas' Stave"] = "Troyas' Stav", ["Tuft of Gnome Hair"] = "Tot Gnomhår",
     ["Tumbled Crystal"] = "Tromlet Krystal", ["Tunnel Rat Ear"] = "Tunnelrotteøre",
