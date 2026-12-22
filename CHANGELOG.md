@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.30.0
+
+- 68 quests from the Hillsbrad Foothills, including the battle of Hillsbrad, Apothecary Lydon's elixirs, Helcular's revenge and the Crown of Will.
+- 52 quests from Thousand Needles, with the races in the Shimmering Flats and the tests of Dorn Plainstalker.
+- Two Syndicate items now say Syndikatet, like the quests.
+
 ## 0.29.1
 
 - Frenzy is now Raseri instead of Vanvid, in the hunter pet talent, its description and the items. Enrage is still Raserianfald.
