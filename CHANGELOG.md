@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.26.0
+
+- 39 quests from the Redridge Mountains, from Parker's lunch to Gath'Ilzogg and the black dragons behind the orcs.
+- 39 quests from the Stonetalon Mountains, for both Horde and Alliance, with Gaxim's explosives and Jin'Zil's forest magic.
+
 ## 0.25.0
 
 - 73 quests from Darkshore, from Wizbang's buzzboxes to the Tower of Althalaxx, with the strange creatures washed up on the shore.
