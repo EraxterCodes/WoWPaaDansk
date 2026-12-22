@@ -70,6 +70,9 @@ Data\Quests\Desolace.lua
 Data\Quests\Arathi.lua
 Data\Quests\Dustwallow.lua
 Data\Quests\Forever.lua
+Data\Quests\Badlands.lua
+Data\Quests\SwampOfSorrows.lua
+Data\Quests\Alterac.lua
 Tooltips.lua
 Quests.lua
 Windows.lua

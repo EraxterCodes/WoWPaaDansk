@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.35.0
+
+- 67 quests in the Badlands, 37 in Swamp of Sorrows and 91 in Alterac Mountains, with the marks of honor from the battlegrounds and the ranks of Frostwolf and Stormpike
+- Sense Undead is *Sans Udøde*, like Sense Demons
+
 ## 0.34.0
 
 - A tickbox, *Dansk*, at the top of a quest in the quest log switches between the Danish text and the English original. It is the same switch as Quests in the settings
