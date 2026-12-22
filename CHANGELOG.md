@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.39.0
+
+- 56 quests that start in Searing Gorge, the Thorium Brotherhood included
+
 ## 0.38.0
 
 - 25 quests that start in the Blasted Lands
