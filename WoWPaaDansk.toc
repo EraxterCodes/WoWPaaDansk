@@ -64,6 +64,8 @@ Data\Quests\Stonetalon.lua
 Data\Quests\Ashenvale.lua
 Data\Quests\Duskwood.lua
 Data\Quests\Wetlands.lua
+Data\Quests\Hillsbrad.lua
+Data\Quests\ThousandNeedles.lua
 Tooltips.lua
 Quests.lua
 Windows.lua
