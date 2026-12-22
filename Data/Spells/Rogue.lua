@@ -8,7 +8,7 @@ ns.AddSpells({
     ["Stealth"] = "Listefod", ["Vanish"] = "Op i Røg", ["Backstab"] = "Dolkestød", ["Ambush"] = "Baghold",
     ["Pick Pocket"] = "Lommetyveri", ["Gouge"] = "Stik i Øjet", ["Sinister Strike"] = "Lumsk Hug",
     ["Evasion"] = "Undvigelse", ["Eviscerate"] = "Spræt Op", ["Sap"] = "Godnatslag",
-    ["Slice and Dice"] = "Skær i Skiver", ["Sprint"] = "Benene på Nakken", ["Kick"] = "Spark",
+    ["Slice and Dice"] = "Skær i Skiver", ["Sprint"] = "Sprint", ["Kick"] = "Spark",
     ["Expose Armor"] = "Blotlæg Rustning", ["Garrote"] = "Kvælertråd", ["Feint"] = "Finte",
     ["Poisons"] = "Giftblanding", ["Crippling Poison"] = "Lammende Gift",
     ["Mind-numbing Poison"] = "Sløvende Gift", ["Instant Poison"] = "Lyngift",

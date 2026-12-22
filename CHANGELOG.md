@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.1
+
+- Sprint is now simply called "Sprint" in Danish too
+
 ## 1.2.0
 
 - More than 1,000 "Use:" texts on items: food, potions, scrolls, poisons, trinkets, gadgets, mounts, toys and quest items, with the new meals and campfires in Forever
