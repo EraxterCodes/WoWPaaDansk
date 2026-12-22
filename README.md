@@ -46,7 +46,8 @@ What we go for:
 | ✅ | Recipes and what they make, and enchantments |
 | ✅ | Descriptions of the racials |
 | ✅ | Gray, white and green gear, crafted gear and bags. Put together from two parts such as "Bandit" and "Boots" where it can be |
-| 🔨 | Quests. 4232 so far: Tirisfal Glades, Silverpine Forest, the Barrens, Mulgore, Durotar, Elwynn Forest, Westfall, Dun Morogh, Teldrassil, Darkshore, Loch Modan, Redridge Mountains, Stonetalon Mountains, Ashenvale, Duskwood, Wetlands, Hillsbrad, Thousand Needles, Desolace, Arathi Highlands, Dustwallow Marsh, quests new in Forever, Badlands, Swamp of Sorrows, Alterac Mountains, Stranglethorn Vale, the Hinterlands, the Blasted Lands, Searing Gorge, Un'Goro Crater, Felwood, Western Plaguelands, Thunder Bluff, Darnassus, the ones several cities share, Stormwind, Orgrimmar, the Undercity, Tanaris, Azshara, Winterspring, Moonglade, Ironforge, Feralas, Battlegrounds, Silithus, Burning Steppes, Eastern Plaguelands, Winter Veil, and quests around level 60. The rest of the old quests come zone by zone |
+| ✅ | Quests: all the old quests with a text, for both sides and in every zone. 4232 in all: title, goal, story and what they say when you hand in |
+| 🔨 | Quests new in Forever. They are in no database, so they come from the lists players [share](#sharing-your-list) |
 
 These stay in English on purpose:
 
