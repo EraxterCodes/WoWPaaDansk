@@ -24,6 +24,7 @@ Data\Spells\Mage.lua
 Data\Spells\Warlock.lua
 Data\Spells\Druid.lua
 Data\Descriptions\Shared.lua
+Data\Descriptions\Racials.lua
 Data\Descriptions\Warrior.lua
 Data\Descriptions\Paladin.lua
 Data\Descriptions\Hunter.lua
