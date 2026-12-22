@@ -35,6 +35,7 @@ Data\Descriptions\Mage.lua
 Data\Descriptions\Warlock.lua
 Data\Descriptions\Druid.lua
 Data\Descriptions\Gear.lua
+Data\Descriptions\Use.lua
 Data\Items.lua
 Data\Sets.lua
 Data\Gear.lua

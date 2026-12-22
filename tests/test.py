@@ -167,6 +167,12 @@ for en,da in {"Pillager's Chestguard of Holy Wrath":"Plyndrerens Brystværn af H
 eq('equip',T('Equip: Increases damage done by Holy spells and effects by up to 21.'),'Udstyret: Øger skade fra hellig magi og effekter med op til 21.')
 for en,da in {"(3) Set: Reduces the cooldown of your Barkskin spell by 10 sec.":"(3) Sæt: Nedkølingen på Barkhud er 10 sek kortere.","Set: +10 Intellect.":"Sæt: +10 Intellekt.","Set: Increased Spirit +10":"Sæt: Ånd øget med 10",
  "Chance on hit: Blasts a target for 20 to 30 Fire damage.":"Chance ved træf: Sprænger et mål for 20 til 30 ildskade.","+10 Oddness.":None}.items(): eq('gear '+en,T(en),da)
+for en,da in {"Use: Reach into the bag and hope for the best. (10 Min Cooldown)":"Brug: Stik hånden i tasken, og håb på det bedste. (10 min nedkøling)",
+ "Cooldown remaining: 1 Min 32 Sec":"Nedkøling tilbage: 1 min 32 sek.","Cooldown remaining: 45 Sec":"Nedkøling tilbage: 45 sek.","Cooldown remaining: Soon":None,
+ "10 min cooldown":"10 min. nedkøling","1 min 30 sec cooldown":"1 min 30 sek. nedkøling",
+ "Use: Teaches you how to sew a Blue Linen Vest.":"Brug: Lærer dig at sy Blå Hørvest.","Teaches you how to make an Odd Thing.":None,
+ "Use: Teaches Firebolt (Rank 2).":"Brug: Lærer dig Ildlyn (rang 2).","Teaches Voidwalker Torment (Rank 3).":"Lærer din tomrumsvandrer Pinsel (rang 3).",
+ "Use: Restores 58 health over 18 sec.  Must remain seated while eating. (1 |4Sec:Sec; Cooldown)":"Brug: Giver 58 liv over 18 sek. Du skal blive siddende, mens du spiser. (1 sek nedkøling)"}.items(): eq('use '+en,T(en),da)
 eq('improved',T("Improved Arcane Shot",'spell'),"Forbedret Mystisk Skud")
 eq('secret',ns.Translate(g.SECRET,'line'),None)
 # every trainer ability, talent and racial has a Danish name, and all {words} exist
@@ -179,7 +185,7 @@ for kind in ('ui','text','descriptions','spells','items'):
     for en,da in ns[kind].items():
         if 'arkan' in da.lower(): bad+=1; print('ARKAN',en)
         for w in re.findall(r'\{([A-Za-z][^{}]*)\}',da):
-            if w.lower() not in known and not ns.spells[w]: bad+=1; print('UNKNOWN WORD',en,w)
+            if w.lower() not in known and not ns.spells[w] and not ns['items'][w]: bad+=1; print('UNKNOWN WORD',en,w)
 # one word changes everywhere
 L.execute('ns.AddWords("classes",{Hunter="Vildtdræber"})')
 eq('word ui',T('Classes: Hunter'),'Klasser: Vildtdræber'); eq('word spell',T("Hunter's Mark",'spell'),'Vildtdræberens Mærke'); eq('word quest',ns.FillQuestText('{klasse}, {Klasse}'),'vildtdræber, Vildtdræber')

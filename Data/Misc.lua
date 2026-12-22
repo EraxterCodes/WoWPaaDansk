@@ -384,7 +384,7 @@ ns.AddItems({
     ["Ripe Watermelon"] = "Moden Vandmelon", ["Ripped Note"] = "Iturevet Seddel",
     ["Ripped Wing Webbing"] = "Iturevet Vingehud", ["Ritual Candle"] = "Rituelt Lys", ["Rock Chip"] = "Stensplint",
     ["Rotting Bear Carcass"] = "Rådnende Bjørnekadaver", ["Rough Crocolisk Scale"] = "Groft Krokoliskskæl",
-    ["Rough Vulture Feathers"] = "Grove Gribbefjer", ["Roughshod Pike"] = "Skarpskoet Gedde",
+    ["Rough Vulture Feathers"] = "Grove Gribbefjer", ["Roughshod Pike"] = "Skarpskoet Pike",
     ["Ruffled Feather"] = "Pjusket Fjer", ["Ruined Dragonhide"] = "Ødelagt Dragehud",
     ["Ruined Jumper Cables"] = "Ødelagte Startkabler", ["Ruined Jumper Cables XL"] = "Ødelagte Startkabler XL",
     ["Ruined Pelt"] = "Ødelagt Skind", ["Runed Scroll"] = "Runepræget Skriftrulle",
