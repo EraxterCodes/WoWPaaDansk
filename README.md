@@ -1,13 +1,13 @@
 # WoWPåDansk
 
-![Nå. Skal vi spille på dansk? Sprint is Benene på Nakken, Sap is Godnatslag, Vanish is Op i Røg, Spellbook is Trolddomsbog](docs/banner.png)
+![Nå. Skal vi spille på dansk? Rogue is Slyngel, Blink is Vips, Spellbook is Trolddomsbog, Behemoth is Stormonster](docs/banner.png)
 
 An addon that puts World of Warcraft: Forever into Danish. Spells, talents, items, tooltips, menus and
 quests, translated with a bit of fantasy: Arcane Shot is *Mystisk Skud*, Blink is *Vips*, and
 Cheap Shot is *Under Bæltestedet*.
 
-The translation is made with AI, but not word for word. The vocabulary leans on Danish tabletop roleplaying
-games in the Dungeons & Dragons tradition, so a spellbook is a *trolddomsbog*, a ghoul is a *ligæder* and a
+The translation is made with AI, using the vocabulary of Danish tabletop roleplaying games in the
+Dungeons & Dragons tradition: a spellbook is a *trolddomsbog*, a ghoul is a *ligæder* and a
 treant is an *oldetræ*.
 
 The game client must run in English. Hold Alt before you point at something to read the original.
