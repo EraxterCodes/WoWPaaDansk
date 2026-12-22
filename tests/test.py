@@ -165,6 +165,7 @@ for kind in ('ui','text','descriptions','spells','items'):
 L.execute('ns.AddWords("classes",{Hunter="Vildtdræber"})')
 eq('word ui',T('Classes: Hunter'),'Klasser: Vildtdræber'); eq('word spell',T("Hunter's Mark",'spell'),'Vildtdræberens Mærke'); eq('word quest',ns.FillQuestText('{klasse}, {Klasse}'),'vildtdræber, Vildtdræber')
 L.execute('ns.AddWords("classes",{Hunter="Jæger"})')
+eq('home',T('Yanks the caster through the twisting nether back to Freewind Post.  Speak to an Innkeeper in a different place to change your home location.'),'Rykker dig gennem Twisting Nether og hjem til Freewind Post. Tal med en krovært et andet sted for at skifte hjemsted.'); eq('racial',T('Increases Attack Power and Spell Power by 10% for 15 sec.'),'Øger angrebskraft og magikraft med 10% i 15 sek.')
 eq('rank name',T('Deadly Poison IV','spell'),'Dødelig Gift IV'); eq('teleport',T('Teleport: Orgrimmar','spell'),'Teleportér til Orgrimmar')
 eq('race',ns.FillQuestText('{race}'),'trold')
 # talent tooltip: lines added after the ability data

@@ -135,6 +135,8 @@ function ns.AddEnchants(part, entries)
 end
 ns.AddText = Adder(ns.text, true) -- short fixed lines, on the same switch as AddUI
 ns.AddDescriptions = Adder(ns.descriptions, true)
+ns.homes = {} -- the start of a sentence that ends with the name of a place, which stays in English
+ns.AddHomes = Adder(ns.homes)
 
 -- Words are also plain texts of their own ("Hunter" in a list or a heading).
 -- setting is the switch that turns those off: "classes", "races" or "ui". Without a setting they
@@ -400,7 +402,12 @@ end
 local function Templated(s)
     local key, args = Normalise(s)
     local v = On("ui") and ns.text[key] or On("descriptions") and ns.descriptions[key]
-    return v and Fill(v, args)
+    if v then return Fill(v, args) end
+    if not On("descriptions") then return end
+    for english, danish in pairs(ns.homes) do
+        local place = s:sub(1, #english) == english and s:match("^ (%u[^%.\n]*)%.$", #english + 1)
+        if place then return danish .. " " .. place .. "." end
+    end
 end
 
 function Line(s)

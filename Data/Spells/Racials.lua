@@ -16,7 +16,9 @@ ns.AddRacials({
 
 -- Skyborne
 ns.AddRacials({
-    ["Walk on Air"] = "Gå på Luft", ["Read Ley Line"] = "Læs Leylinje", ["Skysight"] = "Himmelsyn",
+    ["Walk on Air"] = "Gå på Luft", ["Read Ley Line"] = "Læs Leylinje",
+    ["Read Leyline"] = "Læs Leylinje", ["Elemental Blessing"] = "Elementernes Velsignelse", ["Energized"] = "Fuld af Energi",
+    ["Skysight"] = "Himmelsyn",
     ["Wind Blessed"] = "Velsignet af Vinden", ["Elemental Insight"] = "Elementernes Indsigt",
 })
 
@@ -24,7 +26,7 @@ ns.AddRacials({
 ns.AddRacials({
     ["Blood Fury"] = "Blodraseri", ["Shatter Curse"] = "Bryd Forbandelse", ["Command"] = "Kommando",
     ["Hardiness"] = "Hårdførhed", ["War Stomp"] = "Krigstramp", ["Cultivation"] = "Grønne Fingre",
-    ["Plainsrunning"] = "Sletteløb", ["Berserking"] = "Bersærkergang",
+    ["Plainsrunning"] = "Sletteløb", ["Endurance"] = "Udholdenhed", ["Berserking"] = "Bersærkergang",
     ["Rapid Regeneration"] = "Lynregeneration", ["Beast Slaying"] = "Bæstdræber",
     ["Regeneration"] = "Regeneration", ["Will of the Forsaken"] = "De Forladtes Vilje",
     ["Cannibalize"] = "Kannibalisme", ["Underwater Breathing"] = "Ånde Under Vand",

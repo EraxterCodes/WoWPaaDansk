@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.18.0
+
+- Danish descriptions of 24 racials, from Stoneform to Touch of the Grave.
+- Astral Recall and Hearthstone are now translated whichever inn they lead to. The name of the place stays in English.
+- "Hent tekster" now also finds the racials it missed, such as those of the Skyborne.
+
 ## 0.17.0
 
 - About 2,000 quest items in Danish: letters, keys, totems, heads, and everything else you collect or carry for quests.

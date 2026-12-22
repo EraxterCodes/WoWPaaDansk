@@ -5,7 +5,6 @@ local _, ns = ...
 ns.AddDescriptions({
     ["Increases your target's armor value by #% for @ after getting a critical effect from one of your healing spells."] = "Øger målets rustning med {1}% i {2}, når en af dine helbredende formularer rammer kritisk.",
     ["Returns the spirit to the body, restoring a dead target to life with # health and # mana."] = "Fører ånden tilbage til kroppen og vækker et dødt mål til live med {1} liv og {2} mana.",
-    ["Yanks the caster through the twisting nether back to Orgrimmar."] = "Rykker dig gennem Twisting Nether og hjem til Orgrimmar.",
     ["Increases the damage done by your Fire Totems and by your Flame Shock and Fire Nova spells by #%, as well as increases the duration of your Flame Shock spell by @."] = "Øger skaden fra dine ildtotemer, {Flame Shock} og {Fire Nova} med {1}% og får {Flame Shock} til at vare {2} længere.",
     ["Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by #% and reduces their Mana cost by #%."] = "Øger chancen for kritisk træf med {Lightning Bolt} og {Chain Lightning} med {1}% og gør dem {2}% billigere i mana.",
     ["Can call different totems than Call of the Elements."] = "Kan kalde på andre totemer end {Call of the Elements}.",
