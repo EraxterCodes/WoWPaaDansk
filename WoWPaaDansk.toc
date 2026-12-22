@@ -67,6 +67,8 @@ Data\Quests\Wetlands.lua
 Data\Quests\Hillsbrad.lua
 Data\Quests\ThousandNeedles.lua
 Data\Quests\Desolace.lua
+Data\Quests\Arathi.lua
+Data\Quests\Dustwallow.lua
 Tooltips.lua
 Quests.lua
 Windows.lua

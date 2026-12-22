@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.32.0
+
+- 71 quests in Arathi Highlands and 67 in Dustwallow Marsh: the seals of Trol'kalar, Myzrael, the pirates of Faldir's Cove, Arathi Basin, the Shady Rest Inn, the ogres of Brackenwall and Tabetha's wands
+
 ## 0.31.0
 
 - 67 quests from Desolace: the centaur clans, the Burning Blade, the caravan, the naga coast and Maraudon.
