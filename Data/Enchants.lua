@@ -33,3 +33,13 @@ ns.AddEnchants("powers", {
     ["Law of Nature"] = "Naturens Lov", ["Lotus Claw"] = "Lotusklo", ["Wisdom"] = "Visdom", ["Grand Arcanist"] = "Stor{arcanist}",
     ["Grand Inquisitor"] = "Storinkvisitor", ["Grand Crusader"] = "Storkorsfarer", ["Grand Sorcerer"] = "Stortroldmand",
 })
+
+-- What an enchanted item says after "Enchanted:", when it is neither one of the powers above nor
+-- plain stats such as "+8 Stamina".
+ns.AddText({
+    ["Iron Spike (#-#)"] = "Jernpig ({1}-{2})", ["Mithril Spike (#-#)"] = "Mithrilpig ({1}-{2})",
+    ["Thorium Spike (#-#)"] = "Thoriumpig ({1}-{2})", ["Mithril Spurs"] = "Mithrilsporer",
+    ["Weapon Chain - Immune Disarm"] = "Våbenkæde - kan ikke afvæbnes", ["Icy Weapon"] = "Iskoldt Våben",
+    ["Increased Stealth"] = "Bedre til at snige sig", ["Speed Increase"] = "Hurtigere løb",
+    ["Minor Speed Increase"] = "Lidt hurtigere løb", ["Minor Mount Speed Increase"] = "Lidt hurtigere ridedyr",
+})

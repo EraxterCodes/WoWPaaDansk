@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.1
+
+- "Enchanted: Stamina +8" is now "Fortryllet: +8 Udholdenhed", and so are all other permanent enchantments in Forever
+- "Sell Price:" is now "Salgspris:"
+- Green gear with any of the random endings, such as "of Holy Wrath", "of the Sorcerer" and "of Fire Resistance"
+- More "Equip:" lines: damage per school of magic, healing, parry, block, spell hit, weapon skills and more
+
 ## 1.0.0
 
 The first full version: WoW Forever in Danish.

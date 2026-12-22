@@ -5,7 +5,7 @@ local _, ns = ...
 
 ns.version = C_AddOns.GetAddOnMetadata("WoWPaaDansk", "Version") or "?"
 ns.ui, ns.text, ns.descriptions, ns.spells, ns.items, ns.quests, ns.titles = {}, {}, {}, {}, {}, {}, {}
-ns.gearTypes, ns.gearNames = {}, {} -- the two parts of a green or white name, see Data/Greens.lua
+ns.gearTypes, ns.gearNames, ns.gearEndings = {}, {}, {} -- the parts of a green or white name, see Data/Greens.lua
 ns.enchants = { slots = {}, ranks = {}, powers = {} } -- see Data/Enchants.lua
 ns.words = {} -- lower-case English word -> Danish word, see Data/Words.lua
 ns.wordKinds = {} -- English word -> the setting it belongs to
@@ -130,6 +130,7 @@ end
 ns.AddItems = Adder(ns.items)
 ns.AddGearTypes = Adder(ns.gearTypes) -- see Data/Greens.lua
 ns.AddGearNames = Adder(ns.gearNames)
+ns.AddGearEndings = Adder(ns.gearEndings)
 function ns.AddEnchants(part, entries)
     Adder(ns.enchants[part])(entries)
 end
@@ -162,14 +163,6 @@ end
 --  translation: a line is shown in Danish or left alone, never half and half.
 --  They also return nil for a category the player has turned off.
 -------------------------------------------------------------------------------
-local ITEM_SUFFIX = {
-    ["of the Monkey"] = "Abens", ["of the Eagle"] = "Ørnens", ["of the Bear"] = "Bjørnens",
-    ["of the Whale"] = "Hvalens", ["of the Owl"] = "Uglens", ["of the Gorilla"] = "Gorillaens",
-    ["of the Falcon"] = "Falkens", ["of the Boar"] = "Vildsvinets", ["of the Wolf"] = "Ulvens",
-    ["of the Tiger"] = "Tigerens", ["of Strength"] = "Styrkens", ["of Agility"] = "Behændighedens",
-    ["of Stamina"] = "Udholdenhedens", ["of Intellect"] = "Intellektets", ["of Spirit"] = "Åndens",
-    ["of Power"] = "Kraftens", ["of Defense"] = "Forsvarets",
-}
 local RECIPE = {
     Pattern = "Mønster", Recipe = "Opskrift", Plans = "Tegning", Formula = "Formel",
     Schematic = "Skema", Manual = "Håndbog", Tome = "Foliant", Codex = "Kodeks", Guide = "Vejledning",
@@ -214,17 +207,20 @@ local function GearName(s)
     return danish and (PREMIER[form] .. danish)
 end
 
--- "Enchant Bracer - Lesser Stamina", from the parts in Data/Enchants.lua
+-- "Lesser Stamina", from the parts in Data/Enchants.lua
+local function EnchantPower(s)
+    local v = ns.enchants.powers[s]
+    if v then return v end
+    local rank, rest = s:match("^(%S+) (.+)$")
+    rank, rest = ns.enchants.ranks[rank], ns.enchants.powers[rest]
+    return rank and rest and (rank .. " " .. rest)
+end
+
+-- "Enchant Bracer - Lesser Stamina"
 local function EnchantName(s)
     local slot, power = s:match("^Enchant (.-) ?%- (.+)$")
     slot = ns.enchants.slots[slot]
-    if not slot then return end
-    local v = ns.enchants.powers[power]
-    if not v then
-        local rank, rest = power:match("^(%S+) (.+)$")
-        rank, rest = ns.enchants.ranks[rank], ns.enchants.powers[rest]
-        v = rank and rest and (rank .. " " .. rest)
-    end
+    local v = slot and EnchantPower(power)
     return v and ("Fortryl " .. slot .. " - " .. v)
 end
 
@@ -252,13 +248,13 @@ local function ItemName(s)
     end
     local plain, rank = s:match("^(.+) ([IVX]+)$") -- "Scroll of Stamina IV"
     if plain and ns.items[plain] then return ns.items[plain] .. " " .. rank end
-    local base, suffix = s:match("^(.-) (of the %a+)$")
-    if not base then base, suffix = s:match("^(.-) (of %a+)$") end
-    local power = base and ITEM_SUFFIX[suffix]
-    if not power then return end
-    if ns.items[base] then return power .. " " .. ns.items[base] end
+    local base, ending = s:match("^(.+) (of .+)$")
+    ending = base and ns.gearEndings[ending]
+    if not ending then return end
+    local owner, after = ending:match("^(.+)/(.+)$")
+    if ns.items[base] then return (owner or ending) .. " " .. ns.items[base] end
     v = GearName(base) -- "Banditens Støvler af Ørnen", not two owners in a row
-    return v and (v .. " af " .. power:sub(1, -2))
+    return v and (v .. " af " .. (after or ending:sub(1, -2)))
 end
 
 local SPELL_PREFIX = { ["Teleport: "] = "Teleportér til ", ["Portal: "] = "Portal til " } -- place names stay English
@@ -327,6 +323,22 @@ local function Sentences(s)
     return parts
 end
 
+-- What stands after "Enchanted: " on an item: "Crusader", "Thorium Spike (20-30)", "Stamina +8" or
+-- "+10 Stamina, +4 Defense"
+local function EnchantEffect(s)
+    if not On("ui") then return end
+    local v = EnchantPower(s) or Line(s)
+    if v and not s:find("^%a[%a ]* [%+%-]%d") then return v end
+    local out = {}
+    for part in (s .. ", "):gmatch("(.-), ") do
+        local stat, amount = part:match("^(%a[%a ]*) ([%+%-]%d+%%?)$") -- the number first, as on all other lines
+        v = Line(stat and (amount .. " " .. stat) or part)
+        if not v then return end
+        out[#out + 1] = v
+    end
+    return table.concat(out, ", ")
+end
+
 local function Composed(s)
     local level, who = s:match("^Level ([%d%?]+) (.+)$") -- "Level 60 Troll (Player)"
     if level then
@@ -341,6 +353,18 @@ local function Composed(s)
     if label then
         local v = Phrase(label)
         return v and (v .. ":")
+    end
+
+    local before, price = s:match("^(%a[%a ]*): (%d[%d%.,]*)$") -- "Sell Price: 29", followed by a coin
+    if before then
+        local v = Phrase(before)
+        return v and (v .. ": " .. DanishNumber(price))
+    end
+
+    local enchant = s:match("^Enchanted: (.+)$")
+    if enchant then
+        local v = EnchantEffect(enchant)
+        return v and ("Fortryllet: " .. v)
     end
 
     local what, bonusEnd = s:match("^(%a[%a ]*) ([%+%-]%d+%%?)$") -- "Agility +10"

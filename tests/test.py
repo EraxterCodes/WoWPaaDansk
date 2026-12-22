@@ -155,6 +155,16 @@ eq('hour',T("Increases the target's Intellect by 31 for 1 |4hour:hrs;."),"Øger 
 eq('hours',T("Increases the target's Intellect by 31 for 2 |4hour:hrs;."),T("Increases the target's Intellect by 31 for 2 hrs."))
 eq('big C',T("|CFFFF2020Requires Cat Form, Bear Form|R\r\nMust be stealthed."),"|cFFFF2020Kræver Katteham, Bjørneham|r\nDu skal snige dig.")
 eq('suffix',T("Siege Bow of the Eagle",'item'),"Ørnens Belejringsbue")
+COIN='|TInterface\\MoneyFrame\\UI-SilverIcon:0:0:2:0|t'
+eq('sell price',T('Sell Price: 29'+COIN+' 90'+COIN),'Salgspris: 29'+COIN+' 90'+COIN); eq('gold',T('Sell Price: 1,234'+COIN),'Salgspris: 1.234'+COIN)
+eq('price range',T('    Minimum: 5'+COIN),'Mindst: 5'+COIN)
+for en,da in {"Thorium Spike (20-30)":"Thoriumpig (20-30)","Stamina +8":"+8 Udholdenhed","+8 Stamina":"+8 Udholdenhed","Crusader":"Korsfarer","Lesser Absorption":"Mindre Opsugning",
+ "All Stats +3":"+3 til alle egenskaber","+10 Stamina, +24 Healing, +4 Mana per 5 sec":"+10 Udholdenhed, +24 Helbredelse, +4 mana hvert 5. sekund","Threat +2%":"+2% Trussel","Arcane Damage +20":"+20 mystisk skade","Odd +8":None}.items():
+    eq('enchanted '+en,T('Enchanted: '+en),da and 'Fortryllet: '+da)
+eq('enchanted, coloured',T('|cff00ff00Enchanted: Stamina +8|r'),'|cff00ff00Fortryllet: +8 Udholdenhed|r')
+for en,da in {"Pillager's Chestguard of Holy Wrath":"Plyndrerens Brystværn af Hellig Vrede","Bandit Boots of Arcane Resistance":"Banditens Støvler af Mystisk Modstand","Bandit Boots of the Sorcerer":"Banditens Støvler af Troldmanden",
+ "Siege Bow of Nature's Wrath":"Naturens Vredes Belejringsbue","Bandit Boots of Odd Wrath":None}.items(): eq('ending '+en,T(en,'item'),da)
+eq('equip',T('Equip: Increases damage done by Holy spells and effects by up to 21.'),'Udstyret: Øger skade fra hellig magi og effekter med op til 21.')
 eq('improved',T("Improved Arcane Shot",'spell'),"Forbedret Mystisk Skud")
 eq('secret',ns.Translate(g.SECRET,'line'),None)
 # every trainer ability, talent and racial has a Danish name, and all {words} exist
