@@ -49,7 +49,7 @@ ns.AddDescriptions({
     ["Maximum Rage increased by #%."] = "Øger dit maksimale raseri med {1}%.",
     ["Instantly removes all Stun effects."] = "Fjerner straks alle lammelser.",
     ["Increases your chance to hit with all spells and attacks by #%."] = "Øger din chance for at ramme med alle besværgelser og angreb med {1}%.",
-    ["Instantly removes all Curses and Banes, and reduces all Magical damage taken by #% for @."] = "Fjerner straks alle forbandelser og baner, og du tager {1}% mindre magisk skade i {2}.",
+    ["Instantly removes all Curses and Banes, and reduces all Magical damage taken by #% for @."] = "Fjerner straks alle forbandelser og plager, og du tager {1}% mindre magisk skade i {2}.",
     ["Total Health increased by #%."] = "Øger dit samlede liv med {1}%.",
     ["You are fluent in the following languages:"] = "Du taler disse sprog flydende:",
 })
