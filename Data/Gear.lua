@@ -213,7 +213,7 @@ ns.AddItems({
     ["Headmaster's Charge"] = "Rektorens Hverv", ["Barovian Family Sword"] = "Barov-slægtens Sværd",
     ["Death Knight Sabatons"] = "Dødsridderens Jernsko", ["Stoneform Shoulders"] = "Stenhamsskuldre",
     ["Vigorsteel Vambraces"] = "Livsstålsunderarmsskinner", ["Rattlecage Buckler"] = "Raslekasse-bukkel",
-    ["Freezing Band"] = "Frysende Ring", ["Ghoul Skin Leggings"] = "Bukser af Ghoulhud",
+    ["Freezing Band"] = "Frysende Ring", ["Ghoul Skin Leggings"] = "Bukser af Ligæderhud",
     ["Boots of the Shrieker"] = "Skrigerens Støvler", ["Skullsmoke Pants"] = "Kranierøgsbukser",
     ["Frightalon"] = "Skrækklo", ["Blade of the New Moon"] = "Nymånens Klinge",
     ["Alanna's Embrace"] = "Alannas Favntag", ["Iceblade Hacker"] = "Isklingehakker",

@@ -166,7 +166,7 @@ local ITEM_SUFFIX = {
     ["of the Monkey"] = "Abens", ["of the Eagle"] = "Ørnens", ["of the Bear"] = "Bjørnens",
     ["of the Whale"] = "Hvalens", ["of the Owl"] = "Uglens", ["of the Gorilla"] = "Gorillaens",
     ["of the Falcon"] = "Falkens", ["of the Boar"] = "Vildsvinets", ["of the Wolf"] = "Ulvens",
-    ["of the Tiger"] = "Tigerens", ["of Strength"] = "Styrkens", ["of Agility"] = "Smidighedens",
+    ["of the Tiger"] = "Tigerens", ["of Strength"] = "Styrkens", ["of Agility"] = "Behændighedens",
     ["of Stamina"] = "Udholdenhedens", ["of Intellect"] = "Intellektets", ["of Spirit"] = "Åndens",
     ["of Power"] = "Kraftens", ["of Defense"] = "Forsvarets",
 }

@@ -66,6 +66,7 @@ Data\Quests\Duskwood.lua
 Data\Quests\Wetlands.lua
 Data\Quests\Hillsbrad.lua
 Data\Quests\ThousandNeedles.lua
+Data\Quests\Desolace.lua
 Tooltips.lua
 Quests.lua
 Windows.lua

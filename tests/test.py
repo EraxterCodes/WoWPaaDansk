@@ -117,7 +117,7 @@ for en,da in {
  "Rank 8":"Rang 8","35 yd range":"35 m rækkevidde","6 sec cooldown":"6 sek. nedkøling","1.5 sec cast":"1,5 sek. kastetid",
  "An instant shot that causes 145 Arcane damage.":"Et øjeblikkeligt skud, der giver 145 mystisk skade.",
  "Stings the target, causing 490 Nature damage over 15 sec.  Only one Sting per Hunter can be active on any one target.":"Stikker målet og giver 490 naturskade over 15 sek. Hver jæger kan kun have ét stik ad gangen på samme mål.",
- "+15 Agility":"+15 Smidighed","1,300 Armor":"1.300 rustning","100 - 186 Damage":"100 - 186 skade","(52.9 damage per second)":"(52,9 skade i sekundet)",
+ "+15 Agility":"+15 Behændighed","1,300 Armor":"1.300 rustning","100 - 186 Damage":"100 - 186 skade","(52.9 damage per second)":"(52,9 skade i sekundet)",
  "Durability 55 / 60":"Holdbarhed 55 / 60","|cffff2020Requires Level 60|r":"|cffff2020Kræver niveau 60|r","Classes: Hunter, Rogue":"Klasser: Jæger, Slyngel",
  "Requires Leatherworking (250)":"Kræver Læderarbejde (250)","Requires Rugged Leather (14), Runecloth (10)":"Kræver Robust Læder (14), Runestof (10)",
  "Equip: Improves your chance to get a critical strike by 1%.":"Udstyret: Øger din chance for kritisk træf med 1%.",
@@ -128,7 +128,7 @@ for en,da in {
 for en,da in {
  "Level 60 |cffaad372Hunter|r":"Niveau 60 |cffaad372Jæger|r","Level |cffffcc0060|r |cffaad372Hunter|r":"Niveau |cffffcc0060|r |cffaad372Jæger|r",
  "Level 60 Troll (Player)":"Niveau 60 Trold (Spiller)","Level 60 Night Elf Hunter":"Niveau 60 Natelver Jæger","Level ?? (Boss)":"Niveau ?? (Boss)","Level 62 Elite Dragonkin":"Niveau 62 Elite Dragevæsen",
- "Level 60 Zorblax":None,"Horde":"Horden","Hunter":"Jæger","Item Level:":"Genstandsniveau:","Agility +10":"Smidighed +10","+2% Crit":"+2% Krit","Movement Speed:":"Bevægelseshastighed:",
+ "Level 60 Zorblax":None,"Horde":"Horden","Hunter":"Jæger","Item Level:":"Genstandsniveau:","Agility +10":"Behændighed +10","+2% Crit":"+2% Krit","Movement Speed:":"Bevægelseshastighed:",
  "Gamle Mænd På Nye PCer":None,"|cffffffff|Hitem:1|h[Hunter]|h|r":None,"Hunter |cffffffffUnknown|r":None,
  "You are proficient in the use of the following armor types:\r\n|cffffffffCloth|r\r\n|cffffffffMail|r":"Du kan bruge disse typer rustning:\n|cffffffffStof|r\n|cffffffffRingbrynje|r",
  "Distract the target, causing threat.  More effective than Distracting Shot (Rank 2).":"Afleder målet og skaber trussel. Mere effektiv end Afledende Skud (rang 2).",

@@ -43,7 +43,7 @@ done = "Det er netop den formel, jeg ledte efter, {klasse}. Hvis din hengivenhed
 
 [429] = { en = "Wild Hearts", title = "Vilde hjerter",
 objective = "Saml 6 misfarvede worghjerter, og bring dem til Apothecary Renferrel ved the Sepulcher.",
-text = [[Min bror Quinn kom slemt til skade i kampen mod ghulen Ivar the Foul, og jeg ved ikke, om han kommer sig ordentligt uden magisk hjælp. Jeg er ikke apoteker, men jeg ved, at vores apotekere kan lave helbredende drikke af worgernes misfarvede hjerter.
+text = [[Min bror Quinn kom slemt til skade i kampen mod ligæderen Ivar the Foul, og jeg ved ikke, om han kommer sig ordentligt uden magisk hjælp. Jeg er ikke apoteker, men jeg ved, at vores apotekere kan lave helbredende drikke af worgernes misfarvede hjerter.
 
 Saml sådan nogle hjerter, og bring dem til Apothecary Renferrel ved the Sepulcher mod syd. Kom så tilbage hertil med drikken.
 
@@ -89,7 +89,7 @@ Din hjælp til dem var uvurderlig, {navn}. Og du vil blive rost for den.]] },
 
 [425] = { en = "Ivar the Foul", title = "Ivar the Foul",
 objective = "Dræb Ivar the Foul, og bring hans hoved til Rane Yorick ved the Ivar Patch.",
-text = [[Min bror Quinn og jeg fik til opgave at udforske Silverpine Forest og melde tilbage til High Executor Hadrec. Men vi nåede ikke langt. Da vi kom gennem denne gård, blev vi angrebet af ghulen Ivar the Foul.
+text = [[Min bror Quinn og jeg fik til opgave at udforske Silverpine Forest og melde tilbage til High Executor Hadrec. Men vi nåede ikke langt. Da vi kom gennem denne gård, blev vi angrebet af ligæderen Ivar the Foul.
 
 Vi slap væk fra Ivar, men han flænsede Quinn slemt. Han er ved at komme sig takket være drikken, du gav ham, men Ivar kan komme tilbage, før Quinn er rask.
 

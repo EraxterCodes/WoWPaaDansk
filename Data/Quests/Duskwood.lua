@@ -169,11 +169,11 @@ Kan du finde det, den skyggeagtige skikkelse gravede ned, ville jeg være taknem
 done = "Her er en bunke jord, dynget op i hast, som om nogen skulle gemme noget ... og ikke havde ret meget tid til det." },
 
 [101] = { en = "The Totem of Infliction", title = "Pinslens totem",
-objective = "Bring 10 ghulhugtænder, 10 skeletfingre og 5 flakoner edderkoppegift til Madame Eva i Darkshire.",
+objective = "Bring 10 ligæderhugtænder, 10 skeletfingre og 5 flakoner edderkoppegift til Madame Eva i Darkshire.",
 text = [[Mens det mystiske fordærv kryber gennem skoven, kan ingen nægte, at man må kunne beskytte sig selv, {navn}. Vindene hvisker til mig og taler om en stor fare, der tålmodigt venter på dig i den nærmeste fremtid.
 
-Ønsker du at beskytte dig, ædle {klasse}, så bring mig 10 ghulhugtænder, 10 skeletfingre og 5 flakoner edderkoppegift. Til dig fortryller jeg en pinslens totem, der skader dem, der vil dig noget ondt.]],
-progress = "Bring mig 10 ghulhugtænder, 10 skeletfingre og 5 flakoner edderkoppegift. Til dig fortryller jeg en pinslens totem, der skader dem, der vil dig noget ondt.",
+Ønsker du at beskytte dig, ædle {klasse}, så bring mig 10 ligæderhugtænder, 10 skeletfingre og 5 flakoner edderkoppegift. Til dig fortryller jeg en pinslens totem, der skader dem, der vil dig noget ondt.]],
+progress = "Bring mig 10 ligæderhugtænder, 10 skeletfingre og 5 flakoner edderkoppegift. Til dig fortryller jeg en pinslens totem, der skader dem, der vil dig noget ondt.",
 done = "Meget klogt af dig, {navn}. Denne pinslens totem hjælper med at beskytte dig mod den ondskab, der lurer i hele Azeroth og længere ude. Når du føler dig truet, så hold om totemmen, og find trøst i dens magiske aura. Vær modig, {klasse}. Du får brug for alt det mod, du kan samle, for jeg ser megen blodsudgydelse i din fremtid." },
 
 [165] = { en = "The Hermit", title = "Eneboeren",
@@ -304,14 +304,14 @@ Gør det af med Ward i The Stockade i Stormwind, og bring mig hans hånd, så be
 progress = "Så længe en ligskænder som Dextren Ward får lov at leve, er retfærdigheden forrådt. Vend tilbage til mig, når Lord Ebonlockes dødsdom er fuldbyrdet over den gravskænder, Ward. Så får de dødes familier den fred, de fortjener, og endnu bedre: Vi sender en klar besked til adelens hus i Stormwind.",
 done = "Så Dextren Ward har endelig betalt for sine forbrydelser mod menneskeheden? Godt, at vi slap af med det udskud, siger jeg. Og skål for dig, min ven! Du har ikke kun givet de dødes familier den fred i sindet, de fortjener, du har også sendt en skarp besked til de korrupte bureaukrater i adelens hus. Stormwind må tage sig af Duskwoods folk, ellers river vi os løs fra deres tyranni." },
 
-[133] = { en = "Ghoulish Effigy", title = "Et ghulsk skræmmebillede",
-objective = "Saml 7 ghulribben, og bring dem til Abercrombie i hans skur.",
-text = [[Jeg bor så langt fra byens beskyttelse, at det er et under, at ghulerne og de levende døde ikke har ædt mig! Faktisk hamrede en flok Bone Chewers løs på væggene i mit hus så sent som i går!
+[133] = { en = "Ghoulish Effigy", title = "Et ligædersk skræmmebillede",
+objective = "Saml 7 ligæderribben, og bring dem til Abercrombie i hans skur.",
+text = [[Jeg bor så langt fra byens beskyttelse, at det er et under, at ligæderne og de levende døde ikke har ædt mig! Faktisk hamrede en flok Bone Chewers løs på væggene i mit hus så sent som i går!
 
-Jeg vil lave en figur, en slags "fugleskræmsel" mod ghuler. Til det skal jeg bruge nogle ghulribben. Du kan få dem fra Flesh Eaters, Bone Chewers, Brain Eaters, Rotted Ones og Plague Spreaders.
+Jeg vil lave en figur, en slags "fugleskræmsel" mod ligædere. Til det skal jeg bruge nogle ligæderribben. Du kan få dem fra Flesh Eaters, Bone Chewers, Brain Eaters, Rotted Ones og Plague Spreaders.
 
 Skaf mig ribbenene, så betaler jeg dig lidt mønter.]],
-progress = "Jeg tror, jeg hører en flok ghuler pusle rundt bag huset. Jeg må hellere få den figur op i en fart! Fik du de ghulribben til mig?",
+progress = "Jeg tror, jeg hører en flok ligædere pusle rundt bag huset. Jeg må hellere få den figur op i en fart! Fik du de ligæderribben til mig?",
 done = "Ah, tak. De er lige, hvad der skal til!" },
 
 [66] = { en = "The Legend of Stalvan", title = "Legenden om Stalvan",
@@ -359,7 +359,7 @@ done = "Jeg vidste det! Fint arbejde, {navn}." },
 
 [173] = { en = "Worgen in the Woods", title = "Worgener i skoven",
 objective = "Dræb 6 Nightbane Shadow Weaver-worgener for Calor i Darkshire.",
-text = [[Mørket ser ud til at drages ubønhørligt mod Duskwood. Master Carevins kald er at fordrive ondskab og kætteri. Det er vores indsats, der holder Darkshires folk i sikkerhed.
+text = [[Mørket ser ud til at drages ubønhørligt mod Duskwood. Master Carevins kald er at bortmane ondskab og kætteri. Det er vores indsats, der holder Darkshires folk i sikkerhed.
 
 Tror du, at du er værdig til at slutte dig til os?
 

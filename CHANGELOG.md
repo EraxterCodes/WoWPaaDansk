@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.31.0
+
+- 67 quests from Desolace: the centaur clans, the Burning Blade, the caravan, the naga coast and Maraudon.
+- Words from the Danish roleplaying game Dyb & Drager: Agility is Behændighed (was Smidighed), a ghoul is a ligæder (was ghul), and Turn Undead is Bortman Udøde (was Fordriv Udøde).
+
 ## 0.30.0
 
 - 68 quests from the Hillsbrad Foothills, including the battle of Hillsbrad, Apothecary Lydon's elixirs, Helcular's revenge and the Crown of Will.

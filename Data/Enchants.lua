@@ -15,7 +15,7 @@ ns.AddEnchants("ranks", {
 })
 
 ns.AddEnchants("powers", {
-    ["Stamina"] = "Udholdenhed", ["Intellect"] = "Intellekt", ["Spirit"] = "Ånd", ["Agility"] = "Smidighed",
+    ["Stamina"] = "Udholdenhed", ["Intellect"] = "Intellekt", ["Spirit"] = "Ånd", ["Agility"] = "Behændighed",
     ["Strength"] = "Styrke", ["Stats"] = "Egenskaber", ["Living Stats"] = "Levende Egenskaber", ["Health"] = "Liv", ["Mana"] = "Mana",
     ["Absorption"] = "Opsugning", ["Protection"] = "Beskyttelse", ["Defense"] = "Forsvar", ["Resistance"] = "Modstand",
     ["Fire Resistance"] = "Ildmodstand", ["Frost Resistance"] = "Frostmodstand", ["Shadow Resistance"] = "Skyggemodstand",

@@ -30,7 +30,7 @@ ns.AddSpells({
 ns.AddSpells({
     ["Power in Light"] = "Kraft i Lyset", ["Twin Disciplines"] = "To Sider af Troen",
     ["Silent Resolve"] = "Tavs Beslutsomhed", ["Holy Precision"] = "Hellig Præcision",
-    ["Mental Strength"] = "Åndsstyrke", ["Martyrdom"] = "Martyrium", ["Mental Agility"] = "Åndssmidighed",
+    ["Mental Strength"] = "Åndsstyrke", ["Martyrdom"] = "Martyrium", ["Mental Agility"] = "Åndsbehændighed",
     ["Inner Focus"] = "Indre Fokus", ["Meditation"] = "Fordybelse", ["Soul Warding"] = "Sjæleværn",
     ["Renewed Hope"] = "Fornyet Håb", ["Divine Aegis"] = "Guddommeligt Værn",
     ["Power Infusion"] = "Kraftindsprøjtning", ["Twilight Focus"] = "Tusmørkefokus",

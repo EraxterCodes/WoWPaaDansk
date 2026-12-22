@@ -52,7 +52,7 @@ ns.AddDescriptions({
     ["Imbue the Shaman's weapon with frost."] = "Fylder {shaman}ens våben med frost.",
     ["Turns the Shaman into a Ghost Wolf, increasing speed by #%."] = "Forvandler {shaman}en til en spøgelsesulv, der er {1}% hurtigere.",
     ["Summons a Grace of Air Totem with # health at the feet of the caster."] = "Rejser {Grace of Air Totem} med {1} liv ved dine fødder.",
-    ["The totem increases the agility of party or raid members within # yards by #."] = "Totemet øger smidigheden med {2} for alle i gruppen og raidet inden for {1} meter.",
+    ["The totem increases the agility of party or raid members within # yards by #."] = "Totemet øger behændigheden med {2} for alle i gruppen og raidet inden for {1} meter.",
     ["Summons a Grounding Totem with # health at the feet of the caster that will redirect one harmful spell cast on a nearby party member to itself every @."] = "Rejser {Grounding Totem} med {1} liv ved dine fødder, der hvert {2} trækker én skadelig besværgelse til sig, som ellers ville ramme et medlem af gruppen i nærheden.",
     ["Will not redirect area of effect spells."] = "Trækker ikke områdebesværgelser til sig.",
     ["Increases the amount of damage reduced by your Stoneskin Totem and Windwall Totem by #% and reduces the cooldown of your Grounding Totem by @."] = "{Stoneskin Totem} og {Windwall Totem} fjerner {1}% mere skade, og nedkølingen på {Grounding Totem} er {2} kortere.",
