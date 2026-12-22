@@ -82,6 +82,7 @@ Data\Quests\Felwood.lua
 Data\Quests\WesternPlaguelands.lua
 Data\Quests\ThunderBluff.lua
 Data\Quests\Darnassus.lua
+Data\Quests\Cities.lua
 Tooltips.lua
 Quests.lua
 Windows.lua
