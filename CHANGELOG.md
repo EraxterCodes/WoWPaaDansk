@@ -3,7 +3,7 @@
 ## 1.2.2
 
 - The reputation tab: Friendly, Honored, Exalted and the other standings are now "Venlig", "Hædret", "Ophøjet" and so on, also in quest texts and in "Requires Argent Dawn - Honored" on items
-- "Hent tekster" also notes the descriptions of the factions, so they can be translated next
+- The addon also notes the descriptions of the factions when you log in, so they can be translated next
 
 ## 1.2.1
 
