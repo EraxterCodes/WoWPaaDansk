@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.44.0
+
+- 48 quests that start in Darnassus
+
 ## 0.43.0
 
 - 31 quests that start in Thunder Bluff
