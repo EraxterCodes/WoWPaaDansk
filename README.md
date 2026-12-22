@@ -41,6 +41,7 @@ What we go for:
 | ✅ | Names of crafting materials: metal, gems, herbs, leather, cloth, enchanting, parts, meat and fish |
 | ✅ | PvP gear, and what the battlegrounds and factions sell |
 | ✅ | Keys, mounts, pets, boxes, junk and other odds and ends |
+| ✅ | Quest items |
 | ✅ | Recipes and what they make, and enchantments |
 | 🔨 | Descriptions of the racials. "Hent tekster" in the settings notes the English ones |
 | ✅ | Gray, white and green gear, crafted gear and bags. Put together from two parts such as "Bandit" and "Boots" where it can be |
@@ -94,6 +95,7 @@ Everything is in the `Data` folder:
 | `Data/Consumables.lua` | Potions, food, scrolls and the like |
 | `Data/Materials.lua` | Crafting materials |
 | `Data/Misc.lua` | Keys, mounts, pets, boxes and junk |
+| `Data/QuestItems.lua` | Things you collect or carry for quests |
 | `Data/World.lua` | Gear from quests, vendors, rare creatures and world drops |
 | `Data/Crafted.lua` | Things made with the professions |
 | `Data/Rewards.lua` | What battlegrounds and factions sell |

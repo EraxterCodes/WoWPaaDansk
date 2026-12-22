@@ -62,5 +62,5 @@ ns.AddSpells({
 
 -- Classic pet abilities that grimoires still teach
 ns.AddSpells({
-    ["Blood Pact"] = "Blodpagt", ["Phase Shift"] = "Faseskift", ["Seduction"] = "Forførelse",
+    ["Blood Pact"] = "Blodpagt", ["Phase Shift"] = "Faseskift",
 })
