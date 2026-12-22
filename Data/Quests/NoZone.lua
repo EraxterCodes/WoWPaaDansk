@@ -1304,7 +1304,7 @@ done = [[Du fik fat i ressourcerne! Flot arbejde! Jeg sender dem til vores kvart
 
 Tak, {navn}. Det er netop med vellykkede missioner som din, at krige for alvor bliver vundet.]] },
 
-[8298] = { en = "More Resource Crates", title = "Flere kasser ressourcer",
+[8298] = { en = "More Resource Crates", title = "Flere ressourcekasser",
 objective = "Vind slaget om Arathi Basin, få en kasse Arathi-ressourcer, og bring den til Sergeant Maclear ved Refuge Pointe.",
 text = [[Krig skal udkæmpes med soldater, det kan enhver soldat fortælle dig. De vil også sige, at et slag med dårligt udstyr eller på tom mave er tabt, før det begynder!
 
@@ -1322,7 +1322,7 @@ text = [[The League of Arathor skyr ingen udgifter i deres forsøg på at genero
 
 Du kan hjælpe os, {navn}. Gå ind i Arathi Basin, der er kendt for sine rige miner, sin frugtbare jord og sine dygtige håndværkere. Erobr og hold hver eneste base, du kan, vind slaget, og vend tilbage til mig med de ressourcer, du får fat i.]] },
 
-[8300] = { en = "More Resource Crates", title = "Flere kasser ressourcer",
+[8300] = { en = "More Resource Crates", title = "Flere ressourcekasser",
 objective = "Vind slaget om Arathi Basin, få en kasse Arathi-ressourcer, og bring den til Deathstalker Mortis ved Hammerfall.",
 text = [[The League of Arathor skyr ingen udgifter i deres forsøg på at generobre Arathi. De og alle Alliancens racer strømmer nu til dette fjerne område, opsatte på at udvide deres greb fra Refuge Pointe. Vi må standse dem, og det gør vi bedst ved at tage deres forsyninger.
 

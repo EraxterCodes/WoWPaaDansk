@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.0
+
+The first full version: WoW Forever in Danish.
+
+- All the old quests that have a text are now in Danish, 4,232 with the ones from Forever so far: title, goal, story and what they say when you hand in
+- Names and descriptions of the abilities and talents of all nine classes, and the racials
+- Gear, consumables, materials, recipes, quest items, mounts and the rest of the items
+- Menus, stats and tooltip lines
+- Quests that are new in Forever are added as players share their lists, see the README
+
 ## 0.47.0
 
 - 126 quests that start in Ironforge
