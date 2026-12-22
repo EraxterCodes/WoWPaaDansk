@@ -959,7 +959,7 @@ ns.AddItems({
     ["Spritecaster Cape"] = "Fekasterens Kappe", ["Graverot Cape"] = "Gravrådskappe",
     ["Carapace of Anub'shiah"] = "Anub'shiahs Rygskjold", ["Rubicund Armguards"] = "Rødmossede Armværn",
     ["Splinthide Shoulders"] = "Splintskindsskuldre", ["Girdle of Beastial Fury"] = "Det Bæstiske Raseris Bælte",
-    ["Bloodclot Band"] = "Blodproppens Ring", ["Leggings of Frenzied Magic"] = "Den Vanvittige Magis Bukser",
+    ["Bloodclot Band"] = "Blodproppens Ring", ["Leggings of Frenzied Magic"] = "Den Rasende Magis Bukser",
     ["Savage Gladiator Shoulders"] = "Den Vilde Gladiators Skuldre", ["Grizzle's Skinner"] = "Grizzles Flåkniv",
     ["Stonewall Girdle"] = "Stenmurens Bælte", ["Dregmetal Spaulders"] = "Skrotmetalsskulderstykker",
     ["Silkweb Gloves"] = "Silkespindshandsker", ["Ban'thok Sash"] = "Ban'thok-skærf",
