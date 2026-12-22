@@ -182,15 +182,34 @@ end
 
 -- "Bandit Boots" and "Thick Leather Belt", from the parts in Data/Greens.lua
 local FORM = { c = 1, n = 2, p = 3 }
-local function GearName(s)
+local function GearParts(s, owned)
+    if owned and ns.gearTypes[s] then return ns.gearTypes[s]:sub(3) end
     local name, kind = s:match("^(.+) (%S+ %S+)$")
     if not (ns.gearTypes[kind] and ns.gearNames[name]) then name, kind = s:match("^(.+) (%S+)$") end
     local danish, noun = ns.gearNames[name], ns.gearTypes[kind]
     if not (danish and noun) then return end
-    danish = danish:gsub("([^/ ]+)/([^/ ]+)/([^/ ]+)", function(...) return (select(FORM[noun:sub(1, 1)], ...)) end)
+    local form = FORM[noun:sub(1, 1)]
+    danish = danish:gsub("([^/ ]+)/([^/ ]+)/([^/ ]+)", function(...) return (select(owned and 3 or form, ...)) end)
     noun = noun:sub(3)
-    if danish:sub(-1) == "-" then return danish:sub(1, -2) .. LowerFirst(noun) end
-    return danish .. " " .. noun
+    if danish:sub(-1) == "-" then return danish:sub(1, -2) .. LowerFirst(noun), form end
+    return danish .. " " .. noun, form
+end
+
+-- The same with an owner in front, and the PvP gear: "Premier Warlord's Plate Helm"
+local PREMIER = { "Fornem ", "Fornemt ", "Fornemme " }
+local function GearName(s)
+    local v = GearParts(s)
+    if v then return v end
+    local premier = s:match("^Premier (.+)$")
+    local owner, gear = (premier or s):match("^(.+'s) (.+)$")
+    owner = ns.gearNames[owner]
+    if owner then
+        v = GearParts(gear, true)
+        return v and (owner .. (premier and " Fornemme " or " ") .. v)
+    end
+    if not premier then return end
+    local danish, form = GearParts(premier)
+    return danish and (PREMIER[form] .. danish)
 end
 
 -- "Enchant Bracer - Lesser Stamina", from the parts in Data/Enchants.lua
