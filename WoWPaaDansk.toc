@@ -61,6 +61,7 @@ Data\Quests\Darkshore.lua
 Data\Quests\LochModan.lua
 Data\Quests\Redridge.lua
 Data\Quests\Stonetalon.lua
+Data\Quests\Ashenvale.lua
 Tooltips.lua
 Quests.lua
 Windows.lua
