@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.29.0
+
+- 71 quests from Duskwood: the Night Watch, Abercrombie and the Embalmer, the legend of Stalvan, Morbent Fel and the worgen.
+- 47 quests from the Wetlands, including the doomed Third Fleet, the Dragonmaw orcs and the fall of Dun Modr.
+
 ## 0.28.0
 
 - 74 quests from Ashenvale: Raene's cleansing, the Ashenvale hunt, the sick child in Astranaar, Warsong supplies and the way into Blackfathom Deeps.
