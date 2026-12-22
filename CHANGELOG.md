@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.40.0
+
+- 45 quests that start in Un'Goro Crater
+
 ## 0.39.0
 
 - 56 quests that start in Searing Gorge, the Thorium Brotherhood included

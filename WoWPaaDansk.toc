@@ -77,6 +77,7 @@ Data\Quests\Stranglethorn.lua
 Data\Quests\Hinterlands.lua
 Data\Quests\BlastedLands.lua
 Data\Quests\SearingGorge.lua
+Data\Quests\UnGoro.lua
 Tooltips.lua
 Quests.lua
 Windows.lua
