@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.24.0
+
+- 86 quests from Dun Morogh, from the first runes in Coldridge Valley to the Sparklematic 5200 in Gnomeregan.
+- 74 quests from Teldrassil. All the races now start out in Danish.
+
 ## 0.23.0
 
 - 113 quests from Elwynn Forest, including Hogger, the class letters in Northshire and the Darkmoon Faire.
