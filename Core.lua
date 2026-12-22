@@ -306,7 +306,7 @@ local function Words(s)
 end
 
 local TRIGGER = {
-    Use = "Brug", Equip = "Udstyret", ["Chance on hit"] = "Chance ved træf", Set = "Sæt",
+    Use = "Brug", Equip = "Udstyret", ["Chance on hit"] = "Chance ved træf", ["Chance on Hit"] = "Chance ved træf", Set = "Sæt",
 }
 local LIST_HEAD = { Classes = "Klasser", Races = "Racer", Reagents = "Materialer", Tools = "Værktøj" }
 
@@ -412,8 +412,9 @@ local function Composed(s)
 
     local amount, stat = s:match("^([%+%-]%d[%d%.,]*%%?) (.+)$")
     if amount then
-        local v = Phrase(stat)
-        return v and (DanishNumber(amount) .. " " .. v)
+        local name, stop = stat:match("^(.-)(%.?)$") -- a set bonus ends with a full stop
+        local v = Phrase(stat) or stop == "." and On("descriptions") and Phrase(name)
+        return v and (DanishNumber(amount) .. " " .. v .. (v:sub(-1) ~= "." and stop or ""))
     end
 
     local quote = s:match('^"(.+)"$')
