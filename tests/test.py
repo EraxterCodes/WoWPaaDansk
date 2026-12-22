@@ -177,7 +177,7 @@ eq('improved',T("Improved Arcane Shot",'spell'),"Forbedret Mystisk Skud")
 eq('secret',ns.Translate(g.SECRET,'line'),None)
 # every trainer ability, talent and racial has a Danish name, and all {words} exist
 RACIALS="Stoneform|Find Treasure|Artisan's Precision|Big Game Hunter|Escape Artist|Eureka!|Expansive Mind|Engineering Specialization|Will to Survive|Perception|Ruthless|The Human Spirit|Elune's Light|Shadowmeld|Quickness|Wisp Spirit|Walk on Air|Read Ley Line|Wind Blessed|Elemental Insight|Blood Fury|Shatter Curse|Command|Hardiness|War Stomp|Cultivation|Plainsrunning|Endurance|Berserking|Rapid Regeneration|Beast Slaying|Regeneration|Will of the Forsaken|Cannibalize|Underwater Breathing|Touch of the Grave|Skysight".split('|')
-SAME={'Regeneration','Inspiration','Inferno','Ruin'} # the same word in Danish
+SAME={'Regeneration','Inspiration','Inferno','Ruin','Sprint'} # the same word in Danish
 for n in open(A+'tests/class_spells.txt',encoding='utf8').read().split('\n')[:-1]+RACIALS:
     if not T(n,'spell') and n not in SAME: bad+=1; print('NO DANISH NAME',n)
 known={w for w in ns.words.keys()}
