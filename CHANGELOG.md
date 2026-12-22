@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.23.0
+
+- 113 quests from Elwynn Forest, including Hogger, the class letters in Northshire and the Darkmoon Faire.
+- 39 quests from Westfall, including the Defias Brotherhood and Captain Sanders' treasure. Grimbooze Thunderbrew's songs rhyme in Danish too.
+
 ## 0.22.0
 
 - 141 more quests in Danish: Mulgore and Durotar, with the first steps of tauren, orcs and trolls.

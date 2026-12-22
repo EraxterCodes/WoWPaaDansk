@@ -53,6 +53,8 @@ Data\Quests\Silverpine.lua
 Data\Quests\Barrens.lua
 Data\Quests\Mulgore.lua
 Data\Quests\Durotar.lua
+Data\Quests\Elwynn.lua
+Data\Quests\Westfall.lua
 Tooltips.lua
 Quests.lua
 Windows.lua
