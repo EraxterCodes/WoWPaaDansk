@@ -226,13 +226,22 @@ local function EnchantName(s)
     return v and ("Fortryl " .. slot .. " - " .. v)
 end
 
+-- "Grimoire of Firebolt (Rank 2)", which teaches an ability
+local TEACHES = { Grimoire = "Grimoire", Tome = "Foliant" }
+local function BookName(s)
+    local kind, ability, rank = s:match("^(%a+) of (.-)( ?%(?R?a?n?k? ?%d*%)?)$")
+    local danish = TEACHES[kind] and ns.spells[ability]
+    return danish and (TEACHES[kind] .. ": " .. danish .. rank:gsub("Rank", "Rang"))
+end
+
 local function ItemName(s)
     if not On("items") then return end
-    local v = ns.items[s] or not ns.spells[s] and GearName(s) -- "Lightning Shield" is an ability
+    local v = ns.items[s] or not ns.spells[s] and (GearName(s) or BookName(s)) -- "Lightning Shield" is an ability
     if v then return v end
     local kind, made = s:match("^(%a+): (.+)$")
     if kind and RECIPE[kind] then
         v = ItemName(made) or ns.spells[made] or EnchantName(made)
+            or ns.spells[made:gsub("^Transmute ", "Transmute: ")]
         if not v then
             local spell, rank = made:match("^(.+) ([IVX]+)$") -- "Codex: Prayer of Fortitude II"
             v = spell and ns.spells[spell] and (ns.spells[spell] .. " " .. rank)
