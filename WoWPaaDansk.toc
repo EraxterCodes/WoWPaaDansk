@@ -78,6 +78,7 @@ Data\Quests\Hinterlands.lua
 Data\Quests\BlastedLands.lua
 Data\Quests\SearingGorge.lua
 Data\Quests\UnGoro.lua
+Data\Quests\Felwood.lua
 Tooltips.lua
 Quests.lua
 Windows.lua
