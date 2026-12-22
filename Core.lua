@@ -503,7 +503,7 @@ function ns.IsTranslated(text, ...)
     local danish = ns.Translate(text, ...)
     ignoreSettings = false
     ns.ClearCache()
-    return danish ~= nil
+    return danish ~= nil or ns.items[text] == text or ns.spells[text] == text -- "Salt" is also Danish
 end
 
 -- Runs fn and remembers the first error of each kind for the settings page, so that one
