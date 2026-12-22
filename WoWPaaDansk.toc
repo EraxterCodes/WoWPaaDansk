@@ -69,6 +69,7 @@ Data\Quests\ThousandNeedles.lua
 Data\Quests\Desolace.lua
 Data\Quests\Arathi.lua
 Data\Quests\Dustwallow.lua
+Data\Quests\Forever.lua
 Tooltips.lua
 Quests.lua
 Windows.lua

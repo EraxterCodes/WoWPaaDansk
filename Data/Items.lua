@@ -136,6 +136,9 @@ ns.AddItems({
     ["Waylaid Crate: Artisan Textiles"] = "Bortkommen Kasse: Håndværkertekstiler",
     ["Waylaid Crate: Earthly Artisan Herbs"] = "Bortkommen Kasse: Jordiske Håndværkerurter",
     ["Blueprint: Seed Hybridizer"] = "Tegning: Frøkrydser",
+    ["Waylaid Crate: Journeyman Ingots"] = "Bortkommen Kasse: Svendebarrer",
+    ["Transformative Cocoon"] = "Forvandlingskokon", ["Arcane Mote"] = "{Arcane} Gran", ["Mote of Magic"] = "Gran af Magi",
+    ["Scroll: WUBBA WUBBA"] = "Skriftrulle: WUBBA WUBBA", ["Stolen Freewind Supplies"] = "Stjålne Freewind-forsyninger",
 })
 
 -- What the quests in Quests.lua ask for

@@ -35,6 +35,23 @@ ns.AddDescriptions({
     ["Glide downward through the air for @ while controlling your direction of travel."] = "Svæv nedad gennem luften i {1}, mens du selv styrer retningen.",
     ["Damage dealt versus Elementals increased by #%."] = "Du giver {1}% mere skade til elementarer.",
     ["Increases your spellcasting, melee, and ranged Haste by #%."] = "Øger din hast med besværgelser, i nærkamp og på afstand med {1}%.",
+    ["Your non-periodic damaging abilities have their Mana cost reduced by #% and deal #% more damage for @."] = "Dine skadende evner, der ikke virker over tid, koster {1}% mindre mana og giver {2}% mere skade i {3}.",
+    ["Your non-periodic damaging abilities have their Rage cost reduced by #% and deal #% more damage for @."] = "Dine skadende evner, der ikke virker over tid, koster {1}% mindre raseri og giver {2}% mere skade i {3}.",
+    ["Your non-periodic damaging abilities have their Energy cost reduced by #% and deal #% more damage for @."] = "Dine skadende evner, der ikke virker over tid, koster {1}% mindre energi og giver {2}% mere skade i {3}.",
+    ["Your damaging abilities have their Mana cost reduced by #% and deal #% more damage for @."] = "Dine skadende evner koster {1}% mindre mana og giver {2}% mere skade i {3}.",
+    ["Your non-periodic damaging or healing abilities have their Mana cost reduced by #% and deal #% more damage or healing for @."] = "Dine skadende og helbredende evner, der ikke virker over tid, koster {1}% mindre mana og skader eller helbreder {2}% mere i {3}.",
+    ["Attempt to tap into the power of a nearby leyline, increasing your Health and Mana regeneration by #% for @."] = "Prøv at tappe kraft fra en leylinje i nærheden, så du genvinder liv og mana {1}% hurtigere i {2}.",
+    ["If a leyline is nearby, you will become Attuned for the next @ and the effect of this ability will be increased by #%."] = "Er der en leylinje i nærheden, kommer du i samklang med den de næste {1}, og evnen virker {2}% stærkere.",
+    ["Attempt to draw power from a convergence of elements and receive its blessing, increasing your movement and mounted movement speeds by #% for @."] = "Prøv at drage kraft fra et sted, hvor elementerne mødes, og få deres velsignelse, så du bevæger dig {1}% hurtigere til fods og til hest i {2}.",
+    ["If an elemental convergence is nearby, you will become Charged for the next @ and the effect of this ability will be increased by #%."] = "Mødes elementerne i nærheden, bliver du ladet med kraft de næste {1}, og evnen virker {2}% stærkere.",
+    ["Increases your critical strike chance with all spells and attacks by #% for @."] = "Øger din chance for kritisk træf med alle besværgelser og angreb med {1}% i {2}.",
+    ["Maximum Energy increased by #%."] = "Øger din maksimale energi med {1}%.",
+    ["Maximum Rage increased by #%."] = "Øger dit maksimale raseri med {1}%.",
+    ["Instantly removes all Stun effects."] = "Fjerner straks alle lammelser.",
+    ["Increases your chance to hit with all spells and attacks by #%."] = "Øger din chance for at ramme med alle besværgelser og angreb med {1}%.",
+    ["Instantly removes all Curses and Banes, and reduces all Magical damage taken by #% for @."] = "Fjerner straks alle forbandelser og baner, og du tager {1}% mindre magisk skade i {2}.",
+    ["Total Health increased by #%."] = "Øger dit samlede liv med {1}%.",
+    ["You are fluent in the following languages:"] = "Du taler disse sprog flydende:",
 })
 
 -- Sentences that end with the place where your inn is
