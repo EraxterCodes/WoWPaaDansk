@@ -51,11 +51,21 @@ local IDS = [[
 5348 65 1293 1 3 1289 500 1 1 321 1 1 1 77 2457 2 665 266 
 ]]
 
+local RACIALS = { { 2481, 2481 }, { 5227, 5227 }, { 7744, 7744 }, { 20549, 20600 }, { 1259900, 1260700 } }
+
 function ns.CollectClassTexts(done)
     local ids, id = {}, 0
     for step in IDS:gmatch("%d+") do
         id = id + tonumber(step)
         ids[#ids + 1] = id
+    end
+    -- The racials: the old ones and Forever's new ones lie close together. Only those with a name from
+    -- Data/Spells/Racials.lua are kept, whatever race is played.
+    for _, range in ipairs(RACIALS) do
+        for racial = range[1], range[2] do
+            local name = ns.Readable(C_Spell.GetSpellName(racial))
+            if name and ns.racials[name] then ids[#ids + 1] = racial end
+        end
     end
     -- Descriptions come from the server on request: ask for a few at a time, then read them.
     local at, ticker = 0, nil

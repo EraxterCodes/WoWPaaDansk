@@ -4,7 +4,7 @@
 local _, ns = ...
 
 -- Alliance
-ns.AddSpells({
+ns.AddRacials({
     ["Stoneform"] = "Stenham", ["Find Treasure"] = "Find Skatte",
     ["Artisan's Precision"] = "Håndværkerens Præcision", ["Big Game Hunter"] = "Storvildt{hunter}",
     ["Escape Artist"] = "Udbryderkonge", ["Eureka!"] = "Heureka!", ["Expansive Mind"] = "Kløgtigt Hoved",
@@ -15,13 +15,13 @@ ns.AddSpells({
 })
 
 -- Skyborne
-ns.AddSpells({
+ns.AddRacials({
     ["Walk on Air"] = "Gå på Luft", ["Read Ley Line"] = "Læs Leylinje", ["Skysight"] = "Himmelsyn",
     ["Wind Blessed"] = "Velsignet af Vinden", ["Elemental Insight"] = "Elementernes Indsigt",
 })
 
 -- Horde
-ns.AddSpells({
+ns.AddRacials({
     ["Blood Fury"] = "Blodraseri", ["Shatter Curse"] = "Bryd Forbandelse", ["Command"] = "Kommando",
     ["Hardiness"] = "Hårdførhed", ["War Stomp"] = "Krigstramp", ["Cultivation"] = "Grønne Fingre",
     ["Plainsrunning"] = "Sletteløb", ["Berserking"] = "Bersærkergang",
@@ -32,7 +32,7 @@ ns.AddSpells({
 })
 
 -- Older racials that may still turn up
-ns.AddSpells({
+ns.AddRacials({
     ["Sword Specialization"] = "Speciale i Sværd", ["Mace Specialization"] = "Speciale i Køller",
     ["Axe Specialization"] = "Speciale i Økser", ["Gun Specialization"] = "Speciale i Geværer",
     ["Throwing Specialization"] = "Speciale i Kastevåben", ["Bow Specialization"] = "Speciale i Buer",

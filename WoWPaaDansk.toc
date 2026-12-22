@@ -39,7 +39,9 @@ Data\Gear.lua
 Data\Raids.lua
 Data\Consumables.lua
 Data\Materials.lua
+Data\Crafted.lua
 Data\Greens.lua
+Data\Enchants.lua
 Data\Quests.lua
 Tooltips.lua
 Quests.lua
