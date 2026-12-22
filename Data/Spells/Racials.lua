@@ -35,7 +35,7 @@ ns.AddRacials({
 
 -- Older racials that may still turn up
 ns.AddRacials({
-    ["Sword Specialization"] = "Speciale i Sværd", ["Mace Specialization"] = "Speciale i Køller",
+    ["Sword Specialization"] = "Speciale i Sværd", ["Mace Specialization"] = "Speciale i Stridskøller",
     ["Axe Specialization"] = "Speciale i Økser", ["Gun Specialization"] = "Speciale i Geværer",
     ["Throwing Specialization"] = "Speciale i Kastevåben", ["Bow Specialization"] = "Speciale i Buer",
     ["Diplomacy"] = "Diplomati", ["Frost Resistance"] = "Frostmodstand",

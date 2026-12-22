@@ -92,7 +92,7 @@ progress = [[Ah, så kommer du endelig. Godt. Jen'shan har ventet på dig.
 
 Mange tror, det er en let vej, men Jen'shan siger dig, at det passer ikke, mand. At mestre bæsterne i Durotar og længere væk kræver lige så meget som at mestre den mystiske kunst eller tale med vores forfædre.
 
-At skyde med bue eller riffel er måske ikke så farligt for dig som at kaste en formular, men det er i hvert fald lige så farligt for din fjende.]],
+At skyde med bue eller riffel er måske ikke så farligt for dig som at kaste en besværgelse, men det er i hvert fald lige så farligt for din fjende.]],
 done = [[Når vi er færdige med at snakke, skal du tale med resten af folkene her i dalen. De vil bede dig om at gøre ting for dem ... ting, der prøver dine evner og lærer dig nogle af farerne i dette land.
 
 Når du får mere erfaring og visdom, får du brug for, at Jen'shan viser dig bedre teknikker. Kom tit tilbage til Jen'shan. Jeg siger til, hvad jeg kan lære dig.]] },
@@ -115,7 +115,7 @@ Læs det, når du har tid. Tager jeg ikke fejl, er det fra shamanernes lærer, S
 progress = [[Så du er kommet. Jeg var begyndt at undre mig over, hvornår du ville vise dig. Jeg sendte pergamentet for noget tid siden, og jeg var ikke sikker på, at det var nået frem.
 
 Men nok snak ... du er her, fordi du er udvalgt, udvalgt til at lede vores folks åndelige liv.]],
-done = "Du bliver den, vores forfædre taler igennem. Du får elementernes kraft under din kommando. At splintre dine fjender bliver en leg, og at helbrede dine allierede bliver så let som at trække vejret. Husk det, når du møder nye udfordringer, og kom tilbage til mig, så tit du vil. Jeg bliver her for at lære dig nye formularer og vise dig den rette vej, når du er klar." },
+done = "Du bliver den, vores forfædre taler igennem. Du får elementernes kraft under din kommando. At splintre dine fjender bliver en leg, og at helbrede dine allierede bliver så let som at trække vejret. Husk det, når du møder nye udfordringer, og kom tilbage til mig, så tit du vil. Jeg bliver her for at lære dig nye besværgelser og vise dig den rette vej, når du er klar." },
 
 [3090] = { en = "Tainted Parchment", title = "Fordærvet pergament",
 objective = "Læs det fordærvede pergament, og tal med Nartok inde i the Den i Valley of Trials.",
@@ -127,7 +127,7 @@ progress = [[Endelig er du her ... og oven i købet diskret. Godt.
 Vores verden er fuld af fjolser, {navn}. Selv den mægtige Thrall har større fejl, end de fleste kan se. Han vender ryggen til den magt, vi skal bruge for at gøre dette land helt til vores! Vi er ikke det samme folk, som væsner fra Nether manipulerede og udnyttede. Vi er vores eget folk. Vi er stolte ... og vi er stærke.]],
 done = [[Og nu er du også kommet ind i vores rækker. Misforstå mig ikke, {navn}. Bare fordi du har adgang til en magt, som mange vil misunde dig, betyder det ikke, at du let bliver accepteret. Thrall lader vores slags være i Orgrimmar, fordi vi stadig er hans frænder. Han kan ikke vende os ryggen, for så ville vi blive lige så ynkelige som de mennesker, der gjorde ham til slave. Det, jeg vil sige, er: Pas på. Du kan blive mægtig, men er du dum, er du så godt som død.
 
-Har du brug for at lære formularer, så kom tilbage til mig.]] },
+Har du brug for at lære besværgelser, så kom tilbage til mig.]] },
 
 [4641] = { en = "Your Place In The World", title = "Din plads i verden",
 objective = "Tal med Gornek. Du husker, at Kaltunk satte et mærke på dit kort og sagde, at Gornek holder til i the Den, en bygning mod vest.",
@@ -296,7 +296,7 @@ Har du stenen, jorden gav dig, så giver jeg dig det totem, den lovede.
 Har du ikke, så gå din vej, til du har fundet den rette.]],
 done = [[Fremragende!
 
-Totemet, jeg laver til dig, er mere end et symbol på din rang som {klasse}. Det kan mere end det. Blandt andet kan det bruges til at samle formularer. De formularer er bundet til jorden, og jo større visdom du får, desto flere af jordens evner åbner sig for dig.
+Totemet, jeg laver til dig, er mere end et symbol på din rang som {klasse}. Det kan mere end det. Blandt andet kan det bruges til at samle besværgelser. De besværgelser er bundet til jorden, og jo større visdom du får, desto flere af jordens evner åbner sig for dig.
 
 Lærerne ved, hvornår du er klar til større viden.
 
@@ -312,7 +312,7 @@ progress = [[Vær hilset, {navn}. Du ville ikke komme tilbage til mig uden at ha
 Har du stenen, jorden gav dig, så giver jeg dig det totem, den lovede. Har du ikke, så har jeg ondt af dig. Man kan være meget stolt, når man har viet sig helt til elementerne.]],
 done = [[Storartet.
 
-Totemet, jeg laver til dig, er mere end et symbol. Det kan mere end det. Blandt andet kan det bruges til at samle formularer. De formularer er bundet til jorden, og jo større visdom du får, desto flere af jordens evner åbner sig for dig. Lærere overalt i Kalimdor ved, hvornår du er klar til større viden, og siger til, når du besøger dem.
+Totemet, jeg laver til dig, er mere end et symbol. Det kan mere end det. Blandt andet kan det bruges til at samle besværgelser. De besværgelser er bundet til jorden, og jo større visdom du får, desto flere af jordens evner åbner sig for dig. Lærere overalt i Kalimdor ved, hvornår du er klar til større viden, og siger til, når du besøger dem.
 
 Men tag nu dette jordtotem og en skriftrulle, der lærer dig din første evne.]] },
 
@@ -355,7 +355,7 @@ text = [[{navn}, du er en pålidelig {race}. Kan jeg regne med dig til endnu en 
 
 For noget tid siden ledte jeg efter mineraler i hulen mod nord, og jeg glemte min yndlingshakke dér. Da jeg kom tilbage for at hente den, var hulen fuld af vilde bæster! Vil du gå ind i hulen, the Burning Blade Coven, og hente min hakke?
 
-Jeg lod den ligge i et kammer med vandfald. Der er en formular på min hakke, så man kan se den i mørket. Du skal altså ikke bekymre dig om at finde den ... kun om det, der vogter den!]],
+Jeg lod den ligge i et kammer med vandfald. Der er en besværgelse på min hakke, så man kan se den i mørket. Du skal altså ikke bekymre dig om at finde den ... kun om det, der vogter den!]],
 progress = "Har du været inde i the Burning Blade Coven, {navn}? Fandt du min hakke?",
 done = "Herligt, du fik den! Mange tak, {navn}. Det er min yndlingshakke! Hvis mine trælle nogensinde bliver færdige med at fælde de træer, kan vi måske finde en fin hule at grave i!" },
 
@@ -873,10 +873,10 @@ text = [[Men du kom ikke for at få en historietime, vel? Du kom for den evige f
 
 Det første skridt er at lave en sapta og binde dig til flammen.
 
-Jeg kan lave ildsaptaen til dig, hvis du bringer mig to ting. Den første er ildtjære, en simpel ting, som Razormane-stammens formularkastere i den østlige del af the Barrens tit har på sig.
+Jeg kan lave ildsaptaen til dig, hvis du bringer mig to ting. Den første er ildtjære, en simpel ting, som Razormane-stammens besværgelseskastere i den østlige del af the Barrens tit har på sig.
 
 Den anden er farligere: en reagenspose fra en af the Burning Blades kultister. Du finder dem i en hule over kløfterne nordøst for Razor Hill.]],
-progress = [[Jeg har ingredienser nok til en ildsapta, hvis du kan finde reagensposen og noget ildtjære. Fanatikerne fra the Burning Blade har det, de skal bruge til de fleste af deres formularer, i de poser og som regel så meget af det, jeg mangler, at vi ikke behøver lede længere.
+progress = [[Jeg har ingredienser nok til en ildsapta, hvis du kan finde reagensposen og noget ildtjære. Fanatikerne fra the Burning Blade har det, de skal bruge til de fleste af deres besværgelser, i de poser og som regel så meget af det, jeg mangler, at vi ikke behøver lede længere.
 
 Saptaer laves altid af ingredienser, der er tæt knyttet til deres element. Heksemestrenes bånd til ilden gør vores arbejde lettere.]],
 done = [[De er helt perfekte, {navn}.
@@ -951,7 +951,7 @@ Besejr Theka, og find og læs hans tavle for at få edderkoppegudens navn. Når 
 progress = "Kender du edderkoppegudens navn?",
 done = [[Ah, Elortha no Shadra ... hvisk kun det navn, for det vejer tungt i åndernes riger, når det bliver sagt.
 
-Jeg skriver det på pergament og laver en formular til dig, der kan kalde hende frem ...]] },
+Jeg skriver det på pergament og laver en besværgelse til dig, der kan kalde hende frem ...]] },
 
 [2937] = { en = "Summoning Shadra", title = "Kald Shadra frem",
 objective = "Besejr Shadra ved alteret i Shadra'Alor, og bring så hendes gift til Apothecary Lydon i Tarren Mill.",

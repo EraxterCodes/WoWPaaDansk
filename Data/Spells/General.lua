@@ -8,7 +8,7 @@ ns.AddSpells({
     ["Attack"] = "Angrib", ["Auto Attack"] = "Automatisk Angreb", ["Shoot"] = "Skyd", ["Throw"] = "Kast",
     ["Dodge"] = "Undvig", ["Parry"] = "Parér", ["Block"] = "Blokér", ["Dual Wield"] = "To Våben",
     ["Axes"] = "Økser", ["Two-Handed Axes"] = "Tohåndsøkser", ["Swords"] = "Sværd",
-    ["Two-Handed Swords"] = "Tohåndssværd", ["Maces"] = "Køller", ["Two-Handed Maces"] = "Tohåndskøller",
+    ["Two-Handed Swords"] = "Tohåndssværd", ["Maces"] = "Stridskøller", ["Two-Handed Maces"] = "Tohåndsstridskøller",
     ["Daggers"] = "Dolke", ["Fist Weapons"] = "Knovåben", ["Polearms"] = "Stangvåben", ["Staves"] = "Stave",
     ["Bows"] = "Buer", ["Guns"] = "Geværer", ["Crossbows"] = "Armbrøster", ["Thrown"] = "Kastevåben",
     ["Wands"] = "Tryllestave", ["Unarmed"] = "Ubevæbnet", ["Cloth"] = "Stof", ["Leather"] = "Læder",

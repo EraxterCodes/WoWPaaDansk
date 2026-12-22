@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.27.0
+
+- Many words now match the Danish translation of the roleplaying game Cairn: a spell is a besværgelse (was formular), the spellbook is the Trolddomsbog, a mace is a stridskølle, a club a trækølle, a warhammer a stridshammer, a battle axe a stridsøkse, a glaive a glave, scalemail is skælpanser and gauntlets are stridshandsker.
+- Treants are oldetræer and dryads are trænymfer in the quests.
+
 ## 0.26.0
 
 - 39 quests from the Redridge Mountains, from Parker's lunch to Gath'Ilzogg and the black dragons behind the orcs.

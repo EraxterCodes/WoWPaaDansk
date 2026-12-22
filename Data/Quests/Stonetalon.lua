@@ -106,8 +106,8 @@ text = [[Okay, så er der den del af min plan, der handler om at sprænge på af
 
 Okay, kort fortalt: Med lidt magi kan jeg få sprængstoffet til at gå af, mens du ikke er i nærheden. Jeg er ved at samle et apparat, så du bare trykker på én knap og får NG-5'en til at eksplodere, når du er klar.
 
-Men jeg skal bruge en formular fra en ven i Stormwind. Han hedder Collin Mauren. Du finder ham i magikerkvarteret der. Han er et menneske, så han burde ikke være svær at få øje på.]],
-done = "Nå, den formular, du mangler, en, der lader dig sprænge ting i luften på afstand ... hmmm." },
+Men jeg skal bruge en besværgelse fra en ven i Stormwind. Han hedder Collin Mauren. Du finder ham i magikerkvarteret der. Han er et menneske, så han burde ikke være svær at få øje på.]],
+done = "Nå, den besværgelse, du mangler, en, der lader dig sprænge ting i luften på afstand ... hmmm." },
 
 [1085] = { en = "On Guard in Stonetalon", title = "På vagt i Stonetalon",
 objective = "Tal med Gaxim.",
@@ -380,17 +380,17 @@ Gerenzo er i det mindste ude af spillet. Forhåbentlig er det bevis nok, så Spu
 
 [1084] = { en = "Wounded Ancients", title = "De sårede gamle",
 objective = "Bring et stykke tæret granatsplint til Kaela Shadowspear i Stonetalon.",
-text = [[For mig virker det tydeligt, at dalens beskyttere, trækæmperne, havde noget at gøre med, at Venture Co. blev drevet tilbage. Desværre er selv disse engang så store vogtere nu blevet fordærvet.
+text = [[For mig virker det tydeligt, at dalens beskyttere, oldetræerne, havde noget at gøre med, at Venture Co. blev drevet tilbage. Desværre er selv disse engang så store vogtere nu blevet fordærvet.
 
 Gaxim tror, at deres fordærv på en eller anden måde hænger sammen med de våben, goblinerne brugte under tilbagetoget.
 
-Jeg sagde, at jeg ville hente en prøve fra en såret trækæmpe, så han kan studere den og finde ud af, om det er sandt.
+Jeg sagde, at jeg ville hente en prøve fra et såret oldetræ, så han kan studere den og finde ud af, om det er sandt.
 
 Bring mig lidt af granatsplinterne, så gnomen kan fortælle mig mere ...]],
 progress = "Jeg har en fornemmelse af, at Gaxim finder en brug for granatsplinterne, uanset hvad Venture Co. har brugt dem til før.",
 done = [[Tak, {navn}.
 
-Det burde være mere end nok til, at Gaxim kan finde ud af, hvordan trækæmperne blev fordærvet. Jeg giver ham det med det samme.]] },
+Det burde være mere end nok til, at Gaxim kan finde ud af, hvordan oldetræerne blev fordærvet. Jeg giver ham det med det samme.]] },
 
 [2931] = { en = "Castpipe's Task", title = "Castpipes opgave",
 objective = "Tal med Master Mechanic Castpipe i Ironforge.",

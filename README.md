@@ -120,6 +120,8 @@ ns.AddQuests({ [4492] = { en = "Lost!", title = "Faret vild!", objective = "..."
   whole addon. `{Aimed Shot}` gives the Danish name of an ability in the same way.
 - In `AddText` and `AddDescriptions`, `#` is a number and `@` a duration such as "15 sec". `{1}`, `{2}` put them back.
 - A line is translated completely or left in English, never half and half.
+- Spells, weapons and creatures follow the words of the Danish translation of [Cairn](https://da.cairnrpg.com/srd/) (CC BY-SA 4.0) where
+  it has one: besværgelse, trolddomsbog, stridskølle, oldetræ.
 - New files must be listed in `WoWPaaDansk.toc`, before `Tooltips.lua`.
 
 To find texts that need translating, just play. The addon notes your untranslated abilities, items and

@@ -304,15 +304,15 @@ Mens jeg studerer den videre, skal du bringe en prøve til Bethor Iceshard i Und
 
 Af sted med dig. Du finder Bethor i Magic Quarter i Undercity.]],
 progress = "Mine studier kræver stor koncentration. Så jeg håber, at dit besøg er vigtigt.",
-done = [[Stoffet er fyldt med mægtige formularer, og nogle af dem har jeg ikke set i meget, meget lang tid ...
+done = [[Stoffet er fyldt med mægtige besværgelser, og nogle af dem har jeg ikke set i meget, meget lang tid ...
 
-Et øjeblik, jeg må fremsige en spådomsformular ...]] },
+Et øjeblik, jeg må fremsige en spådomsbesværgelse ...]] },
 
 [460] = { en = "Resting in Pieces", title = "Hvil i stykker",
 objective = "Bring Alarics hoved til hans grav.",
 text = [[Du ligner ikke en Rot Hide-gnol. Godt. Jeg havde mistet håbet ...
 
-Jeg hedder Alaric, og jeg var engang Thules øverste tjener og livvagt. Han brugte sin magi til at "beskytte" mig mod udødens pest, men i stedet gav hans formular mig et udødt liv, jeg ikke kan slippe fri af. Og da han havde skabt de forbandede Rot Hide-gnoller, huggede Thule hovedet af mig ... og gav det til gnollerne som legetøj!
+Jeg hedder Alaric, og jeg var engang Thules øverste tjener og livvagt. Han brugte sin magi til at "beskytte" mig mod udødens pest, men i stedet gav hans besværgelse mig et udødt liv, jeg ikke kan slippe fri af. Og da han havde skabt de forbandede Rot Hide-gnoller, huggede Thule hovedet af mig ... og gav det til gnollerne som legetøj!
 
 Vær sød at bringe mig til min krop. Jeg tror, gnollerne begravede den her i Fenris Keep, nær stalden, i en umærket grav.]],
 progress = "Graven er gravet i hast.",

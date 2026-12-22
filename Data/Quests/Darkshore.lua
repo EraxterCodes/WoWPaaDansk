@@ -72,7 +72,7 @@ objective = "Skaf 8 grelløreringe til Asterion i Bashal'Aran.",
 text = [[Skulle jeg fortælle min livshistorie, er jeg ikke i tvivl om, at den ville overstige din tålmodighed. Lad os sige, at mit liv har været langt og smertefuldt, og at denne spøgelsesagtige skikkelse måske er den værste pinsel af alle.
 
 Jeg holdes fast her med magi. Mine ord lyder måske uoprigtige, men jeg forsikrer dig om, at jeg ville være usigeligt taknemmelig, hvis du hjalp mig med at finde det, der fængsler mig. Et segl binder mig, og ved at undersøge ånders og grells ørenringe kan jeg måske finde et spor af det.]],
-progress = "Når jeg har ørenringene, kaster jeg formularen, der søger efter det segl, der binder mig. I århundreder har jeg tænkt på den frihed, det ville give mig at ødelægge seglet ... Måske har de århundreder slidt så meget på mit sind, at jeg aldrig bliver mig selv igen ...",
+progress = "Når jeg har ørenringene, kaster jeg besværgelsen, der søger efter det segl, der binder mig. I århundreder har jeg tænkt på den frihed, det ville give mig at ødelægge seglet ... Måske har de århundreder slidt så meget på mit sind, at jeg aldrig bliver mig selv igen ...",
 done = [[Ganske rigtigt ... Bashal'Arans grells har ikke det, jeg søger ... men de har været i berøring med det for nylig. For nylig ... det er vist efter din tid, ikke min. For mig rækker "for nylig" ind bag fortidens slør, næsten til en anden tidsalder ...]] },
 
 [958] = { en = "Tools of the Highborne", title = "De Højbårnes redskaber",
@@ -429,7 +429,7 @@ done = [[Er Twilight's Hammer ved Master's Glaive?
 
 Uheldigt.
 
-Den gamle herre, som glavinden spiddede, har længe været død, men det betyder ikke, at der ikke stadig er splinter af hans magt tilbage.
+Den gamle herre, som glaven spiddede, har længe været død, men det betyder ikke, at der ikke stadig er splinter af hans magt tilbage.
 
 Det må være den magt, Twilight's Hammer søger.]] },
 

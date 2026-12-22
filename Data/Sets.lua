@@ -7,13 +7,13 @@ ns.AddItems({
     -- Warrior
     ["Battlegear of Valor"] = "Tapperhedens Kampudstyr", ["Helm of Valor"] = "Tapperhedens Hjelm",
     ["Spaulders of Valor"] = "Tapperhedens Skulderstykker", ["Breastplate of Valor"] = "Tapperhedens Brystplade",
-    ["Bracers of Valor"] = "Tapperhedens Armskinner", ["Gauntlets of Valor"] = "Tapperhedens Handsker",
+    ["Bracers of Valor"] = "Tapperhedens Armskinner", ["Gauntlets of Valor"] = "Tapperhedens Stridshandsker",
     ["Belt of Valor"] = "Tapperhedens Bælte", ["Legplates of Valor"] = "Tapperhedens Benplader",
     ["Boots of Valor"] = "Tapperhedens Støvler",
     -- Paladin
     ["Lightforge Armor"] = "Lyssmedens Rustning", ["Lightforge Helm"] = "Lyssmedens Hjelm",
     ["Lightforge Spaulders"] = "Lyssmedens Skulderstykker", ["Lightforge Breastplate"] = "Lyssmedens Brystplade",
-    ["Lightforge Bracers"] = "Lyssmedens Armskinner", ["Lightforge Gauntlets"] = "Lyssmedens Handsker",
+    ["Lightforge Bracers"] = "Lyssmedens Armskinner", ["Lightforge Gauntlets"] = "Lyssmedens Stridshandsker",
     ["Lightforge Belt"] = "Lyssmedens Bælte", ["Lightforge Legplates"] = "Lyssmedens Benplader",
     ["Lightforge Boots"] = "Lyssmedens Støvler",
     -- Hunter
@@ -36,7 +36,7 @@ ns.AddItems({
     -- Shaman
     ["The Elements"] = "Elementerne", ["Coif of Elements"] = "Elementernes Brynjehætte",
     ["Pauldrons of Elements"] = "Elementernes Skulderplader", ["Vest of Elements"] = "Elementernes Vest",
-    ["Bindings of Elements"] = "Elementernes Armbind", ["Gauntlets of Elements"] = "Elementernes Handsker",
+    ["Bindings of Elements"] = "Elementernes Armbind", ["Gauntlets of Elements"] = "Elementernes Stridshandsker",
     ["Cord of Elements"] = "Elementernes Bælte", ["Kilt of Elements"] = "Elementernes Kilt",
     ["Boots of Elements"] = "Elementernes Støvler",
     -- Mage
@@ -64,13 +64,13 @@ ns.AddItems({
     -- Warrior
     ["Battlegear of Might"] = "Magtens Kampudstyr", ["Helm of Might"] = "Magtens Hjelm",
     ["Pauldrons of Might"] = "Magtens Skulderplader", ["Breastplate of Might"] = "Magtens Brystplade",
-    ["Bracers of Might"] = "Magtens Armskinner", ["Gauntlets of Might"] = "Magtens Handsker",
+    ["Bracers of Might"] = "Magtens Armskinner", ["Gauntlets of Might"] = "Magtens Stridshandsker",
     ["Belt of Might"] = "Magtens Bælte", ["Legplates of Might"] = "Magtens Benplader",
     ["Sabatons of Might"] = "Magtens Jernsko",
     -- Paladin
     ["Lawbringer Armor"] = "{Lawbringer}ens Rustning", ["Lawbringer Helm"] = "{Lawbringer}ens Hjelm",
     ["Lawbringer Spaulders"] = "{Lawbringer}ens Skulderstykker", ["Lawbringer Chestguard"] = "{Lawbringer}ens Brystværn",
-    ["Lawbringer Bracers"] = "{Lawbringer}ens Armskinner", ["Lawbringer Gauntlets"] = "{Lawbringer}ens Handsker",
+    ["Lawbringer Bracers"] = "{Lawbringer}ens Armskinner", ["Lawbringer Gauntlets"] = "{Lawbringer}ens Stridshandsker",
     ["Lawbringer Belt"] = "{Lawbringer}ens Bælte", ["Lawbringer Legplates"] = "{Lawbringer}ens Benplader",
     ["Lawbringer Boots"] = "{Lawbringer}ens Støvler",
     -- Hunter
@@ -95,7 +95,7 @@ ns.AddItems({
     -- Shaman
     ["The Earthfury"] = "Jordraseriet", ["Earthfury Helmet"] = "Jordraseriets Hjelm",
     ["Earthfury Epaulets"] = "Jordraseriets Epauletter", ["Earthfury Vestments"] = "Jordraseriets Klædning",
-    ["Earthfury Bracers"] = "Jordraseriets Armskinner", ["Earthfury Gauntlets"] = "Jordraseriets Handsker",
+    ["Earthfury Bracers"] = "Jordraseriets Armskinner", ["Earthfury Gauntlets"] = "Jordraseriets Stridshandsker",
     ["Earthfury Belt"] = "Jordraseriets Bælte", ["Earthfury Legguards"] = "Jordraseriets Benskinner",
     ["Earthfury Boots"] = "Jordraseriets Støvler",
     -- Mage
@@ -123,13 +123,13 @@ ns.AddItems({
     -- Warrior
     ["Battlegear of Wrath"] = "Vredens Kampudstyr", ["Helm of Wrath"] = "Vredens Hjelm",
     ["Pauldrons of Wrath"] = "Vredens Skulderplader", ["Breastplate of Wrath"] = "Vredens Brystplade",
-    ["Bracelets of Wrath"] = "Vredens Armringe", ["Gauntlets of Wrath"] = "Vredens Handsker",
+    ["Bracelets of Wrath"] = "Vredens Armringe", ["Gauntlets of Wrath"] = "Vredens Stridshandsker",
     ["Waistband of Wrath"] = "Vredens Livbælte", ["Legplates of Wrath"] = "Vredens Benplader",
     ["Sabatons of Wrath"] = "Vredens Jernsko",
     -- Paladin
     ["Judgement Armor"] = "Dommens Rustning", ["Judgement Crown"] = "Dommens Krone",
     ["Judgement Spaulders"] = "Dommens Skulderstykker", ["Judgement Breastplate"] = "Dommens Brystplade",
-    ["Judgement Bindings"] = "Dommens Armbind", ["Judgement Gauntlets"] = "Dommens Handsker",
+    ["Judgement Bindings"] = "Dommens Armbind", ["Judgement Gauntlets"] = "Dommens Stridshandsker",
     ["Judgement Belt"] = "Dommens Bælte", ["Judgement Legplates"] = "Dommens Benplader",
     ["Judgement Sabatons"] = "Dommens Jernsko",
     -- Hunter
@@ -137,7 +137,7 @@ ns.AddItems({
     ["Dragonstalker's Spaulders"] = "{Dragonstalker}ens Skulderstykker",
     ["Dragonstalker's Breastplate"] = "{Dragonstalker}ens Brystplade",
     ["Dragonstalker's Bracers"] = "{Dragonstalker}ens Armskinner",
-    ["Dragonstalker's Gauntlets"] = "{Dragonstalker}ens Handsker", ["Dragonstalker's Belt"] = "{Dragonstalker}ens Bælte",
+    ["Dragonstalker's Gauntlets"] = "{Dragonstalker}ens Stridshandsker", ["Dragonstalker's Belt"] = "{Dragonstalker}ens Bælte",
     ["Dragonstalker's Legguards"] = "{Dragonstalker}ens Benskinner",
     ["Dragonstalker's Greaves"] = "{Dragonstalker}ens Kampstøvler",
     -- Rogue
@@ -156,7 +156,7 @@ ns.AddItems({
     ["The Ten Storms"] = "De Ti Storme", ["Helmet of Ten Storms"] = "De Ti Stormes Hjelm",
     ["Epaulets of Ten Storms"] = "De Ti Stormes Epauletter",
     ["Breastplate of Ten Storms"] = "De Ti Stormes Brystplade",
-    ["Bracers of Ten Storms"] = "De Ti Stormes Armskinner", ["Gauntlets of Ten Storms"] = "De Ti Stormes Handsker",
+    ["Bracers of Ten Storms"] = "De Ti Stormes Armskinner", ["Gauntlets of Ten Storms"] = "De Ti Stormes Stridshandsker",
     ["Belt of Ten Storms"] = "De Ti Stormes Bælte", ["Legplates of Ten Storms"] = "De Ti Stormes Benplader",
     ["Greaves of Ten Storms"] = "De Ti Stormes Kampstøvler",
     -- Mage

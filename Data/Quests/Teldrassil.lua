@@ -4,10 +4,10 @@ local _, ns = ...
 
 ns.AddQuests({
 [458] = { en = "The Woodland Protector", title = "Skovens beskytter",
-objective = "Opsøg dryaden, der kaldes Tarindrella.",
+objective = "Opsøg trænymfen, der kaldes Tarindrella.",
 text = [[Godt, at du er her, {klasse}. Sære nyheder har nået mig gennem skovåndernes hvisken.
 
-Skovens gådefulde beskytter, Tarindrella, er vendt tilbage til Shadowglen. Dryadens nærvær har ikke været følt i Kalimdors skove i årevis. Noget må være galt, når hun er rejst tilbage til dette land.
+Skovens gådefulde beskytter, Tarindrella, er vendt tilbage til Shadowglen. Trænymfens nærvær har ikke været følt i Kalimdors skove i årevis. Noget må være galt, når hun er rejst tilbage til dette land.
 
 Opsøg Tarindrella, og find ud af, hvad hun vil i vores lund. En af vogterne så hende sydvest for Aldrassil.]],
 done = "Jeg ser, at du fandt mig, unge {race}. Melithar er en klog druide, at han sendte dig." },
@@ -156,7 +156,7 @@ done = "Jeg er så glad for, at du fandt mig, {navn}. Hvordan vidste du, at jeg 
 objective = "Find Sentinel Shaya, og hel hendes sår med Lille Helbredelse (Rang 2). Giv hende bagefter Kraftens Ord: Standhaftighed, og vend så tilbage til Laurna Morninglight i Dolanaar.",
 text = [[Jeg har brug for din hjælp, {navn}. Jeg skal blive her og træne de andre elever, men du kan hjælpe en af vores sårede vogtere lige syd for Dolanaar. Hun kom til skade på patrulje og kunne bruge vores hjælp. Hun hedder Shaya.
 
-Når du finder hende, så hel hendes sår, og styrk derefter hendes krop med dine formularer. Så er hun bedre beskyttet, hvis hun møder fare. Kom tilbage til mig, når du har gjort din pligt over for Elune.]],
+Når du finder hende, så hel hendes sår, og styrk derefter hendes krop med dine besværgelser. Så er hun bedre beskyttet, hvis hun møder fare. Kom tilbage til mig, når du har gjort din pligt over for Elune.]],
 progress = "Vores Standhaftighed er meget mægtig, {navn}. Den lader vores fæller tåle flere sår fra alle slags angreb og overleve, hvor de ellers ville falde. Men det er intet mod vores evne til at helbrede. Ingen helbreder bedre end en præst, husk det. Din kraft alene kan let vende slagets gang.",
 done = [[Du har gjort det godt, og du har tjent Elune. Det takker jeg dig for.
 

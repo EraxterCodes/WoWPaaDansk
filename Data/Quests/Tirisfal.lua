@@ -67,7 +67,7 @@ Hør nøje efter, {navn}, for jeg gentager ikke denne lektion, og resten må du 
 objective = "Find Deathguard Kel, og helbred hans sår med Lille Helbredelse (rang 2). Giv ham derefter Kraftens Ord: Standhaftighed, og vend tilbage til Dark Cleric Beryl i Brill.",
 text = [[Vores magt kommer fra mørket og skyggen, {navn}, men det er ikke din eneste rolle. Du har indset, at der er værdi i at kende helbredelsens kunst. Det er klogt. Men før du kan kende mørket, må du også kende lyset. Og til det har jeg en prøve til dig.
 
-Nord for kirkegården ligger en såret dødsvagt, Deathguard Kel. Han har længe beskyttet os mod gnoller og har brug for helbredelse. Men du skal også styrke hans krop, før han kan vende tilbage til tjenesten. Gør begge dele med dine formularer, og kom så tilbage til mig.]],
+Nord for kirkegården ligger en såret dødsvagt, Deathguard Kel. Han har længe beskyttet os mod gnoller og har brug for helbredelse. Men du skal også styrke hans krop, før han kan vende tilbage til tjenesten. Gør begge dele med dine besværgelser, og kom så tilbage til mig.]],
 progress = "Vores kræfter gør os ideelle i så mange situationer, {navn}. Men uanset hvad vil du opdage, at evnen til at læge sår og gøre vores fæller mere hårdføre altid er det talent, folk helst vil have. Lad det ikke afholde dig fra at gå andre veje som {klasse}. Du kan gøre gavn på mange måder. Men ... hvis du virkelig vil knuse dine fjender med magisk energi, er den mystiske magi måske mere efter din smag.",
 done = [[Du klarede min prøve med lethed. Godt.
 

@@ -36,7 +36,7 @@ ns.AddItems({
     ["Master Forge"] = "Mesteresse", ["Bagh Nakh"] = "Tigerkløer", ["Black Amnesty"] = "Sort Amnesti",
     ["Black Grasp of the Destroyer"] = "Ødelæggerens Sorte Greb",
     ["Breastplate of Salvation"] = "Frelsens Brystplade", ["Hardened Frostguard"] = "Hærdet Frostgardist",
-    ["Invincible Mail"] = "Uovervindelig Brynje", ["Legionite Glaive"] = "Legionitglavind",
+    ["Invincible Mail"] = "Uovervindelig Brynje", ["Legionite Glaive"] = "Legionitglave",
 })
 
 -- Leatherworking
@@ -58,7 +58,7 @@ ns.AddItems({
     ["Glowing Gneuro-Linked Cowl"] = "Lysende Gneurokoblet Hætte",
     ["Glowing Hyperconductive Scale Coif"] = "Lysende Superledende Skælhætte",
     ["Gneuro-Conductive Channeler's Hood"] = "Kanalisatorens Gneuroledende Hætte",
-    ["Rad-Resistant Scale Hood"] = "Strålingssikker Skælhætte", ["Gauntlets of the Sea"] = "Havets Handsker",
+    ["Rad-Resistant Scale Hood"] = "Strålingssikker Skælhætte", ["Gauntlets of the Sea"] = "Havets Stridshandsker",
     ["Cacophonous Chain Shoulderguards"] = "Kakofoniske Brynjeskulderværn",
     ["Membrane of Dark Neurosis"] = "Den Mørke Neuroses Hinde", ["Paranoia Mantle"] = "Paranoiaens Skulderkåbe",
     ["Screaming Chain Pauldrons"] = "Skrigende Brynjeskulderplader",
@@ -90,7 +90,7 @@ ns.AddItems({
     ["Gordok Ogre Suit"] = "Gordok-trolddragt", ["Synthetic Gordok Ogre Suit"] = "Kunstig Gordok-trolddragt",
     ["Belt of the Archmage"] = "Ærkemagikerens Bælte",
     ["Embroidered Belt of the Archmage"] = "Ærkemagikerens Broderede Bælte",
-    ["Gloves of Spell Mastery"] = "Trylleformelmesterens Handsker", ["Fel Cape"] = "Felslag",
+    ["Gloves of Spell Mastery"] = "Besværgelsesmesterens Handsker", ["Fel Cape"] = "Felslag",
     ["Robes of Fiery Devastation"] = "Den Flammende Ødelæggelses Rober", ["Gaea's Embrace"] = "Gaeas Favn",
     ["Glacial Wrists"] = "Gletsjerhåndled",
 })

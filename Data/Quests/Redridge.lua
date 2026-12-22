@@ -279,11 +279,11 @@ text = [[<Du hører en stemme uden krop ...>
 
 Bliv ikke forskrækket. Jeg er Theocritus, øverste magiker i Tower of Azora i Elwynn Forest. Det vedhæng, du holder, er en måde, Shadowhide-gnollerne og deres herre, Morganth, taler sammen på.
 
-Efter flere måneders forskning tror jeg, at jeg også kan tale gennem disse vedhæng. Kan du høre denne besked, er min formular lykkedes.
+Efter flere måneders forskning tror jeg, at jeg også kan tale gennem disse vedhæng. Kan du høre denne besked, er min besværgelse lykkedes.
 
 Bring mig vedhænget, så belønner jeg dig for tjenesten.]],
 progress = "Talte jeg til dig gennem et vedhæng, siger du? Hmm ... giv mig det, så jeg kan studere det.",
-done = [[Du har min taknemmelighed, {navn}. Jeg sendte den besked til skyggehudsvedhængene for flere uger siden og troede, at det var slået fejl. Men det ser ud til, at formularen nåede i det mindste nogle af vedhængene, dog med en betydelig forsinkelse.
+done = [[Du har min taknemmelighed, {navn}. Jeg sendte den besked til skyggehudsvedhængene for flere uger siden og troede, at det var slået fejl. Men det ser ud til, at besværgelsen nåede i det mindste nogle af vedhængene, dog med en betydelig forsinkelse.
 
 Med tiden håber jeg at lære at sende et angreb gennem vedhængene, så de Shadowhide-gnoller, der bærer dem, bliver lammet.
 
