@@ -48,6 +48,7 @@ Data\World.lua
 Data\Greens.lua
 Data\Enchants.lua
 Data\Quests.lua
+Data\Quests\Tirisfal.lua
 Tooltips.lua
 Quests.lua
 Windows.lua

@@ -1,8 +1,15 @@
 # Changelog
 
+## 0.19.0
+
+- 77 more quests in Danish: the rest of Tirisfal Glades and the Bulwark.
+- Hand-in texts for 21 quests that lacked them.
+- When Forever asks for another number of things than the old quest did, the Danish goal now shows the right number.
+- Better names for a few quest items.
+
 ## 0.18.0
 
-- Danish descriptions of 24 racials, from Stoneform to Touch of the Grave.
+- Danish descriptions of 21 racials, from Stoneform to Touch of the Grave.
 - Astral Recall and Hearthstone are now translated whichever inn they lead to. The name of the place stays in English.
 - "Hent tekster" now also finds the racials it missed, such as those of the Skyborne.
 

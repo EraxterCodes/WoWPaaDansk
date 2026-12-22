@@ -26,8 +26,29 @@ local function Entry(id, title)
 end
 ns.QuestEntry = Entry
 
+local function Numbers(text)
+    local list = {}
+    for n in text:gmatch("%d+") do list[#list + 1] = n end
+    table.sort(list)
+    return list, table.concat(list, " ")
+end
+
+-- Forever has also changed how many of a thing some old quests ask for. One changed number is put into
+-- the Danish; with more of them it is not clear which is which, so the text stays English (nil).
+local function Fit(english, danish)
+    english = ns.Readable(english)
+    if not english then return danish end
+    local new, newKey = Numbers(english)
+    local old, oldKey = Numbers(danish)
+    if #new == 0 or #old == 0 or newKey == oldKey then return danish end
+    if #new == 1 and #old == 1 then return (danish:gsub("%d+", new[1])) end
+end
+ns.FitQuestText = Fit
+
 local function Put(fs, danish)
-    if fs and danish and fs:IsShown() then ns.SetDanish(fs, Fill(danish)) end
+    if not (fs and danish and fs:IsShown()) then return end
+    danish = Fit(fs:GetText(), danish)
+    if danish then ns.SetDanish(fs, Fill(danish)) end
 end
 
 local function CurrentQuest()

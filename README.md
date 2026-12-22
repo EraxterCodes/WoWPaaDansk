@@ -45,7 +45,7 @@ What we go for:
 | ✅ | Recipes and what they make, and enchantments |
 | 🔨 | Descriptions of the racials. "Hent tekster" in the settings notes the English ones |
 | ✅ | Gray, white and green gear, crafted gear and bags. Put together from two parts such as "Bandit" and "Boots" where it can be |
-| 🔨 | Quests. 42 so far: the undead starting area, Winter Veil, and quests around level 60. Hand-in texts are missing for some |
+| 🔨 | Quests. 119 so far: Tirisfal Glades, Winter Veil, and quests around level 60. The rest of the old quests come zone by zone |
 
 These stay in English on purpose:
 
@@ -101,7 +101,7 @@ Everything is in the `Data` folder:
 | `Data/Rewards.lua` | What battlegrounds and factions sell |
 | `Data/Enchants.lua` | The parts of enchantments: "Bracer" + "Lesser" + "Stamina" |
 | `Data/Greens.lua` | The parts of green, white and crafted gear: "Bandit" + "Boots" |
-| `Data/Quests.lua` | Quests |
+| `Data/Quests.lua`, `Data/Quests/` | Quests, one file per zone |
 | `Data/UI.lua` | Buttons, headings, stats |
 
 ```lua

@@ -105,9 +105,9 @@ for part in gr.split('ns.AddGear')[1:]:
         if kind=='Types' and not re.match('[cnp] ',v) or kind=='Names' and forms not in (0,2): print('greens',k,v); bad+=1
 fields={}
 for i,q in ns.quests.items():
-    for k in ('en','title','objective','text'): # done and progress are only seen when the quest is handed in
-        
+    for k in ('en','title'):
         if not q[k]: bad+=1; print('quest',i,'lacks',k)
+    if not (q.text or q.done): bad+=1; print('quest',i,'has no story')
     for k in q: 
         for w in re.findall(r'\{(\w+)\}',q[k]):
             if w.lower() not in('navn','klasse','race'): bad+=1; print('quest',i,w)
@@ -187,6 +187,7 @@ eq('q',g.QuestInfoTitleHeader.text,"En brat opvågnen"); eq('qh',g.Heading.text,
 L.execute('QT="Changed Quest"; QuestInfo_Display({},D)'); eq('changed quest untouched',g.QuestInfoDescriptionText.text,"About")
 L.execute('QID=3901 QT="Rattling the Rattlecages"; QuestInfo_Display({},D)'); assert 'Test-Navn' in g.QuestInfoRewardText.text and 'jæger' in g.QuestInfoRewardText.text
 L.execute('QuestProgressTitleText.text=QT; QuestProgressText.text="x"; QuestFrameProgressPanel.scripts.OnShow(QuestFrameProgressPanel)'); eq('prog',g.QuestProgressTitleText.text,"Rusk op i Rattlecage")
+eq('changed number',ns.FitQuestText('Collect 10 Shards.','Saml 4 skår.'),'Saml 10 skår.'); eq('two changed numbers',ns.FitQuestText('Kill 5 A and 7 B.','Dræb 5 A og 6 B.'),None); eq('same numbers',ns.FitQuestText('Kill 5 A and 7 B.','Dræb 7 B og 5 A.'),'Dræb 7 B og 5 A.')
 # windows: edit boxes stay, changed text is redone, unchanged text is not rewritten
 L.execute('''GameMenuFrame=New("Frame"); b=New("Button",nil,GameMenuFrame); fs=New("FontString",nil,b); fs.text="Log Out"
 e=New("EditBox",nil,GameMenuFrame); es=New("FontString",nil,e); es.text="Name"; sf=New("FontString",nil,b); sf.text=SECRET
@@ -218,7 +219,7 @@ L.execute('opened=nil; combat=true; SlashCmdList.WOWPAADANSK("settings"); combat
 # collect
 L.execute('collector.scripts.OnEvent(collector,"PLAYER_LOGIN"); flush(); QID=1234 QT="Q"; collector.scripts.OnEvent(collector,"QUEST_DETAIL"); collector.scripts.OnEvent(collector,"QUEST_COMPLETE")')
 L.execute('QID=8746 QT="Metzen the Reindeer"; collector.scripts.OnEvent(collector,"QUEST_DETAIL")'); eq('translated quest is not noted',g.WoWPaaDanskDB.missing.quests[8746],None)
-L.execute('collector.scripts.OnEvent(collector,"QUEST_COMPLETE")'); eq('but its hand-in text is',g.WoWPaaDanskDB.missing.quests[8746].done,"Done, <name>."); L.execute('WoWPaaDanskDB.missing.quests[8746]=nil')
+L.execute('ns.quests[8746].done=nil; collector.scripts.OnEvent(collector,"QUEST_COMPLETE")'); eq('but its hand-in text is',g.WoWPaaDanskDB.missing.quests[8746].done,"Done, <name>."); L.execute('WoWPaaDanskDB.missing.quests[8746]=nil')
 m=g.WoWPaaDanskDB.missing
 eq('items',dict(m['items']),{2:"Weird Thing"}); eq('spells',list(m.spells.keys()),[11]); eq('quests',sorted(m.quests.keys()),[999,1234])
 eq('name out',m.quests[1234].text+m.quests[1234].done+m.quests[999].text,"Hello <name>, brave one.Done, <name>.Text for <name>")
