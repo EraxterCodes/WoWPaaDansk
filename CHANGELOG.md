@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.36.0
+
+- Quests that start in Stranglethorn Vale are now in Danish (225 quests), Nesingwary's hunts and the Zul'Gurub quests included.
+
 ## 0.35.0
 
 - 67 quests in the Badlands, 37 in Swamp of Sorrows and 91 in Alterac Mountains, with the marks of honor from the battlegrounds and the ranks of Frostwolf and Stormpike
