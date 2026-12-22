@@ -78,7 +78,7 @@ ns.AddUI({
     ["Bag"] = "Taske", ["Quiver"] = "Kogger", ["Ammo Pouch"] = "Ammunitionspung",
 
     -- Stats
-    ["Strength"] = "Styrke", ["Agility"] = "Smidighed", ["Stamina"] = "Udholdenhed",
+    ["Strength"] = "Styrke", ["Agility"] = "Behændighed", ["Stamina"] = "Udholdenhed",
     ["Intellect"] = "Intellekt", ["Spirit"] = "Ånd", ["Armor"] = "Rustning", ["Defense"] = "Forsvar",
     ["Health"] = "Liv", ["Mana"] = "Mana", ["Damage"] = "Skade", ["Attack Power"] = "Angrebskraft",
     ["Ranged Attack Power"] = "Angrebskraft på afstand", ["Critical Strike"] = "Kritisk træf",
@@ -91,7 +91,7 @@ ns.AddUI({
     ["Arcane Resistance"] = "{arcane} modstand", ["All Resistances"] = "til al modstand",
     ["Attributes"] = "Egenskaber", ["Melee"] = "Nærkamp", ["Resistances"] = "Modstand", ["Spell"] = "Magi",
     ["Weapon Skills"] = "Våbenfærdigheder", ["Primary Attributes"] = "Hovedegenskaber",
-    ["Strength:"] = "Styrke:", ["Agility:"] = "Smidighed:", ["Stamina:"] = "Udholdenhed:",
+    ["Strength:"] = "Styrke:", ["Agility:"] = "Behændighed:", ["Stamina:"] = "Udholdenhed:",
     ["Intellect:"] = "Intellekt:", ["Spirit:"] = "Ånd:", ["Armor:"] = "Rustning:", ["Damage:"] = "Skade:",
     ["Attack Power:"] = "Angrebskraft:", ["Defense:"] = "Forsvar:", ["Critical Strike:"] = "Kritisk træf:",
     ["Attack Speed:"] = "Angrebshastighed:", ["Hit:"] = "Træfsikkerhed:", ["Dodge:"] = "Undvig:",

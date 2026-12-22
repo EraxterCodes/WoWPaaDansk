@@ -47,7 +47,7 @@ ns.AddDescriptions({
     ["Restores # mana over @."] = "Giver {1} mana over {2}.",
     ["Must remain seated while eating."] = "Du skal blive siddende, mens du spiser.",
     ["Must remain seated while drinking."] = "Du skal blive siddende, mens du drikker.",
-    ["Increases Agility by # for @."] = "Øger smidighed med {1} i {2}.",
+    ["Increases Agility by # for @."] = "Øger behændighed med {1} i {2}.",
     ["Increases Stamina by # for @."] = "Øger udholdenhed med {1} i {2}.",
     ["Increases movement speed by #% for @."] = "Øger bevægelseshastigheden med {1}% i {2}.",
     ["Returns you to your home location."] = "Fører dig tilbage til dit hjemsted.",

@@ -34,8 +34,8 @@ ns.AddItems({
     ["Elixir of Minor Defense"] = "Eliksir af Mindste Forsvar", ["Elixir of Defense"] = "Forsvarets Eliksir",
     ["Elixir of Greater Defense"] = "Eliksir af Større Forsvar",
     ["Elixir of Superior Defense"] = "Eliksir af Overlegent Forsvar",
-    ["Elixir of Minor Agility"] = "Eliksir af Mindste Smidighed",
-    ["Elixir of Lesser Agility"] = "Eliksir af Mindre Smidighed",
+    ["Elixir of Minor Agility"] = "Eliksir af Mindste Behændighed",
+    ["Elixir of Lesser Agility"] = "Eliksir af Mindre Behændighed",
     ["Elixir of Minor Fortitude"] = "Eliksir af Mindste Standhaftighed",
     ["Elixir of Fortitude"] = "Standhaftighedens Eliksir", ["Elixir of Wisdom"] = "Visdommens Eliksir",
     ["Elixir of Ogre's Strength"] = "Ogerstyrkens Eliksir", ["Elixir of Giants"] = "Kæmpernes Eliksir",
@@ -87,7 +87,7 @@ ns.AddItems({
 
 -- Scrolls
 ns.AddItems({
-    ["Scroll of Agility"] = "Smidighedens Skriftrulle", ["Scroll of Intellect"] = "Intellektets Skriftrulle",
+    ["Scroll of Agility"] = "Behændighedens Skriftrulle", ["Scroll of Intellect"] = "Intellektets Skriftrulle",
     ["Scroll of Protection"] = "Beskyttelsens Skriftrulle", ["Scroll of Spirit"] = "Åndens Skriftrulle",
     ["Scroll of Stamina"] = "Udholdenhedens Skriftrulle", ["Scroll of Strength"] = "Styrkens Skriftrulle",
 })

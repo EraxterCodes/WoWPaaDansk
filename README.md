@@ -45,7 +45,7 @@ What we go for:
 | ✅ | Recipes and what they make, and enchantments |
 | 🔨 | Descriptions of the racials. "Hent tekster" in the settings notes the English ones |
 | ✅ | Gray, white and green gear, crafted gear and bags. Put together from two parts such as "Bandit" and "Boots" where it can be |
-| 🔨 | Quests. 1301 so far: Tirisfal Glades, Silverpine Forest, the Barrens, Mulgore, Durotar, Elwynn Forest, Westfall, Dun Morogh, Teldrassil, Darkshore, Loch Modan, Redridge Mountains, Stonetalon Mountains, Ashenvale, Duskwood, Wetlands, Hillsbrad, Thousand Needles, Winter Veil, and quests around level 60. The rest of the old quests come zone by zone |
+| 🔨 | Quests. 1368 so far: Tirisfal Glades, Silverpine Forest, the Barrens, Mulgore, Durotar, Elwynn Forest, Westfall, Dun Morogh, Teldrassil, Darkshore, Loch Modan, Redridge Mountains, Stonetalon Mountains, Ashenvale, Duskwood, Wetlands, Hillsbrad, Thousand Needles, Desolace, Winter Veil, and quests around level 60. The rest of the old quests come zone by zone |
 
 These stay in English on purpose:
 
@@ -120,8 +120,8 @@ ns.AddQuests({ [4492] = { en = "Lost!", title = "Faret vild!", objective = "..."
   whole addon. `{Aimed Shot}` gives the Danish name of an ability in the same way.
 - In `AddText` and `AddDescriptions`, `#` is a number and `@` a duration such as "15 sec". `{1}`, `{2}` put them back.
 - A line is translated completely or left in English, never half and half.
-- Spells, weapons and creatures follow the words of the Danish translation of [Cairn](https://da.cairnrpg.com/srd/) (CC BY-SA 4.0) where
-  it has one: besværgelse, trolddomsbog, stridskølle, oldetræ.
+- Spells, weapons and creatures follow the words of the Danish translation of [Cairn](https://da.cairnrpg.com/srd/) (CC BY-SA 4.0) and
+  of [Dyb & Drager](https://regler.dybogdrager.dk/) (text CC0) where they have one: besværgelse, trolddomsbog, ligæder, bortmane.
 - New files must be listed in `WoWPaaDansk.toc`, before `Tooltips.lua`.
 
 To find texts that need translating, just play. The addon notes your untranslated abilities, items and

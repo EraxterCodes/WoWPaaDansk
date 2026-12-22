@@ -15,7 +15,7 @@ ns.AddDescriptions({
     ["In addition, your non-periodic critical strikes from Cat Form abilities that generate Combo Points have a #% chance to add an additional Combo Point."] = "Når evner i {Cat Form}, der giver combopoint, rammer kritisk, har de desuden {1}% chance for at give et ekstra.",
     ["Increases the stun duration of your Bash and Pounce abilities by @ and reduces the cooldown of Bash by @."] = "{Bash} og {Pounce} lammer i {1} længere tid, og nedkølingen på {Bash} er {2} kortere.",
     ["Also protects the caster from Polymorph effects and allows the use of various cat abilities."] = "Beskytter dig også mod forvandling og lader dig bruge kattens evner.",
-    ["Shapeshift into Cat Form, increasing Attack Power by # plus Agility."] = "Skift til {Cat Form}, der øger angrebskraften med {1} plus smidighed.",
+    ["Shapeshift into Cat Form, increasing Attack Power by # plus Agility."] = "Skift til {Cat Form}, der øger angrebskraften med {1} plus behændighed.",
     ["Forces all nearby enemies to focus attacks on you for @."] = "Tvinger alle fjender i nærheden til at gå efter dig i {1}.",
     ["The druid roars, decreasing nearby enemies' melee attack power by #."] = "{Druid}n brøler og sænker nærliggende fjenders angrebskraft i nærkamp med {1}.",
     ["Also protects the caster from Polymorph effects and allows the use of various bear abilities."] = "Beskytter dig også mod forvandling og lader dig bruge bjørnens evner.",

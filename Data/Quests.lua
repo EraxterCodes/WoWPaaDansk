@@ -113,7 +113,7 @@ Følg vejen nordpå ud af Deathknell. Kort efter at du er kommet ind i selve Tir
 progress = "Ja, hvad vil du?",
 done = [[Ja, det her er rigtig godt. Flot klaret, {navn}. Hmm ... navnene på officererne i Tirisfal Glades ...
 
-Tænk, hvilket slag det ville være mod de forbandede fanatikeres kampmoral, hvis vi dræbte deres ledere i ét hurtigt angreb.]] },
+Tænk, hvilket slag det ville være mod de forbandede fanatikeres kampgejst, hvis vi dræbte deres ledere i ét hurtigt angreb.]] },
 })
 
 -- Level 50-60

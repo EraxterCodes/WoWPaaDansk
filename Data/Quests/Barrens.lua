@@ -973,7 +973,7 @@ done = [[Bare Mangletooth var fri, så han kunne se dig udslette dem, der forrå
 
 Jeg takker dig for at tilintetgøre flere fra Bristleback-stammen, når du samler de skår. Bliv endelig ved, så bliver jeg ved med at hjælpe dig. <grynt>]] },
 
-[5043] = { en = "Agamaggan's Agility", title = "Agamaggans smidighed",
+[5043] = { en = "Agamaggan's Agility", title = "Agamaggans behændighed",
 progress = [[Det siges, at ingen rammer så præcist som min stammes bedste spejdere, og ingen slyngel <grynt> kan måle sig med dem i hurtighed i kamp.
 
 Bring mig 4 blodskår, så gør jeg dig endnu smidigere end nogen født af vildsvinefolket.]],
