@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.14.0
+
+- Danish names for the PvP gear of all ranks and classes: "Premier Warlord's Plate Helm" is "Krigsherrens Fornemme Pladehjelm".
+- Danish names for what battlegrounds and factions sell: marks of honor, seals, tabards, mounts, rations and rings.
+
 ## 0.13.0
 
 - Danish names for what the professions make, and the recipes for it: gear, gadgets, potions, food, wands and Forever's new crafted sets.

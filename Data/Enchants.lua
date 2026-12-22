@@ -25,7 +25,7 @@ ns.AddEnchants("powers", {
     ["Icy Chill"] = "Iskulde", ["Unholy Weapon"] = "Vanhelligt Våben", ["Lifestealing"] = "Livstyveri", ["Crusader"] = "Korsfarer",
     ["Winter's Might"] = "Vinterens Magt", ["Insight"] = "Indsigt", ["Recovery"] = "Restitution", ["Revelation"] = "Åbenbaring",
     ["Dismantle"] = "Skil Ad", ["Retricutioner"] = "Gengælder", ["Spellblasting"] = "Trylleknald", ["Spell Power"] = "Magikraft",
-    ["Spellpower"] = "Magikraft", ["Healing Power"] = "Helbredelseskraft", ["Arcane Power"] = "{Arcane} Kraft",
+    ["Spellpower"] = "Magikraft", ["Healing"] = "Helbredelse", ["Healing Power"] = "Helbredelseskraft", ["Arcane Power"] = "{Arcane} Kraft",
     ["Fire Power"] = "Ildkraft", ["Frost Power"] = "Frostkraft", ["Holy Power"] = "Hellig Kraft", ["Natural Power"] = "Naturkraft",
     ["Shadow Power"] = "Skyggekraft", ["Mana Regeneration"] = "Manaregeneration", ["Speed"] = "Fart", ["Haste"] = "Hast",
     ["Riding Skill"] = "Ridefærdighed", ["Fishing"] = "Fiskeri", ["Herbalism"] = "Urtekundskab", ["Mining"] = "Minedrift",

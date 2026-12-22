@@ -398,6 +398,50 @@ ns.AddGearNames({
     ["Orange Martial"] = "Orange Kamp-",
 })
 
+-- Types from the PvP gear and the factions
+ns.AddGearTypes({
+    ["Veil"] = "n Slør", ["Coronal"] = "c Krone", ["Coronet"] = "c Krone", ["Vices"] = "n Jerngreb",
+    ["Faceguard"] = "n Ansigtsværn", ["Battlegear"] = "n Kampudstyr", ["Vindication"] = "c Oprejsning",
+    ["Pursuit"] = "c Forfølgelse", ["Investiture"] = "c Indsættelse", ["Refuge"] = "n Tilflugtssted",
+    ["Sanctuary"] = "c Helligdom", ["Thunderfist"] = "c Tordennæve", ["Earthshaker"] = "c Jordryster",
+    ["Threads"] = "p Klæder", ["Wildhide"] = "c Vildhud", ["Seal"] = "n Segl", ["Insignia"] = "n Hæderstegn",
+    ["Battle Tabard"] = "c Kampvåbenkjortel", ["Reaper"] = "c Høster", ["Spellblade"] = "c Trylleklinge",
+    ["Pads"] = "p Puder",
+})
+
+-- PvP ranks, materials and factions
+ns.AddGearNames({
+    ["Warlord's"] = "Krigsherrens", ["High Warlord's"] = "Den Høje Krigsherres", ["General's"] = "Generalens",
+    ["Centurion's"] = "Centurionens", ["Legionnaire's"] = "Legionærens", ["Marshal's"] = "Marskallens",
+    ["Field Marshal's"] = "Feltmarskallens", ["Grand Marshal's"] = "Stormarskallens",
+    ["Lieutenant Commander's"] = "Kommandørkaptajnens", ["Knight-Champion's"] = "Ridderkæmpens",
+    ["Knight-Captain's"] = "Ridderkaptajnens", ["Knight-Lieutenant's"] = "Ridderløjtnantens",
+    ["Sergeant's"] = "Sergentens", ["Master Sergeant's"] = "Mestersergentens",
+    ["Senior Sergeant's"] = "Seniorsergentens", ["First Sergeant's"] = "Oversergentens",
+    ["Blood Guard's"] = "Blodgardistens", ["Stone Guard's"] = "Stengardistens", ["Private's"] = "Menigens",
+    ["Advisor's"] = "Rådgiverens", ["Outrider's"] = "Fortroppens", ["Lorekeeper's"] = "Lærdomsvogterens",
+    ["Caretaker's"] = "Plejerens", ["Highlander's"] = "Højlænderens", ["Defiler's"] = "Besudlerens",
+    ["Deathguard's"] = "Dødsvagtens", ["Plate"] = "Plade-", ["Mail"] = "Brynje-", ["Chain"] = "Ring-",
+    ["Silken"] = "Silke-", ["Cloth"] = "Stof-", ["Satin"] = "Satin-", ["Scaled"] = "Skæl-",
+    ["Linked"] = "Ringbrynje-", ["Linkmail"] = "Ringbrynje-", ["Flatmail"] = "Fladbrynje-",
+    ["Mortarplate"] = "Morterplade-", ["Luminous"] = "Lysende", ["Lamellar"] = "Lamel-", ["Chevalier"] = "Ridder-",
+    ["Shadowhide"] = "Skyggehuds-", ["Kodohide"] = "Kodohuds-", ["Dragonhide"] = "Dragehuds-",
+    ["Lunarhide"] = "Månehuds-", ["Lizardhide"] = "Øglehuds-", ["Voidcloth"] = "Tomhedsstof-",
+    ["Dreadweave"] = "Rædselsvævet/Rædselsvævet/Rædselsvævede", ["Felweave"] = "Felvævet/Felvævet/Felvævede",
+    ["Magus"] = "Magus-", ["Stormpike"] = "Stormpikes", ["Stormpike Plate"] = "Stormpike-plade-",
+    ["Stormpike Mail"] = "Stormpike-brynje-", ["Stormpike Leather"] = "Stormpike-læder-",
+    ["Stormpike Cloth"] = "Stormpike-stof-", ["Frostwolf"] = "Frostwolfs", ["Frostwolf Plate"] = "Frostwolf-plade-",
+    ["Frostwolf Mail"] = "Frostwolf-brynje-", ["Frostwolf Leather"] = "Frostwolf-læder-",
+    ["Frostwolf Cloth"] = "Frostwolf-stof-", ["Stormpike Soldier's"] = "Stormpike-soldatens",
+    ["Stormpike Sage's"] = "Stormpike-vismandens", ["Frostwolf Legionnaire's"] = "Frostwolf-legionærens",
+    ["Frostwolf Advisor's"] = "Frostwolf-rådgiverens", ["Darkspear"] = "Darkspears",
+    ["Darkspear Raider's"] = "Darkspear-plyndrerens", ["Darkspear Insurgent's"] = "Darkspear-oprørerens",
+    ["Darkspear Skirmisher's"] = "Darkspear-skærmydslerens", ["Theramore"] = "Theramores", ["Raider"] = "Plyndrer-",
+    ["Insurgent's"] = "Oprørerens", ["Militant's"] = "Den Militantes",
+    ["Expeditionary's"] = "Ekspeditionsdeltagerens", ["Arathor"] = "Arathors", ["Silverwing"] = "Silverwing-",
+    ["Warsong"] = "Warsongs",
+})
+
 -- White and green gear with a name of its own
 ns.AddItems({
     ["Shortsword"] = "Kortsværd", ["Longsword"] = "Langsværd", ["Broadsword"] = "Bredsværd",
