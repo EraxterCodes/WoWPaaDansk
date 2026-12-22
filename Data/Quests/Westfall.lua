@@ -101,7 +101,7 @@ Din opgave, hvis du tager den på dig, er at patruljere på Westfalls græsslett
 progress = "Har du samlet 8 poter fra de lumske gnoller endnu?",
 done = "Godt gået, {navn}. Med tapre eventyrere som dig ved Folkemilitsens side kan Westfall måske igen blive det blomstrende kornkammer, det engang var. Tag imod dette som anerkendelse af din utrættelige indsats." },
 
-[144] = { en = "Messenger to Westfall", title = "Sendebud til Westfall",
+[144] = { en = "Messenger to Westfall", title = "Bud til Westfall",
 objective = "Vend tilbage til Magistrate Solomon med Gryan Stoutmantles svar.",
 text = [[Det gør mig ondt at læse Magistrate Solomons brev. Men han kender tydeligvis ikke den krig, der raser i Westfall, ellers vidste han bedre end at vente hjælp fra militsen. Havde Stormwind ikke også svigtet os, havde vi slet ikke brug for en milits.
 

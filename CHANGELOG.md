@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.47.0
+
+- 126 quests that start in Ironforge
+- 124 quests that start in Feralas
+- 165 quests that have no start zone: the battlegrounds, welcome gifts and more
+- 203 quests that start in Silithus
+- 86 quests that start in Burning Steppes
+- 222 quests that start in Eastern Plaguelands
+- The same words everywhere: quests with the same English title now have the same Danish title, spellbooks are always trolddomsbog, and a few item names match the quests
+
 ## 0.46.0
 
 - 122 quests that start in Stormwind

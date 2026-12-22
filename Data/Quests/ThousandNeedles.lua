@@ -182,7 +182,7 @@ For at prøve din styrke skal du finde Rok'Alim i Thousand Needles og dræbe ham
 progress = "Rok'Alim kaldes også Hamreren af kentaurstammerne i Thousand Needles, fordi hans næver drøner, når han banker løs på de væsner, der er modige eller dumme nok til at stå i vejen for ham.",
 done = "Styrkens prøve er forbi. Du har vist styrke og mod, og nu er du klar til den sidste prøve, før disse ritualer er fuldført." },
 
-[1152] = { en = "Test of Lore", title = "Visdommens prøve",
+[1152] = { en = "Test of Lore", title = "Lærdommens prøve",
 objective = "Find Braug Dimspirit nær indgangen til Talondeep Path i Stonetalon Mountains.",
 text = [[Din tid hos mig er næsten forbi. Jeg ved meget, men visdommens prøve er ikke min at give. Der er ting at lære og steder at besøge, som andre råder over.
 
@@ -368,7 +368,7 @@ Jo, jeg kan måske finde noget ud af om ham ... men det bliver ikke let. Eller h
 
 Eller billigt.]] },
 
-[1178] = { en = "Goblin Sponsorship", title = "Goblinsponsorat",
+[1178] = { en = "Goblin Sponsorship", title = "Goblinernes sponsorat",
 objective = "Tal med Gazlowe i Ratchet.",
 text = [[Vores racerhold er alle gobliners stolthed. Du ville blive overrasket over nogle af dem, der på den ene eller anden måde bidrager til vores hold.
 
