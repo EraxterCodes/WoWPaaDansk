@@ -32,7 +32,9 @@ local function Quest(id, fields)
         text = Clean(text)
         if text then
             entry[field] = text
-            if not known or not known[field] and field ~= "title" then new = true end
+            if not known or field ~= "title" and not (known[field] and ns.FitQuestText(text, known[field])) then
+                new = true
+            end
         end
     end
     if entry.title and new then Store("quests", id, entry) end

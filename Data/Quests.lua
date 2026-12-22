@@ -190,7 +190,13 @@ Metzen er et af Great-father Winters otte rensdyr og tilhører Smokywood Pasture
 
 Se i brevene efter spor, og drys dette rensdyrstøv på ham. Det befrier ham for alle lænker!
 
-Åh, skynd dig!]] },
+Åh, skynd dig!]],
+progress = "{navn}! Fandt du ham? Var der nok at gå efter i de breve i skuldertasken, jeg gav dig, til at finde Metzen? Jeg hader at tænke på, hvad de grusomme bøller kan finde på at gøre ved ham ... men vi har simpelthen ikke råd til at betale så høj en løsesum!",
+done = [[Du gjorde det! Hurra!
+
+Metzen fløj tilbage til Great-father Winters stald for lidt siden. Ja, Metzen kan virkelig flyve! Støvet virkede perfekt, det vidste jeg jo. Du har reddet både Vinterslørets fest og Smokywood Pastures fra en katastrofe. Tak, {navn}.
+
+Hør her ... for det, du har gjort, vil jeg give dig denne her. Den er MEGET speciel. Har du et ridedyr, tror jeg, du får sjov ud af den. Glædeligt vinterslør!]] },
 
 [6963] = { en = "Stolen Winter Veil Treats", title = "Stjålne vinterslørsgodter",
 objective = "Find udsendingen fra Smokywood Pastures, der er forsvundet i de snedækte dele af Alterac Mountains.",
@@ -198,19 +204,32 @@ text = [[Hør her ... Jeg vil nødig ødelægge højtidens magi, men Smokywood P
 
 Vi mangler en vigtig ladning godter, der skulle fylde lageret op til højtiden, og nu mangler vi også den mand, vi sendte ud for at finde den! Vær sød at hjælpe. Ladningen blev sidst set i Alterac Mountains, og det var der, vores mand tog hen for at lede.
 
-Se, om de begge er derude, og om de er i god behold!]] },
+Se, om de begge er derude, og om de er i god behold!]],
+done = [[D-d-du kan h-h-høre mig! Tak være b-b-bundlinjen!
+
+Jeg er ikke rigtig en s-s-snemand. Jeg h-h-hedder Sacks, og jeg a-a-arbejder for Smokywood Pastures' a-a-afdeling i Orgrimmar ... Jeg b-b-blev sendt herud for at lede efter en f-f-forsvunden pakke, da jeg blev angrebet af et v-v-væsen, jeg aldrig har set f-f-før!
+
+Så f-f-frygtelig koldt ...]] },
 
 [6962] = { en = "Treats for Great-father Winter", title = "Godter til Great-father Winter",
 objective = "Bring 5 peberkager og en iskold mælk til Greatfather Winter i Orgrimmar.",
 text = [[Hej, kan du gøre Greatfather Winter en tjeneste, øh, lille ven?
 
-Ikke for at tale om mig selv i tredje person, men Greatfather Winter har været i gang hele dagen, og han kunne selv trænge til noget godt. Nogle peberkager og et glas iskold mælk at skylle dem ned med ville virkelig ramme plet. Tror du, du kan være en god ven og hente det til mig?]] },
+Ikke for at tale om mig selv i tredje person, men Greatfather Winter har været i gang hele dagen, og han kunne selv trænge til noget godt. Nogle peberkager og et glas iskold mælk at skylle dem ned med ville virkelig ramme plet. Tror du, du kan være en god ven og hente det til mig?]],
+progress = "Al den snak om godter har givet mig lyst til nogle selv. Mmmm ... peberkager og mælk ...",
+done = [[Du er sandelig en god hjælper for gamle Great-father Winter, {navn}. Hav en dejlig Vinterslørets fest.
+
+Her er en lille ting ... du ved, for ulejligheden.]] },
 
 [7061] = { en = "The Feast of Winter Veil", title = "Vinterslørets fest",
 objective = "Læs gerne bogen \"Vinterslørets Fest\" for at lære mere om højtiden. Aflever den til Cairne Bloodhoof i Thunder Bluff, når du er færdig med den.",
 text = [[Her. Læs denne bog, hvis du vil vide mere om Vinterslørets fest. Jeg synes selv, at vores måde at mindes legenden på er den rette, men jeg holder så meget af legender, at jeg sætter pris på at have det hele samlet ét sted.
 
-Når du er færdig, så tag bogen med til Cairne Bloodhoof i Thunder Bluff. Jeg ved med sikkerhed, at det vil glæde ham at høre, at andre interesserer sig for vores folks sagn.]] },
+Når du er færdig, så tag bogen med til Cairne Bloodhoof i Thunder Bluff. Jeg ved med sikkerhed, at det vil glæde ham at høre, at andre interesserer sig for vores folks sagn.]],
+progress = "Jeg byder dig velkommen til Mulgore og vores ydmyge samfund i Thunder Bluff, ven. Jeg interesserer mig altid for dem, der interesserer sig for riget, dets folk og dets sagn. Er det derfor, du står foran mig?",
+done = [[Sagnene om vintersløret er gledet ud af folks tanker gennem årene. Ja, jeg ved godt, at goblinerne hjælper med at genoplive højtiden for deres egen skyld, men at vores folk i det mindste tænker lidt over den, er med til at holde sagnene i live.
+
+Din lyst til at se ud over det materielle og lære om vores fortid er et beundringsværdigt træk, unge {klasse}. Jeg hylder din visdom.]] },
 })
 
 -- Dire Maul and Feralas
@@ -219,7 +238,11 @@ ns.AddQuests({
 objective = "Bring Lethtendris' net til Talo Thornhoof i Camp Mojache i Feralas.",
 text = [[Blodelveren Lethtendris er gået over stregen. Hun var så ivrig efter at samle magisk kraft, at hun trodsede sine egne og skabte en lumsk indretning: et net, der skal suge den besmittede magiske energi ud af Dire Maul. Selv nu samler hun den energi og har tænkt sig at slippe den løs mod sine fjender.
 
-Lethtendris skal stoppes. Find hende i Warpwood Quarter i Dire Maul, besejr hende, og bring mig hendes net, så mere besindige blodelvere kan få det tilbage og studere det.]] },
+Lethtendris skal stoppes. Find hende i Warpwood Quarter i Dire Maul, besejr hende, og bring mig hendes net, så mere besindige blodelvere kan få det tilbage og studere det.]],
+progress = "{navn}, har du Lethtendris' net?",
+done = [[Du har gjort det godt, {navn}. Nettet rummer enorme mængder af magien fra Dire Maul, og jeg frygter, hvilken skade der kunne ske, hvis en så uansvarlig som Lethtendris fik magt over de kræfter. Hendes død gør mig ked af det, men jeg ved, at hun aldrig kunne skilles fra sit net i levende live.
+
+Tak, {navn}. Jeg sender nettet til nogle, der studerer magi mere ansvarligt end Lethtendris. De bliver de nye vogtere af dets kraft.]] },
 
 [7441] = { en = "Pusillin and the Elder Azj'Tordin", title = "Pusillin og den gamle Azj'Tordin",
 objective = [[Rejs til Dire Maul, og find smådjævlen Pusillin. Få Pusillin til at give dig Azj'Tordins bog med besværgelser, koste hvad det vil.
@@ -231,7 +254,9 @@ Nøglen interesserer mig ikke længere, for jeg har byttet min udødelighed for 
 
 Find smådjævlen Pusillin, og skaf mig min bog tilbage.
 
-Let efter Pusillin i Warpwood Quarter i Dire Maul.]] },
+Let efter Pusillin i Warpwood Quarter i Dire Maul.]],
+progress = "Jeg fortryder intet, fremmede. Dronningen er for længst borte. Shen'dralarnes værker er skæmmet af prins Tortheldrins vanvid. Jeg søger kun frihed ... flugt ...",
+done = "Du har fundet den! Forbandet være den usle smådjævel. Desværre ejer jeg ikke meget. Du kan vælge blandt det, jeg har at byde på." },
 })
 
 -- The Plaguelands and Alterac
@@ -242,7 +267,11 @@ text = [[Ak, tiden er kommet til at angribe Andorhal og drive den lich ud, der h
 
 Inde i byens ruiner regerer lichen Araj the Summoner. Han er bevogtet af en stor del af Svøben omkring resterne af byens centrum, og hans personlige livvagter er frygtindgydende. Du får brug for mange allierede for overhovedet at have en chance mod ham.
 
-Tilintetgør Araj, {navn}, og bring mig et skår af hans sjælekar som bevis!]] },
+Tilintetgør Araj, {navn}, og bring mig et skår af hans sjælekar som bevis!]],
+progress = "Du har fået din opgave, {navn}. Har du et skår af lichens sjælekar som bevis på, at den er løst?",
+done = [[Du gjorde det! Araj ... lichen er endelig besejret!
+
+Du har gjort Horden en enorm tjeneste i dag, {navn}. Dit mod og din udholdenhed viser, hvad det vil sige at være en sand helt. Tag imod dette som et tegn, så alle kan se og vide, at du har givet Horden en sejr, der vil blive husket!]] },
 
 [6133] = { en = "The Ranger Lord's Behest", title = "Rangerherrens bud",
 objective = [[Rejs til den nordlige grænse af Eastern Plaguelands, og find Quel'Thalas' register. Det er et sted i Quel'Lithien-hytten.
@@ -252,7 +281,9 @@ text = [[Højelverne i Quel'Lithien-hytten har noget, der tilhører mig, {klasse
 
 Før du spørger: Nej, det kommer bestemt ikke dig ved. Gør bare, som jeg siger, orm: Skaf mig registret.
 
-Og så skal du, dit fjols, sørge for at efterlade så meget splid og sorg som muligt. Lad dem lide ...]] },
+Og så skal du, dit fjols, sørge for at efterlade så meget splid og sorg som muligt. Lad dem lide ...]],
+progress = "Lad mig ikke vente, {klasse}.",
+done = "Jeg går ud fra, at du ikke læste i registret. Så dum er selv du ikke ..." },
 
 [6026] = { en = "That's Asking A Lot", title = "Det er meget forlangt",
 objective = [[Smokey LaRue vil have dig til at skaffe 2 thoriumbarrer, 1 guldstav, 8 højeksplosive bomber og 8 ustabile udløsere.
@@ -260,7 +291,9 @@ objective = [[Smokey LaRue vil have dig til at skaffe 2 thoriumbarrer, 1 guldsta
 Du skal finde en smed og en ingeniør for at få fat i tingene.]],
 text = [[De der folk fra Argent Dawn har hyret gode gamle Smokey til at sprænge lidt i luften for dem. Smokeys mor har ikke opfostret nogen tåbe. Når der ligger guld på bordet, er Smokey til tjeneste. Det er mit motto!
 
-Jeg vil godt dele betalingen med dig, hvis du vil løbe lidt ærinder. Aftalen er sådan her: Jeg tager over til Plaguewood og mærker de bygninger, der skal væk. Du samler delene til bomberne. Vi mødes her, når du har det hele. Er det en aftale?]] },
+Jeg vil godt dele betalingen med dig, hvis du vil løbe lidt ærinder. Aftalen er sådan her: Jeg tager over til Plaguewood og mærker de bygninger, der skal væk. Du samler delene til bomberne. Vi mødes her, når du har det hele. Er det en aftale?]],
+progress = "Stol på gamle Smokey, {race}. Belønningen er det hele værd. Folkene fra Argent Dawn sparer ikke, når det gælder betaling.",
+done = "Jeg kan give dig halvdelen nu og halvdelen, når opgaven er løst." },
 
 [5342] = { en = "The Last Barov", title = "Den sidste Barov",
 objective = [[Rejs til Chillwind Camp, som er Alliancens område, og snigmyrd Weldon Barov. Tag hans hoved, og vend tilbage til Alexi Barov.
@@ -276,7 +309,13 @@ Weldon sidder under Alliancens beskyttelse i Chillwind Camp mod øst. Dræb ham,
 
 <Alexi gaber.>
 
-Skynd dig nu af sted.]] },
+Skynd dig nu af sted.]],
+progress = "Skaf mig min formue, og få del i byttet.",
+done = [[Vidunderligt! Nu er det kun mig, der har huset Barovs magt og formue!
+
+<Alexi kaster en stor sæk til dig.>
+
+Og behold byttepengene, dit beskidte dyr.]] },
 
 [518] = { en = "The Crown of Will", title = "Viljens krone",
 objective = "Dræb 14 Crushridge Maulers for Melisara i Tarren Mill.",
@@ -284,19 +323,27 @@ text = [[Mug'Thol og hans Crushridge-ogere har løbet Alteracs ruiner over ende.
 
 Når de er mørnet, går vi videre.
 
-Forstået? Godt. Af sted med dig.]] },
+Forstået? Godt. Af sted med dig.]],
+progress = "Jeg bemærker, at din opgave ikke er løst, {navn}. Skal jeg fortælle Sharlindra om din uduelighed?",
+done = "Sneen blomstrer rød af ogrernes blod, men vi må ikke holde inde, før Crushridge-ogrernes mod og antal er knust og kværnet ned i jorden og sneen." },
 
 [5893] = { en = "Coldtooth Supplies", title = "Forsyninger fra Coldtooth",
 objective = "Bring 10 Coldtooth-forsyninger til Hordens kvartermester i Frostwolf Keep.",
 text = [[Coldtooth-minen mod nord var engang et ideelt sted at gemme ekstra forsyninger, men nu hvor kampen mod Stormpike raser, har vi ikke altid krigere nok til at bevogte den. Derfor falder minen ofte i hænderne på Alliancen eller på dem, der bor under jorden ...
 
-Men vi har stadig brug for vores forsyninger, {navn}! Gå til Coldtooth-minen, og hent en ladning til mig. Og hold øje med fjender undervejs. Krigslykken vender hurtigt dér ...]] },
+Men vi har stadig brug for vores forsyninger, {navn}! Gå til Coldtooth-minen, og hent en ladning til mig. Og hold øje med fjender undervejs. Krigslykken vender hurtigt dér ...]],
+progress = "Har du været i Coldtooth-minen, {navn}? Har du de forsyninger, jeg bad om?",
+done = [[Ah, du fik dem. Godt arbejde, {navn}! Forsyningerne er lidt mugne efter at have stået så længe i den mørke mine, men vi skal nok få brugt dem.
+
+Tak, {navn}. Din indsats er livsvigtig for vores kampstyrker.]] },
 
 [6985] = { en = "Irondeep Supplies", title = "Forsyninger fra Irondeep",
 objective = "Bring 10 Irondeep-forsyninger til Hordens kvartermester i Frostwolf Keep.",
 text = [[Stormpike-dværgene bruger Irondeep-minen som lager. Jeg vil have dig til at plyndre den og bringe mig forsyningerne. Det bremser Stormpike i Alterac Valley og giver os udstyr, vi har brug for!
 
-Pas på, {navn}. Irondeep-minen ligger dybt inde i Alliancens område, og hvem der har magten over den, skifter lige så let som sneen i Alterac.]] },
+Pas på, {navn}. Irondeep-minen ligger dybt inde i Alliancens område, og hvem der har magten over den, skifter lige så let som sneen i Alterac.]],
+progress = "Kom du ind i Irondeep-minen, {navn}? Plyndrede du dens forsyninger?",
+done = "Du fik dem! Flot klaret, {navn}! Og jeg håber, du mødte et par dværge undervejs og udgød deres blod for Frostwolf-klanen!" },
 })
 
 -- Winterspring and Felwood
@@ -307,7 +354,11 @@ text = [[Nu har jeg det, jeg skal bruge til at dække de mekaniske dele, så jeg
 
 De ældste hanner og hunner blandt Ice Thistle-yetierne har de største horn, så det er selvfølgelig dem, jeg vil have. De bor i en hule mod sydøst. Der er masser af dem, så du skulle ikke have svært ved at finde dem.
 
-Husk, at jeg kun vil have de flotteste. Ingen ødelagte eller skrammede horn, tak!]] },
+Husk, at jeg kun vil have de flotteste. Ingen ødelagte eller skrammede horn, tak!]],
+progress = "Jeg er lige ved at være færdig med at sætte pelsen på, {navn}. Skynd dig at komme tilbage med de horn!",
+done = [[Jeg glæder mig til at vise den til mine venner! Vent nu lige et øjeblik, mens jeg sætter dem på ...
+
+Perfekt!]] },
 
 [969] = { en = "Luck Be With You", title = "Må lykken følge dig",
 objective = "Skaf 10 frostmaulskår til Witch Doctor Mau'ari i Everlook.",
@@ -315,7 +366,9 @@ text = [[Ah, jeg ka' se det på dig, mon: Du vil ha' en lykkeamulet. Mau'ari ved
 
 Mod syd finder du en kløft og kæmper lavet af den hårde is. Nogle gange bærer kæmperne på skårene, men du ka' også selv samle dem op i kløften. De skår, de kaster lyset stærkt tilbage.
 
-Kom med 10 frostmaulskår, så er min lykkeamulet din.]] },
+Kom med 10 frostmaulskår, så er min lykkeamulet din.]],
+progress = "Kom tilbage med de skår, så fortæller jeg dig mere!",
+done = "Ahh, ja ... Nu laver jeg den amulet til dig. Bare vent!" },
 
 [5054] = { en = "Ursius of the Shardtooth", title = "Ursius af Shardtooth",
 objective = "Storm Shadowhoof i Everlook i Winterspring vil have dig til at dræbe Ursius.",
@@ -323,7 +376,9 @@ text = [[I Winterspring, i de snedækte bjerge mod nordvest, lister en dygtig j�
 
 Nu sender jeg dig ud efter ham. Han strejfer om på skråningerne nordvest for Everlook. Find ham, og nedlæg ham, før han opdager, hvad du vil.
 
-Alle, der har udfordret Ursius, fandt hurtigt ud af, at de var byttet, og at han var jægeren. Vær på vagt.]] },
+Alle, der har udfordret Ursius, fandt hurtigt ud af, at de var byttet, og at han var jægeren. Vær på vagt.]],
+progress = "Gå nu, {klasse}. Opsøg Ursius.",
+done = "Det var ingen let opgave, og alligevel har du klaret den til fulde. Men tro ikke for hurtigt, at du har imponeret mig, {navn}." },
 
 [8464] = { en = "Winterfall Activity", title = "Uro hos Winterfall",
 objective = "Salfa vil have dig til at dræbe 8 Winterfall Shaman, 8 Winterfall Den Watchers og 8 Winterfall Ursa. Salfa står lige uden for indgangen til Timbermaw Hold i Winterspring.",
@@ -331,13 +386,18 @@ text = [[Timbermaw holder sig mest for sig selv, {navn}. Vi lader dem, vi stoler
 
 På det seneste er Winterfall-stammen blevet mere og mere fjendtlig over for os. De virker rasende, helt opslugt af frygt og had til alt, de ikke forstår.
 
-Jeg må bede dig tynde ud i dem, så de bliver en mindre trussel mod os. Find dem i Winterfall Village langt mod øst.]] },
+Jeg må bede dig tynde ud i dem, så de bliver en mindre trussel mod os. Find dem i Winterfall Village langt mod øst.]],
+progress = "Vi sætter stor pris på det, du har gjort for Timbermaw, {navn}. Bliver du ved, vinder du helt sikkert min stammes tillid og respekt.",
+done = [[Tak for det, du har gjort, hvor trist det end er. Tag imod dette som tegn på min taknemmelighed.
+
+Jeg vil bede dig om at blive ved med at hjælpe os, {navn}. Vi har meget få allierede at kalde på, og uden din hjælp ville truslerne mod min stamme helt sikkert være for store til, at vi kunne klare dem alene.]] },
 
 [5084] = { en = "Falling to Corruption", title = "I fordærvets vold",
 objective = "Led efter spor i Deadwood-furbolgernes lejr i det nordlige Felwood.",
 text = [[Den grønlige væske ... Den minder mig lidt om det slam, jeg så, da jeg rejste gennem Felwood. Og jeg har set Winterfall Runners gå ind i Timbermaw ... Måske har det noget med den flaske at gøre, som du fandt, {navn}.
 
-Der er en stor flok furbolger lige på den anden side af Timbermaw Hold, i Felwood. De kaldes Deadwood-stammen og er blevet fordærvet og drevet til vanvid af dæmonisk magi. Prøv at se dig om der, og find ud af, om Winterfall og Deadwood handler med hinanden.]] },
+Der er en stor flok furbolger lige på den anden side af Timbermaw Hold, i Felwood. De kaldes Deadwood-stammen og er blevet fordærvet og drevet til vanvid af dæmonisk magi. Prøv at se dig om der, og find ud af, om Winterfall og Deadwood handler med hinanden.]],
+done = "Inde i kedlen bobler et rådnende, modbydeligt lugtende stof ..." },
 
 [97490] = { en = "Halt the Hail", title = "Stop haglen",
 objective = "Led i bakkerne i det sydlige Winterspring efter kæmpen Hailspite, og tag det frostmos, der gror på ham.",
@@ -391,7 +451,9 @@ ns.AddQuests({
 objective = "Bring Gryshkas brev til Doras i Orgrimmar.",
 text = [[Jeg har skrevet et takkebrev til Zargh. Vil du aflevere det for mig? Hvis du allerede har været i Crossroads og talt med deres vindryttermester, kan du flyve derhen på en vindrytter.
 
-Tag mit brev med til Doras, vindryttermesteren i Orgrimmar, og tal med ham om en tur til Crossroads.]] },
+Tag mit brev med til Doras, vindryttermesteren i Orgrimmar, og tal med ham om en tur til Crossroads.]],
+progress = "Har du brug for en af mine vindryttere?",
+done = "Skal du have den til the Crossroads i the Barrens? Ja, dér kan jeg få dig hen ..." },
 
 [84156] = { en = "An Earnest Proposition", title = "Et ærligt tilbud",
 objective = "Skaf 15 giftprøver fra Silithus og 20 guld, og bring dem sammen med et sæt af Bæstjægerens Armbind til Mokvar i Orgrimmar.",
@@ -411,11 +473,21 @@ Og nu til det, jeg skal bruge: en levende prøve af mælken, der flyder rundt i 
 
 Og så ... skal du malkes!
 
-<Han gnider sig forventningsfuldt i hænderne.>]] },
+<Han gnider sig forventningsfuldt i hænderne.>]],
+progress = "<Ragged John niver dig.>",
+done = [[Det her bliver den bedste øl nogensinde!
+
+Hva, hvad troede du, jeg skulle bruge det til? Gift eller sådan noget??
+
+Skøre unger ...]] },
 
 [8430] = { en = "Battle of Warsong Gulch", title = "Slaget om Warsong Gulch",
 objective = "Bring 3 af Warsong Gulchs æresmærker til en Horde Warbringer uden for slagmarkerne.",
 text = [[Slaget i Warsong Gulch mod Silverwing Sentinels er af stor betydning. Under dække af at beskytte en skov, der ikke er deres, prøver Alliancen at tage en af Hordens største kilder til tømmer fra os.
 
-Lad det ikke ske, {navn}! Kom tilbage til mig med bevis på, at du har tjent Horden med ære!]] },
+Lad det ikke ske, {navn}! Kom tilbage til mig med bevis på, at du har tjent Horden med ære!]],
+progress = [[Slaget i Warsong Gulch mod Silverwing Sentinels er af stor betydning. Under påskud af at beskytte en skov, der ikke tilhører dem, vil Alliancen nægte Horden en af vores største kilder til tømmer.
+
+Lad det ikke ske, {navn}! Kom tilbage til mig med bevis på, at du har tjent Horden på værdig vis!]],
+done = "Fremragende! Du har vist dit værd ved at forsvare vores folk i Warsong Gulch! Måtte ordet om din ære nå vidt omkring i vores lande." },
 })
