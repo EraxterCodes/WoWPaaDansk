@@ -6,9 +6,9 @@ An addon that puts World of Warcraft: Forever into Danish. Spells, talents, item
 quests, translated with a bit of fantasy: Arcane Shot is *Mystisk Skud*, Blink is *Vips*, and
 Cheap Shot is *Under Bæltestedet*.
 
-The translation is made with AI, using the vocabulary of Danish tabletop roleplaying games in the
-Dungeons & Dragons tradition: a spellbook is a *trolddomsbog*, a ghoul is a *ligæder* and a
-treant is an *oldetræ*.
+Azeroth is full of dragons, dungeons and questionable loot, and Danish roleplayers already have good words for all of it. So that is where ours come from. The translation is made with AI that has been fed trusted Danish roleplaying rulebooks in the Dungeons & Dragons tradition, such as [Cairn](https://da.cairnrpg.com/srd/) and [Dyb & Drager](https://regler.dybogdrager.dk/), instead of being left to translate word for word like a robot.
+
+That is how a spellbook becomes a *trolddomsbog*, a ghoul a *ligæder* and a treant an *oldetræ*. The same English word gets the same Danish word everywhere, and players' suggestions are added along the way.
 
 The game client must run in English. Hold Alt before you point at something to read the original.
 In the quest log, untick *Dansk* at the top of a quest to read it in English.
