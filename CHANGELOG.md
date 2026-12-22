@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.37.0
+
+- 41 quests: those that start in the Hinterlands
+
 ## 0.36.0
 
 - Quests that start in Stranglethorn Vale are now in Danish (225 quests), Nesingwary's hunts and the Zul'Gurub quests included.
