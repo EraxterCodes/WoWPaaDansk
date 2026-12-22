@@ -49,6 +49,7 @@ Data\Greens.lua
 Data\Enchants.lua
 Data\Quests.lua
 Data\Quests\Tirisfal.lua
+Data\Quests\Silverpine.lua
 Tooltips.lua
 Quests.lua
 Windows.lua
