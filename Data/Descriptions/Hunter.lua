@@ -52,6 +52,6 @@ ns.AddDescriptions({
     ["Increases your chance to hit with your Trap and Feign Death abilities by #%."] = "Øger chancen for, at dine fælder og {Feign Death} lykkes, med {1}%.",
     ["Increases your total Health by #%."] = "Øger dit samlede liv med {1}%.",
     ["Reduces the cooldown of your Trap and Deterrence abilities by #%."] = "Nedkølingen på dine fælder og {Deterrence} er {1}% kortere.",
-    ["Attempts to remove # Frenzy effect from an enemy creature."] = "Forsøger at fjerne {1} vanvidsvirkning fra et fjendtligt væsen.",
+    ["Attempts to remove # Frenzy effect from an enemy creature."] = "Forsøger at fjerne {1} raserivirkning fra et fjendtligt væsen.",
     ["Increases the damage done by your pets and hawks by #%."] = "Dine kæledyr og høge giver {1}% mere skade.",
 })

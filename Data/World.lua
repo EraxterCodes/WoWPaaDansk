@@ -106,7 +106,7 @@ ns.AddItems({
     ["Flamberge"] = "Flammesværd", ["Flaring Baton"] = "Flakkende Taktstok",
     ["Flawless Diamond Solitaire"] = "Fejlfri Diamantsolitaire", ["Flesh Carver"] = "Kødudskærer",
     ["Flesh Piercer"] = "Kødgennemborer", ["Force of the Hippogryph"] = "Hippogriffens Kraft",
-    ["Formal Dangui"] = "Fin Dangui", ["Francisca"] = "Franciska", ["Frenzied Striker"] = "Vanvittig Angriber",
+    ["Formal Dangui"] = "Fin Dangui", ["Francisca"] = "Franciska", ["Frenzied Striker"] = "Rasende Angriber",
     ["Friar's Robes of the Light"] = "Broderens Lysrober",
     ["Frostwolf Insignia Rank 1"] = "Frostwolf-hæderstegn Rang 1",
     ["Frostwolf Insignia Rank 2"] = "Frostwolf-hæderstegn Rang 2",

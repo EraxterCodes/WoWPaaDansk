@@ -205,7 +205,7 @@ ns.AddItems({
     ["Forest Spider Webbing"] = "Skovedderkoppespind", ["Forked Tongue"] = "Kløftet Tunge",
     ["Enchant Weapon - Unholy"] = "Fortryl Våben - Vanhelligt", ["Fractured Canine"] = "Brækket Hjørnetand",
     ["Fractured Elemental Bracer"] = "Brækket Elementararmskinne",
-    ["Frenzied Dragonflight Molt"] = "Ham fra Vildt Drageflugt", ["Frog Leg Stew"] = "Frølårsgryde",
+    ["Frenzied Dragonflight Molt"] = "Ham fra Rasende Drageflugt", ["Frog Leg Stew"] = "Frølårsgryde",
     ["Frost Ram"] = "Frostvædder", ["Frozen Eggs"] = "Frosne Æg", ["Furen's Instructions"] = "Furens Vejledning",
     ["Furen's Notes"] = "Furens Notater",
     ["Gadgetzan Water Co. Care Package"] = "Forsyningspakke fra Gadgetzan Vand A/S",

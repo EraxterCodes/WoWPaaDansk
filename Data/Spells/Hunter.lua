@@ -36,7 +36,7 @@ ns.AddSpells({
     ["Focused Fire"] = "Koncentreret Beskydning", ["Pathfinding"] = "Stifinder",
     ["Bestial Swiftness"] = "Bæstets Hurtighed", ["Unleashed Fury"] = "Udløst Raseri",
     ["Spirit Bond"] = "Åndebånd", ["Intimidation"] = "Skræmsel", ["Bestial Discipline"] = "Bæstets Disciplin",
-    ["Frenzy"] = "Vanvid", ["Bestial Wrath"] = "Bæstets Vrede", ["Hawk Eye"] = "Høgeblik",
+    ["Frenzy"] = "Raseri", ["Bestial Wrath"] = "Bæstets Vrede", ["Hawk Eye"] = "Høgeblik",
     ["Lethal Attacks"] = "Dødelige Angreb", ["Lethal Shots"] = "Dødelige Skud",
     ["Improved Stings"] = "Forbedrede Stik", ["Careful Aim"] = "Rolig Hånd", ["Rapid Killing"] = "Hurtige Drab",
     ["Lone Wolf"] = "Ensom Ulv", ["Mortal Shots"] = "Dræberskud", ["Rapid Recuperation"] = "Hurtig på Benene",

@@ -32,7 +32,7 @@ ns.AddSpells({
     ["Shredding Attacks"] = "Sønderrivende Angreb", ["Savage Fury"] = "Vildt Raseri",
     ["Feral Charge"] = "Rovdyrspring", ["Sharpened Claws"] = "Hvæssede Klør",
     ["Predatory Strikes"] = "Rovdyrhug", ["Predatory Discipline"] = "Rovdyrdisciplin",
-    ["Blood Frenzy"] = "Blodvanvid", ["Leader of the Pack"] = "Flokkens Leder",
+    ["Blood Frenzy"] = "Blodets Raseri", ["Leader of the Pack"] = "Flokkens Leder",
     ["Natural Instinct"] = "Naturligt Instinkt", ["Rend and Tear"] = "Flæns og Flå",
     ["Natural Reaction"] = "Naturlig Reaktion", ["Shifting Power"] = "Skiftende Kraft", ["Berserk"] = "Bersærk",
     ["Nature's Focus"] = "Naturens Fokus", ["Heart of the Wild"] = "Vildnissets Hjerte",

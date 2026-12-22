@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.29.1
+
+- Frenzy is now Raseri instead of Vanvid, in the hunter pet talent, its description and the items. Enrage is still Raserianfald.
+- To keep names apart, Blood Frenzy is Blodets Raseri (Blood Fury is Blodraseri) and the Frenzy Potions are Raseriets Drik (Rage Potion is Raseridrik).
+
 ## 0.29.0
 
 - 71 quests from Duskwood: the Night Watch, Abercrombie and the Embalmer, the legend of Stalvan, Morbent Fel and the worgen.
