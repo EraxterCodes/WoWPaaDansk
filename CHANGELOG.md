@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.42.0
+
+- 75 quests that start in Western Plaguelands
+
 ## 0.41.0
 
 - 104 quests that start in Felwood
