@@ -763,7 +763,7 @@ Jeg har fået befaling om at give dig noget, der kan hjælpe dig i denne kamp. B
 objective = "Saml Incendius' incendicit, Emberseers glød og Cynders' slagge samt et helligt fyrfad, og bring dem til Bodley i Blackrock Mountain.",
 text = [[For at kunne kalde Lord Valthalak må vi først samle de to sidste tredjedele af amuletten. Til det skal vi bruge et fyrfad og nogle særlige kul at brænde i det.
 
-Der er tre ildens adelsmænd, der har, hvad vi mangler: Lord Incendius i Blackrock Depths, Pyroguard Emberseer i Blackrock Spire og The Duke of Cynders i Silithus. Tag et stykke af resterne fra hver af dem, og vend så tilbage til mig med et helligt fyrfad, som du kan købe af the Argent Dawn, hvis du er Honored hos dem.]],
+Der er tre ildens adelsmænd, der har, hvad vi mangler: Lord Incendius i Blackrock Depths, Pyroguard Emberseer i Blackrock Spire og The Duke of Cynders i Silithus. Tag et stykke af resterne fra hver af dem, og vend så tilbage til mig med et helligt fyrfad, som du kan købe af the Argent Dawn, hvis du er {Honored} hos dem.]],
 progress = [[Det var vores dårskab ... vores undergang, at vi tog det sidste job. Hvis bare vi ikke var kommet til at stjæle Lord Valthalaks ånd, som var i amuletten. Hvis bare der ikke havde været nogen i vores lejesoldatflok, der var så grådige, at de delte den mellem sig. Så ville jeg være i live i dag og måske skylle en øl ned eller kaste et af mine børn op i luften.
 
 {navn}, lad ikke begærligheden hos de uværdige i vores gamle lejesoldatkompagni blive din undergang også.]],

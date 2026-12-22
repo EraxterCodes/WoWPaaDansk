@@ -1559,7 +1559,7 @@ Nå, men øjet er klar til at nå sin fulde kraft. Giv det til mig.]],
 done = "Slå dem alle ned, og lad Hakkar sortere dem ..." },
 
 [8056] = { en = "Paragons of Power: The Augur's Bracers", title = "Magtens klenodier: Varslerens armskinner",
-objective = [[Bring Maywiki of Zuldazar en Primal Hakkari Armsplint. Dit omdømme hos the Zandalar Tribe skal også være mindst Friendly.
+objective = [[Bring Maywiki of Zuldazar en Primal Hakkari Armsplint. Dit omdømme hos the Zandalar Tribe skal også være mindst {Friendly}.
 
 Maywiki of Zuldazar holder til på Yojamba Isle i Stranglethorn Vale.]],
 text = [[Vores stammes varslere bliver æret for deres gave, det guddommelige syn, ja mand. De er ikke heksedoktorer. De bruger deres tid på at kaste knogler eller læse i blade efter indsigt, ikke på at forhekse folk. Som shaman ved du allerede noget om varslernes kraft. Vi zandalarer sætter pris på den indsigt, de giver stammen.
@@ -1569,7 +1569,7 @@ progress = "Har du de Magtens klenodier fra Zul'Gurub, jeg skal bruge? De armski
 done = "Det ser ud til, at du har lidt zandalarisk varsler i dig. Vi kender til det, du har gjort i Zul'Gurub for os, mand. Disse Magtens klenodier vil hjælpe Zandalar-stammen langt på vej, og det er en stamme, du nu kan kalde dine venner. Tag disse armskinner, {navn}. Du har mere end fortjent dem!" },
 
 [8057] = { en = "Paragons of Power: The Haruspex's Bracers", title = "Magtens klenodier: Indvoldstyderens armskinner",
-objective = [[Bring Maywiki of Zuldazar en Primal Hakkari Stanchion. Dit omdømme hos the Zandalar Tribe skal også være mindst Friendly.
+objective = [[Bring Maywiki of Zuldazar en Primal Hakkari Stanchion. Dit omdømme hos the Zandalar Tribe skal også være mindst {Friendly}.
 
 Maywiki of Zuldazar holder til på Yojamba Isle i Stranglethorn Vale.]],
 text = [[En indvoldstyder er et vigtigt medlem af vores stamme, og det er klogt at lytte til deres varsler. De taler med dyrene og ofrer dem til ånderne, når det er nødvendigt, og sådan giver de os guddommelig vejledning. I gamle dage gav indvoldstyderens indsigt og visdom os en fordel i krigene mod Gurubashis splittede stammer.
@@ -1579,7 +1579,7 @@ progress = "Har du Magtens klenodier fra Zul'Gurub? De armskinner er umagen vær
 done = [[Ah, jeg kan mærke kraften, der kommer fra disse Magtens klenodier, {navn}. Du har vist dig at være en, vi i stammen kan kalde "ven". En aftale er en aftale, {navn} ... se kraften i indvoldstyderens armskinner!]] },
 
 [8058] = { en = "Paragons of Power: The Vindicator's Armguards", title = "Magtens klenodier: Hævnerens armbeskyttere",
-objective = [[Bring Jin'rokh the Breaker en Primal Hakkari Armsplint. Dit omdømme hos the Zandalar Tribe skal også være mindst Friendly.
+objective = [[Bring Jin'rokh the Breaker en Primal Hakkari Armsplint. Dit omdømme hos the Zandalar Tribe skal også være mindst {Friendly}.
 
 Jin'rokh the Breaker holder til på Yojamba Isle i Stranglethorn Vale.]],
 text = [[Hævn er magt. Zandalars hævner er den magt. Stammen har mange fjender. Hævneren giver dem igen. Ingen forbrydelse mod os går ustraffet hen. Hævneren fuldbyrder straffen. Vores fjender frygter vores hævn. Det bør de. Det vil de altid gøre.
@@ -1591,7 +1591,7 @@ done = [[Du har taget megen hævn i dag. Du har taget hævnerens ansigt på. Du 
 Tag dette. Det giver næring til din hævn i fremtiden. Du er nu en ven af Zandalar.]] },
 
 [8059] = { en = "Paragons of Power: The Demoniac's Wraps", title = "Magtens klenodier: Den dæmonbesattes armbind",
-objective = [[Bring Al'tabim the All-Seeing en Primal Hakkari Stanchion. Dit omdømme hos the Zandalar Tribe skal også være mindst Friendly.
+objective = [[Bring Al'tabim the All-Seeing en Primal Hakkari Stanchion. Dit omdømme hos the Zandalar Tribe skal også være mindst {Friendly}.
 
 Al'tabim the All-Seeing holder til på Yojamba Isle i Stranglethorn Vale.]],
 text = [[Heksemestre betræder farlig grund, når de har med dæmoner at gøre, men vores dæmonbesatte går et skridt videre. Gennem et ældgammelt og mystisk ritual lader de en dæmon træde ind i deres væsen. Men i stedet for at lade den besætte dem gør de dæmonen til slave indefra og suger bæstets kraft til sig, så de selv kan befale over den. Det er en bedrift, som kun få nogensinde mestrer.
@@ -1601,7 +1601,7 @@ progress = "Er du vendt tilbage med Magtens klenodier? Besejrer du Hakkars djæv
 done = "Godt gået ... uden tvivl måtte de lide i de frygteligste pinsler, før de opgav Magtens klenodier. Tag dette, den dæmonbesattes armbind. Det er lavet af den mægtige mojo, der bruges til at tilkalde den dæmonbesattes bytte, og er et stærkt redskab på din vej til magt." },
 
 [8060] = { en = "Paragons of Power: The Illusionist's Wraps", title = "Magtens klenodier: Illusionistens armbind",
-objective = [[Bring Al'tabim the All-Seeing Primal Hakkari Bindings. Dit omdømme hos the Zandalar Tribe skal også være mindst Friendly.
+objective = [[Bring Al'tabim the All-Seeing Primal Hakkari Bindings. Dit omdømme hos the Zandalar Tribe skal også være mindst {Friendly}.
 
 Al'tabim the All-Seeing holder til på Yojamba Isle i Stranglethorn Vale.]],
 text = [[Magikere i vores stamme er kendt som illusionister. De bruger mægtig mojo i deres besværgelser og forvirrer og forvilder ofte stammens fjender!
@@ -1617,7 +1617,7 @@ done = [[Imponerende ... kunne du mærke mojoen strømme gennem dem? Magtens kle
 Du har gjort det godt i dag. Du har nu en ven i Zandalar. Derfor får du her de illusionistens armbind, jeg lovede!]] },
 
 [8061] = { en = "Paragons of Power: The Confessor's Wraps", title = "Magtens klenodier: Skriftefaderens armbind",
-objective = [[Bring Al'tabim the All-Seeing en Primal Hakkari Stanchion. Dit omdømme hos the Zandalar Tribe skal også være mindst Friendly.
+objective = [[Bring Al'tabim the All-Seeing en Primal Hakkari Stanchion. Dit omdømme hos the Zandalar Tribe skal også være mindst {Friendly}.
 
 Al'tabim the All-Seeing holder til på Yojamba Isle i Stranglethorn Vale.]],
 text = [[Vi zandalarer giver magt til dem, der taler med guddommelig myndighed. Vores præster er mere end blot helbredere, de er vores skriftefædre. Det onde kommer både fra trusler udefra, som Hakkar, og inde fra stammen selv. Vores skriftefædre er dommerne iblandt os og bevarer os fra det samme onde, der fortærede Gurubashi indefra.
@@ -1627,7 +1627,7 @@ progress = "Tilbage fra Zul'Gurub, hvad? Er det lykkedes dig at hente Magtens kl
 done = "Fremragende, {navn}! Det var ingen lille bedrift at bringe mig dem. Uden tvivl har du i dag været vores stammes skriftefader og bevaret os mod truslen fra Hakkar. Disse armbind passer sig for en ven af stammen som dig!" },
 
 [8062] = { en = "Paragons of Power: The Predator's Bracers", title = "Magtens klenodier: Rovjægerens armskinner",
-objective = [[Bring følgende Magtens klenodier fra Zul'Gurub til Falthir the Sightless: Primal Hakkari Bindings. Dit omdømme hos the Zandalar Tribe skal også være mindst Friendly.
+objective = [[Bring følgende Magtens klenodier fra Zul'Gurub til Falthir the Sightless: Primal Hakkari Bindings. Dit omdømme hos the Zandalar Tribe skal også være mindst {Friendly}.
 
 Falthir the Sightless holder til på Yojamba Isle i Stranglethorn Vale.]],
 text = [[I de mørke tider efter Gurubashi-rigets fald brugte Zandalars rovjægere deres dygtighed til at skaffe stammen føde. Jægere hævder at være meget som vores stammes rovjægere. At søge jagten er at rumme rovjægerens væsen, ja. Men din jagt i Zul'Gurub vil vise os, hvordan du virkelig klarer dig blandt vores fineste rovjægere.
@@ -1662,7 +1662,7 @@ Tal med Sprogger. Han var min kok på Smotts' Revenge og overlevede det sidste a
 done = "Hej hej, {navn}. Kaptajnen siger, at du går efter Negolash, hva'?" },
 
 [8063] = { en = "Paragons of Power: The Madcap's Bracers", title = "Magtens klenodier: Vovehalsens armskinner",
-objective = [[Bring Falthir the Sightless en Primal Hakkari Armsplint. Dit omdømme hos the Zandalar Tribe skal også være mindst Friendly.
+objective = [[Bring Falthir the Sightless en Primal Hakkari Armsplint. Dit omdømme hos the Zandalar Tribe skal også være mindst {Friendly}.
 
 Falthir the Sightless holder til på Yojamba Isle i Stranglethorn Vale.]],
 text = [[Zandalars vovehalse ligner slyngler, men frem for alt omfavner de vanviddet ... kaosset ... tilværelsens uforudsigelighed. De var en rædsel at se på slagmarken og såede forvirringens og ødelæggelsens frø blandt vores fjender i de vilde tider, efter at stammerne blev splittet. Uden dem var vi her ikke i dag.
@@ -1672,7 +1672,7 @@ progress = "Søg vanviddet inde i Zul'Gurub, og overgå det med dit eget, {navn}
 done = "Godt gået, {navn} ... dine bedrifter i Zul'Gurub har givet dig ret til at kalde Zandalar-stammen din ven. Jeg tager mig af klenodierne. Tag imod denne belønning for din indsats!" },
 
 [8064] = { en = "Paragons of Power: The Haruspex's Belt", title = "Magtens klenodier: Indvoldstyderens bælte",
-objective = "Bring Maywiki of Zuldazar et Primal Hakkari Sash. Maywiki of Zuldazar holder til på Yojamba Isle i Stranglethorn Vale. Du skal også være Honored hos Zandalar.",
+objective = "Bring Maywiki of Zuldazar et Primal Hakkari Sash. Maywiki of Zuldazar holder til på Yojamba Isle i Stranglethorn Vale. Du skal også være {Honored} hos Zandalar.",
 text = [[Vi zandalarer kender ikke til druidernes veje. Naturen skal formes efter vores behov, ikke omvendt. Alligevel er indvoldstyderen den af os, der er mest i pagt med naturen, og sådan bør det være. At give slip på et dyrs ånd er at vide, hvad det vil sige at være et af dem. Det er naturens virkelige kraft.
 
 Bring mig et offer af Magtens klenodier inde fra Zul'Gurub, og vis os dit værd. Gør det, så giver jeg dig noget mægtigt: et bælte, som mange af Zandalars indvoldstydere bruger.
@@ -1682,7 +1682,7 @@ progress = "Har du de Magtens klenodier fra Zul'Gurub, jeg skal bruge? Indvoldst
 done = "Jeg takker dig. Kraften, der slumrer i disse ting, er en skat i sig selv, det kan du tro. Du har ikke blot gjort, som jeg bad dig om, du har også vist dig ærefuld over for os i stammen. Som lovet er her din belønning!" },
 
 [8065] = { en = "Paragons of Power: The Haruspex's Tunic", title = "Magtens klenodier: Indvoldstyderens tunika",
-objective = "Bring Maywiki of Zuldazar en Primal Hakkari Tabard. Maywiki of Zuldazar holder til på Yojamba Isle i Stranglethorn Vale. Du skal også være Revered hos Zandalar.",
+objective = "Bring Maywiki of Zuldazar en Primal Hakkari Tabard. Maywiki of Zuldazar holder til på Yojamba Isle i Stranglethorn Vale. Du skal også være {Revered} hos Zandalar.",
 text = [[Det største symbol på en indvoldstyders kraft er det, de bærer, {navn}. Tunikaen står for båndet mellem dem selv og den guddommelige visdom, de søger. Ofte væves dele af de dyr, de ofrer, ind i tunikaen. Det minder dem om deres bånd til gaverne.
 
 Bring mig et offer af Magtens klenodier inde fra Zul'Gurub, og vis os dit værd. Gør det, så er en tunika, der drypper af en indvoldstyders sande kraft, din.]],
@@ -1690,7 +1690,7 @@ progress = "Har du de nødvendige Magtens klenodier fra Zul'Gurub? Indvoldstyder
 done = "Imponerende ... du har samlet de Magtens klenodier, der skulle til, {navn}. Dine bedrifter i Zul'Gurub for Zandalar er legendariske. Fra nu af bliver du æret i stammen. Her er din tunika, mægtige {klasse}!" },
 
 [8066] = { en = "Paragons of Power: The Predator's Belt", title = "Magtens klenodier: Rovjægerens bælte",
-objective = [[Bring følgende Magtens klenodier fra Zul'Gurub til Falthir the Sightless: et Primal Hakkari Shawl. Dit omdømme hos the Zandalar Tribe skal også være mindst Honored.
+objective = [[Bring følgende Magtens klenodier fra Zul'Gurub til Falthir the Sightless: et Primal Hakkari Shawl. Dit omdømme hos the Zandalar Tribe skal også være mindst {Honored}.
 
 Falthir the Sightless holder til på Yojamba Isle i Stranglethorn Vale.]],
 text = [[En rovjæger ved, hvordan man lister sig ind på sit bytte, men den, der har held med sig, ved, hvordan man slår til, når man er tæt på. Du må mestre begge dele for at have en chance i Zul'Gurub ... og for at blive som Zandalars rovjægere.
@@ -1702,7 +1702,7 @@ done = [[Jeg sansede din ankomst øjeblikke før, {navn}, men det var ikke let. 
 Du skal have ros og belønning for din sejr. Du er æret i stammen, og du er værdig til at bære rovjægerens bælte.]] },
 
 [8067] = { en = "Paragons of Power: The Predator's Mantle", title = "Magtens klenodier: Rovjægerens skulderkåbe",
-objective = [[Bring følgende Magtens klenodier fra Zul'Gurub til Falthir the Sightless: en Primal Hakkari Aegis. Dit omdømme hos the Zandalar Tribe skal også være mindst Revered.
+objective = [[Bring følgende Magtens klenodier fra Zul'Gurub til Falthir the Sightless: en Primal Hakkari Aegis. Dit omdømme hos the Zandalar Tribe skal også være mindst {Revered}.
 
 Falthir the Sightless holder til på Yojamba Isle i Stranglethorn Vale.]],
 text = [[Vi zandalarer sætter pris på det, vi bærer, som et symbol på vores bedrifter. Man behøver ikke at kunne se, hvad nogen bærer, for at sanse, hvad der strømmer fra det. Kraft går ud over synet. Sådan er den zandalariske rovjægers klæder, og højest skatter de deres skulderkåbe. Den hjælper med at skjule dem ... og med at gøre dem bemærket, når de ønsker det.
@@ -1712,7 +1712,7 @@ progress = "Har dine angreb i Zul'Gurub båret frugt, {navn}? Først når du har
 done = "Sejr ... du skal æres højt i stammen, {navn}. Det var ingen lille bedrift at skaffe de Magtens klenodier, der skulle til skulderkåben, men du klarede det som vores mest dødbringende rovjægere. Du har fortjent din plads iblandt dem, og du har i sandhed fortjent retten til at bære deres skulderkåbe." },
 
 [8068] = { en = "Paragons of Power: The Illusionist's Mantle", title = "Magtens klenodier: Illusionistens skulderkåbe",
-objective = [[Bring Al'tabim the All-Seeing et Primal Hakkari Shawl. Dit omdømme hos the Zandalar Tribe skal også være mindst Honored.
+objective = [[Bring Al'tabim the All-Seeing et Primal Hakkari Shawl. Dit omdømme hos the Zandalar Tribe skal også være mindst {Honored}.
 
 Al'tabim the All-Seeing holder til på Yojamba Isle i Stranglethorn Vale.]],
 text = [[Magi er en rå, oprindelig kraft, der formes af dem, der er stærke nok til det. Mojo er vores forlængelse af den kraft, og en af de stærkeste måder at bruge den på er illusionen. Hvordan kan man håbe på at vinde over en fjende, der slet ikke er der? Vi zandalarer kender kraften i det, og derfor har illusionister en æresplads i stammen.
@@ -1724,7 +1724,7 @@ done = [[Sejr! Fra nu af skal du æres i stammen! Zul'Gurub har sandelig smagt Z
 Med stammens velsignelse, tag den zandalariske illusionists skulderkåbe. Må den tjene dig godt.]] },
 
 [8069] = { en = "Paragons of Power: The Illusionist's Robes", title = "Magtens klenodier: Illusionistens rober",
-objective = [[Bring Al'tabim the All-Seeing en Primal Hakkari Kossack. Dit omdømme hos the Zandalar Tribe skal også være mindst Revered.
+objective = [[Bring Al'tabim the All-Seeing en Primal Hakkari Kossack. Dit omdømme hos the Zandalar Tribe skal også være mindst {Revered}.
 
 Al'tabim the All-Seeing holder til på Yojamba Isle i Stranglethorn Vale.]],
 text = [[Stammen viser rang og magt gennem det, vi bærer. Vores klæder er lavet af de fineste materialer og flettet sammen med den mojo, der gør os mægtige. Illusionister er ingen undtagelse. Deres rober siges at rumme selve illusionens væsen i deres udseende. Legenden siger, at deres ældgamle rober aldrig så ens ud to gange.
@@ -1734,7 +1734,7 @@ progress = "Er du vendt tilbage med de Magtens klenodier, vi har brug for? Jeg v
 done = "Endelig en, der er værdig til at bære illusionistens robe! Din sejr i Zul'Gurub har sikret dig stammens ærefrygt i mange tider fremover. Bær den med stolthed, {navn}!" },
 
 [8070] = { en = "Paragons of Power: The Confessor's Bindings", title = "Magtens klenodier: Skriftefaderens håndledsbind",
-objective = [[Bring Al'tabim the All-Seeing et Primal Hakkari Sash. Dit omdømme hos the Zandalar Tribe skal også være mindst Honored.
+objective = [[Bring Al'tabim the All-Seeing et Primal Hakkari Sash. Dit omdømme hos the Zandalar Tribe skal også være mindst {Honored}.
 
 Al'tabim the All-Seeing holder til på Yojamba Isle i Stranglethorn Vale.]],
 text = [[Kort efter Gurubashis fald var vi zandalarer lige ved at lide et endeligt nederlag til det onde i vores egen stamme. Da trådte skriftefædrene frem iblandt os og bevarede stammen ved at forvise dem, der ville ødelægge deres egne. De holder os ikke kun i pagt med ånderne, de bevarer også kødet.
@@ -1746,7 +1746,7 @@ done = [[Sejr! De her vil hjælpe os langt på vej med at opbygge vores magt mod
 Du har vundet ære hos stammen i dag, {navn}. Tag disse, skriftefaderens håndledsbind, som et symbol på vores tak.]] },
 
 [8071] = { en = "Paragons of Power: The Confessor's Mantle", title = "Magtens klenodier: Skriftefaderens skulderkåbe",
-objective = [[Bring Al'tabim the All-Seeing en Primal Hakkari Aegis. Dit omdømme hos the Zandalar Tribe skal også være mindst Revered.
+objective = [[Bring Al'tabim the All-Seeing en Primal Hakkari Aegis. Dit omdømme hos the Zandalar Tribe skal også være mindst {Revered}.
 
 Al'tabim the All-Seeing holder til på Yojamba Isle i Stranglethorn Vale.]],
 text = [[Zandalars skriftefædre bærer alle en særlig skulderkåbe, der viser, at de er stammens bevarere. Skulderkapperne er vævet med mægtig mojo, der hjælper dem med at dømme dem, der truer vores stamme. Som præst må også du bruge din tid på at dømme, hvem der er værdig, og hvem der ikke er. En sådan skulderkåbe ville bestemt være en velsignelse for dig.
@@ -1756,7 +1756,7 @@ progress = "Har du Magtens klenodier fra Zul'Gurub?",
 done = "Godt gået, {navn}. Hakkars håndlangere har sandelig mærket Zandalars gengældelse i dag takket være dig. Dine handlinger har givet dig en varig æresplads i stammen. Med vores velsignelse, tag denne skriftefaders skulderkåbe som din egen!" },
 
 [8072] = { en = "Paragons of Power: The Madcap's Mantle", title = "Magtens klenodier: Vovehalsens skulderkåbe",
-objective = [[Bring Falthir the Sightless en Primal Hakkari Girdle. Dit omdømme hos the Zandalar Tribe skal også være mindst Honored.
+objective = [[Bring Falthir the Sightless en Primal Hakkari Girdle. Dit omdømme hos the Zandalar Tribe skal også være mindst {Honored}.
 
 Falthir the Sightless holder til på Yojamba Isle i Stranglethorn Vale.]],
 text = [[En af Zandalars legendariske vovehalse var Khar'vaxal the Cracked. Legenden siger, at da Kar'xavan for første gang mødte stammens fjender, brugte han sin skulderkåbe, der var vævet med selve "vanviddets væv". Hans skikkelse var hyllet ikke kun i kappen, men også i hans to dolkes blændende fart. I dag skatter vovehalse deres skulderkåbe som et tegn på deres plads i stammen.
@@ -1768,7 +1768,7 @@ Legenden om Khar'vaxal the Cracked minder os i dag om, at ingen fjende, uanset h
 done = "Sejren er vores i dag takket være det vanvid, du har sået blandt vores fælles fjender! Du skal æres i Zandalar, og der er ingen bedre måde at vise taknemmelighed for dine gerninger på end at give dig vovehalsens skulderkåbe!" },
 
 [8073] = { en = "Paragons of Power: The Madcap's Tunic", title = "Magtens klenodier: Vovehalsens tunika",
-objective = [[Bring Falthir the Sightless en Primal Hakkari Aegis. Dit omdømme hos the Zandalar Tribe skal også være mindst Revered.
+objective = [[Bring Falthir the Sightless en Primal Hakkari Aegis. Dit omdømme hos the Zandalar Tribe skal også være mindst {Revered}.
 
 Falthir the Sightless holder til på Yojamba Isle i Stranglethorn Vale.]],
 text = [[Mine øjne svigtede mig for længe siden, men jeg savner dem ikke. Selv i en stamme som vores, hvor klæder viser rang og formål, udstråler de stærkeste klæder en kraft, som simple øjne ikke kan se. Den zandalariske vovehals' skattede tunika er ingen undtagelse. Den udstråler den rå kraft af kaos og vanvid, som de kan lede.
@@ -1778,7 +1778,7 @@ progress = "Velkommen tilbage til øen, {navn} ... er du vendt sejrrigt hjem med
 done = "Imponerende ... i dag har du udrettet, hvad få troede var muligt. Din æresplads i stammen er sikret for livet, {navn}. Du har fortjent retten til at iføre dig vovehalsens tunika. Gør det med vores velsignelse." },
 
 [8074] = { en = "Paragons of Power: The Augur's Belt", title = "Magtens klenodier: Varslerens bælte",
-objective = [[Bring Maywiki of Zuldazar en Primal Hakkari Girdle. Dit omdømme hos the Zandalar Tribe skal også være mindst Honored.
+objective = [[Bring Maywiki of Zuldazar en Primal Hakkari Girdle. Dit omdømme hos the Zandalar Tribe skal også være mindst {Honored}.
 
 Maywiki of Zuldazar holder til på Yojamba Isle i Stranglethorn Vale.]],
 text = [[Varslere kender elementernes mojo, mand. De bruger den til at føre stammen til hæder. I de mørke dage, efter at Gurubashi-riget flåede sig selv i stykker, førte vores varslere os til vores tilflugtssted i South Seas. De førte os også tilbage hertil, til dalen, lige tilbage til hjertet af det onde, der ulmer i Zul'Gurub.
@@ -1790,7 +1790,7 @@ done = [[Jeg kan lugte det besejrede onde på dig, {navn}. Det er en sød duft, 
 Jeg ved, at det ikke er nogen lille bedrift at bringe mig de Magtens klenodier, der kræves for bæltet. Dine gerninger har ikke kun æret stammen, de har også givet dig selv ære i min stamme. Værsgo, tag varslerens bælte, og bær det som dit eget!]] },
 
 [8075] = { en = "Paragons of Power: The Augur's Hauberk", title = "Magtens klenodier: Varslerens brynje",
-objective = [[Bring Maywiki of Zuldazar en Primal Hakkari Tabard. Dit omdømme hos the Zandalar Tribe skal også være mindst Revered.
+objective = [[Bring Maywiki of Zuldazar en Primal Hakkari Tabard. Dit omdømme hos the Zandalar Tribe skal også være mindst {Revered}.
 
 Maywiki of Zuldazar holder til på Yojamba Isle i Stranglethorn Vale.]],
 text = [[Zandalars varslere bærer alle et særligt bryststykke, der kaldes en brynje. Den er foret med den fineste silke og det fineste stof og flettet med stærke ringe. Den er et symbol ikke kun på deres guddommelighed, men også på deres myndighed, mand. Det er aldrig klogt at krydse en, hvis liv er viet til at tale med ånderne ...
@@ -1802,7 +1802,7 @@ done = [[Jeg ved, hvad du måtte igennem for at bringe mig Magtens klenodier, {n
 Her, tag varslerens brynje, og bær den med stolthed!]] },
 
 [8076] = { en = "Paragons of Power: The Demoniac's Mantle", title = "Magtens klenodier: Den dæmonbesattes skulderkåbe",
-objective = [[Bring Al'tabim the All-Seeing et Primal Hakkari Sash. Dit omdømme hos the Zandalar Tribe skal også være mindst Honored.
+objective = [[Bring Al'tabim the All-Seeing et Primal Hakkari Sash. Dit omdømme hos the Zandalar Tribe skal også være mindst {Honored}.
 
 Al'tabim the All-Seeing holder til på Yojamba Isle i Stranglethorn Vale.]],
 text = [[Den dæmonbesatte søger at være magten selv, ikke blot at eje den. Mere end én af vores dæmonbesatte har tabt kampen mod en dæmon. Men når vores fjender truer os, især i Zul'Gurub, er den kraft, en dæmonbesat kan slippe løs på vores fjender, ofret værd. Vores overlevelse afhænger af, at vi knuser dem, der vil ødelægge os. Det lærte Gurubashi-rigets fald os.
@@ -1814,7 +1814,7 @@ done = [[Godt gået, {navn}. Magtens klenodier fra Zul'Gurub bør minde os om sp
 Brug denne skulderkåbe som en æret allieret af Zandalar ... den vil tjene dig godt.]] },
 
 [8077] = { en = "Paragons of Power: The Demoniac's Robes", title = "Magtens klenodier: Den dæmonbesattes rober",
-objective = [[Bring Al'tabim the All-Seeing en Primal Hakkari Kossack. Dit omdømme hos the Zandalar Tribe skal også være mindst Revered.
+objective = [[Bring Al'tabim the All-Seeing en Primal Hakkari Kossack. Dit omdømme hos the Zandalar Tribe skal også være mindst {Revered}.
 
 Al'tabim the All-Seeing holder til på Yojamba Isle i Stranglethorn Vale.]],
 text = [[Det største symbol på magt i stammen er de klæder, vi bærer i kamp. I en dæmonbesats rober er fint runestof og frygteligt mægtig mojo smeltet sammen til ét stof. Synet af roben siges at vække frygt i sindet hos alle, der ser den ... især de dæmoner, som den dæmonbesatte til sidst vil herske over.
@@ -1828,7 +1828,7 @@ done = [[Imponerende. Din sejr i Zul'Gurub har forsikret os, nej, hele verden, o
 <Al'tabim blinker sigende til dig.>]] },
 
 [8078] = { en = "Paragons of Power: The Vindicator's Belt", title = "Magtens klenodier: Hævnerens bælte",
-objective = [[Bring Jin'rokh the Breaker en Primal Hakkari Girdle. Dit omdømme hos the Zandalar Tribe skal også være mindst Honored.
+objective = [[Bring Jin'rokh the Breaker en Primal Hakkari Girdle. Dit omdømme hos the Zandalar Tribe skal også være mindst {Honored}.
 
 Jin'rokh the Breaker holder til på Yojamba Isle i Stranglethorn Vale.]],
 text = [[Den største hævn venter inde i Zul'Gurub. Hakkar må ikke rejse sig igen. Hakkar ødelagde Gurubashi-riget indefra. Intet offer var nok. Troldene er en skygge af fordums hæder. Jeg ved, at det er Hakkars skyld.
@@ -1842,7 +1842,7 @@ done = [[Hævnerens vej er nu kendt for dig. Du har bragt stammen ære. Du har b
 Hævnerens bælte er dit. Du er sandelig ved at blive ét med hævnerens vej.]] },
 
 [8079] = { en = "Paragons of Power: The Vindicator's Breastplate", title = "Magtens klenodier: Hævnerens brystplade",
-objective = [[Bring Jin'rokh the Breaker en Primal Hakkari Kossack. Dit omdømme hos the Zandalar Tribe skal også være mindst Revered.
+objective = [[Bring Jin'rokh the Breaker en Primal Hakkari Kossack. Dit omdømme hos the Zandalar Tribe skal også være mindst {Revered}.
 
 Jin'rokh the Breaker holder til på Yojamba Isle i Stranglethorn Vale.]],
 text = [[Hævnerens symbol på magt er brystpladen. Den er smedet med mægtig mojo. Den betros kun dem, vi ærer højt. Den er Zandalars symbol på hævn.
@@ -1856,7 +1856,7 @@ done = [[Du skal æres for dine gerninger. Stammen belønner sine helte. Zul'Gur
 Dine gerninger varsler de gerninger, andre vil gøre. De vil se på dig som et tegn på virkelig magt. De vil se på dig som hævnen selv!]] },
 
 [8053] = { en = "Paragons of Power: The Freethinker's Armguards", title = "Magtens klenodier: Fritænkerens armbeskyttere",
-objective = [[Bring Jin'rokh the Breaker Primal Hakkari Bindings. Dit omdømme hos the Zandalar Tribe skal også være mindst Friendly.
+objective = [[Bring Jin'rokh the Breaker Primal Hakkari Bindings. Dit omdømme hos the Zandalar Tribe skal også være mindst {Friendly}.
 
 Jin'rokh the Breaker holder til på Yojamba Isle i Stranglethorn Vale.]],
 text = [[Du er en hedning. Hedninge har en plads i stammen. Hedninge er Zandalars fritænkere. Fritænkere frygter ikke undertrykkelse. Fritænkere dør for det, de tror på. Vi ved, at du ville dø for det, du tror på. Det giver dig vores anerkendelse. Det giver dig en chance for at vise mere.
@@ -1872,7 +1872,7 @@ done = [[Du gør meget for at ære os. Dine hænder drypper af blodet fra Hakkar
 Bær disse armskinner. Det er fritænkerens armbeskyttere. Det er det, jeg mener med virkelig magt.]] },
 
 [8054] = { en = "Paragons of Power: The Freethinker's Belt", title = "Magtens klenodier: Fritænkerens bælte",
-objective = [[Bring Jin'rokh the Breaker et Primal Hakkari Shawl. Dit omdømme hos the Zandalar Tribe skal også være mindst Honored.
+objective = [[Bring Jin'rokh the Breaker et Primal Hakkari Shawl. Dit omdømme hos the Zandalar Tribe skal også være mindst {Honored}.
 
 Jin'rokh the Breaker holder til på Yojamba Isle i Stranglethorn Vale.]],
 text = [[Din tro er fremmed for os, hedning. Fortidens zandalarer blev engang stemplet som kættere. Det var, da Gurubashi-riget var stærkt. Hedninge vovede at udfordre Hakkars præst. Dengang blev hedninge jaget og dræbt som skadedyr. De hedninge vaklede aldrig i deres kamp mod Blodguden. Vi ærer den pris, de betalte. De er fritænkerne.
@@ -1886,7 +1886,7 @@ done = [[Din ære i stammen er sikret. Du har mange drab på samvittigheden i Zu
 Dette er fritænkerens bælte. Det er et symbol på ære. Det er mægtig mojo. Det er nu dit.]] },
 
 [8055] = { en = "Paragons of Power: The Freethinker's Breastplate", title = "Magtens klenodier: Fritænkerens brystplade",
-objective = [[Bring Jin'rokh the Breaker en Primal Hakkari Tabard. Dit omdømme hos the Zandalar Tribe skal også være mindst Revered.
+objective = [[Bring Jin'rokh the Breaker en Primal Hakkari Tabard. Dit omdømme hos the Zandalar Tribe skal også være mindst {Revered}.
 
 Jin'rokh the Breaker holder til på Yojamba Isle i Stranglethorn Vale.]],
 text = [[Kampudrustning giver dig magt i stammen. Fritænkerne bliver æret på den måde. De er ildsjæle. De fylder deres brystplader med mægtig mojo. Vakler deres tro over for fjenden, gør deres brystplade det ikke.

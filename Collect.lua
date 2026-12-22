@@ -56,6 +56,22 @@ end
 
 ns.CollectSpell = Spell
 
+-- The descriptions of the factions, and the game's help texts on the reputation tab. The help
+-- texts are only read here; writing to them would make the game refuse protected actions.
+local function Reputation()
+    local function Note(key, text)
+        text = Clean(text)
+        if text and not ns.IsTranslated(text, "line") then Store("reputation", key, text) end
+    end
+    for i = 1, C_Reputation.GetNumFactions() do
+        local faction = C_Reputation.GetFactionDataByIndex(i)
+        if faction then Note(faction.factionID, faction.description) end
+    end
+    for name, text in pairs(_G) do
+        if type(name) == "string" and name:find("^REPUTATION_") and type(text) == "string" then Note(name, text) end
+    end
+end
+
 -- Takes out what has been translated since it was noted, so the file stays small.
 local function Prune()
     local missing = WoWPaaDanskDB.missing
@@ -66,6 +82,9 @@ local function Prune()
         if ns.IsTranslated(spell.name, "spell") and (not spell.text or ns.IsTranslated(spell.text, "line")) then
             missing.spells[id] = nil
         end
+    end
+    for key, text in pairs(missing.reputation or {}) do
+        if ns.IsTranslated(text, "line") then missing.reputation[key] = nil end
     end
     for id, quest in pairs(missing.quests or {}) do
         local known, lacks = ns.quests[id], false
@@ -96,6 +115,7 @@ local function Everything()
     if InCombatLockdown() then return end
     Prune()
     EachSpell(Spell)
+    ns.Safely("collect reputation", Reputation)
     for slot = 1, 19 do Item(GetInventoryItemID("player", slot)) end
     for bag = 0, 5 do
         for slot = 1, C_Container.GetContainerNumSlots(bag) do Item(C_Container.GetContainerItemID(bag, slot)) end

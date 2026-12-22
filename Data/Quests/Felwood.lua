@@ -634,7 +634,7 @@ done = [[Godt klaret, {navn}! Jeg skal sørge for, at dine gerninger bliver kend
 Husk at bringe mig alle de fjer, du finder. Jeg bliver ved med at tage imod dem, så længe det er nødvendigt.]] },
 
 [8470] = { en = "Deadwood Ritual Totem", title = "Deadwoods ritualtotem",
-objective = "Tag Deadwood-ritualtotemmet med ind i Timbermaw Hold, og se, om en af furbolgerne der har brug for det. Timbermaw taler ikke med dig, medmindre dit omdømme hos dem er mindst Neutral.",
+objective = "Tag Deadwood-ritualtotemmet med ind i Timbermaw Hold, og se, om en af furbolgerne der har brug for det. Timbermaw taler ikke med dig, medmindre dit omdømme hos dem er mindst {Neutral}.",
 text = [[Du har fundet et af Deadwood-furbolgernes ritualtotemmer. Selve totemmet er ganske uanseligt lavet, men en følelig fortvivlelse strømmer ud fra det. Findes der en ting, der bedst viser det fordærv, som Deadwood-furbolgerne lider under, må det helt klart være denne.
 
 En af furbolgerne inde i Timbermaw Hold har måske brug for sådan en ting ... det vil sige, hvis du har vundet deres tillid nok til, at de vil tale med dig.]],

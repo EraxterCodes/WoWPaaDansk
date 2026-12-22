@@ -201,7 +201,7 @@ done = [[Endnu en gang beviser du din ære over for os! Jeg skal sørge for, at 
 Husk at bringe mig alle de Winterfall-perler, du finder. For hvert sæt, du bliver ved med at bringe mig, taler jeg din sag over for stammen.]] },
 
 [8471] = { en = "Winterfall Ritual Totem", title = "Winterfalls ritualtotem",
-objective = "Tag Winterfall-ritualtotemmet med ind i Timbermaw Hold, og se, om en af furbolgerne der har brug for det. Timbermaw taler ikke med dig, medmindre dit omdømme hos dem er mindst Neutral.",
+objective = "Tag Winterfall-ritualtotemmet med ind i Timbermaw Hold, og se, om en af furbolgerne der har brug for det. Timbermaw taler ikke med dig, medmindre dit omdømme hos dem er mindst {Neutral}.",
 text = [[Du har fundet et af Winterfall-furbolgernes ritualtotemmer. Selve totemmet er ganske uanseligt lavet, men det synes at udstråle en næsten håndgribelig følelse af gru og fortvivlelse. Bærer mange af Winterfall-furbolgerne virkelig rundt på sådan et, ville det forklare en hel del om deres nuværende tilstand.
 
 En af furbolgerne inde i Timbermaw Hold har måske brug for sådan en ting ... det vil sige, hvis du har vundet deres tillid nok til, at de vil tale med dig.]],
