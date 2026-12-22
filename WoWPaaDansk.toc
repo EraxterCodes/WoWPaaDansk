@@ -83,6 +83,13 @@ Data\Quests\WesternPlaguelands.lua
 Data\Quests\ThunderBluff.lua
 Data\Quests\Darnassus.lua
 Data\Quests\Cities.lua
+Data\Quests\Stormwind.lua
+Data\Quests\Orgrimmar.lua
+Data\Quests\Undercity.lua
+Data\Quests\Tanaris.lua
+Data\Quests\Azshara.lua
+Data\Quests\Winterspring.lua
+Data\Quests\Moonglade.lua
 Tooltips.lua
 Quests.lua
 Windows.lua
