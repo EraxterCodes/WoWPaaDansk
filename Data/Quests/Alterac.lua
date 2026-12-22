@@ -13,7 +13,7 @@ done = [[<Maleb læser dokumenterne.>
 
 De er meget foruroligende, {navn}. Ud fra oplysningerne i disse dokumenter og det, Syndikatet har gjort før, må vi gå ud fra, at den bande halsafskærere har erklæret Southshore krig.]] },
 
-[511] = { en = "Encrypted Letter", title = "Det krypterede brev",
+[511] = { en = "Encrypted Letter", title = "Krypteret brev",
 objective = "Bring det krypterede brev til Loremaster Dibbs i Southshore.",
 text = "Et af brevene på dette bord er krypteret og umuligt at tyde.",
 progress = "Ja, {navn}? Har du et ærinde hos mig?",

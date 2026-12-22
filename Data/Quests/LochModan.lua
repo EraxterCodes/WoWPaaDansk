@@ -427,7 +427,7 @@ text = [[Prospector Agmond stod for vores udgravninger i Badlands mod sydvest. J
 Sidst jeg hørte noget, var Agmond ved den sydligste udgravning i Badlands, et lillebitte sted på den anden side af Angor Fortress. Jeg ville begynde at lede efter ham der.]],
 done = "Dette skelet må være de ulykkelige rester af Agmond. Kroppen er knust og mørbanket, og knoglerne er pillet rene." },
 
-[2500] = { en = "Badlands Reagent Run", title = "På reagensjagt i Badlands",
+[2500] = { en = "Badlands Reagent Run", title = "På reagensjagt i the Badlands",
 objective = "Skaf de reagenser, Ghak Healtouch skal bruge fra Badlands, og vend så tilbage til ham i Thelsamar.",
 text = [[{Klasse}, jeg vil gerne gøre brug af dig. Jeg er en ret kendt alkymist, og jeg søger din hjælp til at skaffe nogle reagenser, der findes ude i Badlands.
 
@@ -481,7 +481,7 @@ Og nu, som lovet, kan du nyde en smag af et af mine stærkere styrkende bryg fra
 
 Er du en dygtig alkymist, kan vi måske gøre lidt flere forretninger sammen. Uanset hvad takker jeg dig for hjælpen!]] },
 
-[2501] = { en = "Badlands Reagent Run II", title = "På reagensjagt i Badlands, del II",
+[2501] = { en = "Badlands Reagent Run II", title = "På reagensjagt i the Badlands II",
 objective = "Brug de tomme undergørerkar på Scorched Guardians, dragerne i Badlands. Når du har fyldt dem, så bring dem til Ghak Healtouch i Thelsamar.",
 text = [[Du har været mig til meget stor hjælp, {navn}. Jeg vil gerne belønne dig med selve opskriften på det bryg, jeg gav dig før, men så må jeg bede dig om en tjeneste, der er ret farlig.
 

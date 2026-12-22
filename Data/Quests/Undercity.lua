@@ -4,12 +4,12 @@ local _, ns = ...
 
 ns.AddQuests({
 [357] = { en = "The Lich's Identity", title = "Lichens identitet",
-objective = "Bring lichens trylleformelbog til Bethor Iceshard i Undercity.",
+objective = "Bring lichens trolddomsbog til Bethor Iceshard i Undercity.",
 text = [[Der bor en lich på øen i Brightwater Lake mod nord. Selvom han har sin frie vilje og er en af De Forladte, tror han, at alle andre udøde er Svøbens slaver, og han lader sine håndlangere angribe enhver, der nærmer sig ham.
 
 Men netop fordi han er en af De Forladte, vil Dronningen have fat i ham. Og er han dygtig til nekromanti, så vil hans viden være ... ganske nyttig for os.
 
-For at finde ud af, hvem han er, og hvad han kan, må jeg se hans trylleformelbog. Snig dig ind i hans lejr, skaf dig bogen, og vend så tilbage til mig.]],
+For at finde ud af, hvem han er, og hvad han kan, må jeg se hans trolddomsbog. Snig dig ind i hans lejr, skaf dig bogen, og vend så tilbage til mig.]],
 progress = "{navn}, har du fået fat i bogen?",
 done = [[Fremragende, {navn}. Jeg vil studere bogen og finde ud af, hvem den lich er. Du har tjent din Dronning godt.
 
@@ -22,7 +22,7 @@ I live var Gunther en dygtig nekromantiker. Han og jeg var venner og våbenbrød
 Hans evner ville være en stor gave til os.]] },
 
 [366] = { en = "Return the Book", title = "Bogen skal hjem",
-objective = "Bring Gunthers trylleformelbog tilbage til ham på øen Gunther's Retreat.",
+objective = "Bring Gunthers trolddomsbog tilbage til ham på øen Gunther's Retreat.",
 text = [[For længe siden var Gunther og jeg venner og elever i Kirin Tor, et selskab af magikere i Dalaran. Det samme var Thule Ravenclaw, der nu er nekromantiker for Svøben.
 
 Både Gunther og jeg bukkede under for pesten, men jeg troede, at han enten var forblevet død eller var blevet vakt til live i Lichkongens rækker. Det er godt at vide, at han er fri.
@@ -181,7 +181,7 @@ done = "Så du er altså det, vores mægtige allierede har sendt til Shenthul? I
 objective = "Bring bøgerne skyggens besværgelser og besværgelser fra Nether til Varimathras i Undercity.",
 text = [[Mange af Legionens væsner skænker gaver til deres følgesvende, som du sikkert ved. Den Mørke Dronning mener, at nogle af de gaver ville have det bedre i hendes hænder end hos dem med ... et mere snævert udsyn.
 
-En sekt under the Shadow Council er et godt eksempel. Den kalder sig the Searing Blade og gemmer sig i hulerne under Orgrimmar. Dronningen fortæller mig, at medlemmer af the Searing Blade er kommet i besiddelse af to mægtige trylleformelbøger, og dem vil hun gerne "låne". Du skal hente dem for hende.]],
+En sekt under the Shadow Council er et godt eksempel. Den kalder sig the Searing Blade og gemmer sig i hulerne under Orgrimmar. Dronningen fortæller mig, at medlemmer af the Searing Blade er kommet i besiddelse af to mægtige trolddomsbøger, og dem vil hun gerne "låne". Du skal hente dem for hende.]],
 progress = "Der venter hundrede andre opgaver på mig, {klasse}. Har du bøgerne?",
 done = "Godt, {klasse}. Du har tjent Den Mørke Dronning vel. Din udholdenhed og din ærgerrighed vil være til stor nytte for Dronningens undersåtter. Vend tilbage til mig en anden gang. Måske har jeg andre opgaver til dig, der kan hjælpe Den Mørke Dronning i hendes forsøg på at besejre Lichkongen og befri Svøben fuldstændigt." },
 
@@ -257,7 +257,7 @@ For tiden går jeg ikke så meget op i mit håndværk. Men det er da bedre end a
 
 Tror jeg nok.]] },
 
-[6628] = { en = "Test of Lore", title = "Prøven i lærdom",
+[6628] = { en = "Test of Lore", title = "Lærdommens prøve",
 objective = "Svar rigtigt på Parqual Fintallas' spørgsmål, og tal så med ham igen. Han bliver i Undercity, til du er klar.",
 text = [[Så er tiden atter kommet. Som en, der studerer verdens lærdom, har du vist stor ihærdighed ved at tage min opgave på dig.
 

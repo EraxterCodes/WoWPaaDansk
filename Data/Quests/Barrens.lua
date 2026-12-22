@@ -303,7 +303,7 @@ Folkene i the Crossroads vil stå i gæld til dig.]],
 progress = "Hvordan går det med at finde forsyningerne, {navn}? Jeg går ud fra, at vildsvinefolket let bukker under for din styrke.",
 done = "Haha! Tak, {navn}! Det hjælper os utrolig meget. Du er en gave til the Crossroads og til Horden. Er der noget, jeg kan gøre for dig, så sig endelig til." },
 
-[6128] = { en = "Gathering the Cure", title = "Kurens ingredienser",
+[6128] = { en = "Gathering the Cure", title = "Kuren samles",
 objective = "Bring 5 jordrødder og 5 kodohorn til Tonga Runetotem ved the Crossroads, så han kan lave en lægende salve.",
 text = [[Vandet bliver grundlaget for den lægende salve, jeg vil lave til gazellerne. For at den kan helbrede, skal jeg bruge noget jordrod. Urtesamlere ved, hvor den findes, så kender du ikke det fag, må du finde en, der kan hjælpe os.
 
@@ -315,7 +315,7 @@ Det kan være svært at lave en kur mod gift, for hver gift kræver tit en gansk
 
 Nå, lad mig komme i gang!]] },
 
-[6129] = { en = "Curing the Sick", title = "De syge skal kureres",
+[6129] = { en = "Curing the Sick", title = "Helbred de syge",
 objective = "Brug den lægende dyresalve på 10 Sickly Gazelles, der findes overalt i den nordlige del af the Barrens. Det burde kurere dem. De syge gazeller er set nord for den vej, der går fra øst til vest gennem the Crossroads.",
 text = [[Jeg kunne lave salve nok til at kurere ti dyr, {navn}. Mens jeg arbejder med folkene her på at lave mere, vil jeg gerne have dig til at give os et forspring. Der er syge gazeller overalt i det nordlige the Barrens. Brug salven på dem, og kurer deres sygdom.
 
@@ -1372,7 +1372,7 @@ done = [[Så min bror har sendt dig? Så må du have bevist dit værd for ham. H
 
 Er du klar til at gå længere ad jægerens vej?]] },
 
-[1095] = { en = "Further Instructions", title = "Flere ordrer",
+[1095] = { en = "Further Instructions", title = "Nærmere instrukser",
 objective = "Bring de nye ordrer til Ziz Fizziks i Stonetalon Mountains.",
 text = [[Sagen om den gnom, Venture Company har hyret, har vakt lidt røre i Undermine. Handelsfyrsterne bryder sig ikke om, at Razdunk omgås ham Gerenzo.
 
@@ -1662,7 +1662,7 @@ done = [[Herligt, du fik dem! Nu skal vi have dem hen til gnomerne. Men først .
 
 Lad os lige tage én lille ting ud ...]] },
 
-[1180] = { en = "Goblin Sponsorship", title = "Goblinernes sponsor",
+[1180] = { en = "Goblin Sponsorship", title = "Goblinernes sponsorat",
 objective = "Tal med Wharfmaster Lozgil i Booty Bay.",
 text = [[Tilbage til det, du kom for. Jeg ved godt, at jeg lovede Pozzik en ny brændstofregulator, men jeg har stadig ikke fået den. Revilgaz ovre i Booty Bay sagde, at han ville få den sendt, men måske er den smuttet et eller andet sted.
 
@@ -1838,7 +1838,7 @@ done = [[Så du er kommet for at lære om gnomernes ingeniørkunst, hva'? Så er
 
 Både de og jeg ved, at da jeg forlod Gnomeregan, mistede de en af de største nulevende gnomingeniører. Er du en dygtig elev, lærer jeg dig, hvad jeg ved.]] },
 
-[3646] = { en = "Membership Card Renewal", title = "Forny dit medlemskort",
+[3646] = { en = "Membership Card Renewal", title = "Fornyelse af medlemskort",
 progress = "For at få fornyet dit medlemskort skal du betale et gebyr på to guldmønter.",
 done = [[Da du udøver goblinernes ingeniørkunst og har orden i sagerne, kan jeg forny et udløbet medlemskort for et gebyr på to guldmønter. Når det er betalt, får du et nyt kort. Det giver adgang til goblinernes tegninger hos de rette lærere.
 

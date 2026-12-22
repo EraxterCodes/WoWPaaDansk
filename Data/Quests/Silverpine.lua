@@ -37,7 +37,7 @@ text = [[Hvordan Arugal nogensinde blev optaget i Kirin Tor, fatter jeg ikke. Ha
 
 Det vigtige nu er at finde ud af præcis, hvilken magi Arugal brugte, så jeg kan vende den imod ham og sikre Silverpine Forest for Den Mørke Dronning.
 
-Arugal boede først på hvedegården lige nord for broen. En af vores Deathstalkers så nogle trylleformelbøger dér, men kunne ikke få fat i dem. Hent den formel, der hedder Arugals kur, fra de bøger.]],
+Arugal boede først på hvedegården lige nord for broen. En af vores Deathstalkers så nogle trolddomsbøger dér, men kunne ikke få fat i dem. Hent den formel, der hedder Arugals kur, fra de bøger.]],
 progress = "Før jeg ved, hvad vi har med at gøre her, {klasse}, må jeg studere den formel, der kaldes Arugals kur. Bring mig den nu, ellers må jeg finde mig en værdig tjener.",
 done = "Det er netop den formel, jeg ledte efter, {klasse}. Hvis din hengivenhed for Den Mørke Dronnings sag forbliver usvigelig, vil du opdage, at du har lidt af en fremtid blandt De Forladte." },
 

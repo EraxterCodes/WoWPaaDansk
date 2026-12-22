@@ -435,7 +435,7 @@ I en lille lygte ved hulens indgang ligger portvogterens nøgle skjult. Med den 
 progress = "Tre nøglehuller er hugget ind i stenen.",
 done = "Da de tre nøgler glider ind i de huller, de passer til, dukker en række genstande op midt i det glødende lys." },
 
-[1154] = { en = "Test of Lore", title = "Prøven i lærdom",
+[1154] = { en = "Test of Lore", title = "Lærdommens prøve",
 objective = "Find Aspekternes Arv, og bring den tilbage til Braug Dimspirit nær indgangen til Talondeep Path i Stonetalon Mountains.",
 text = [[Du har bestået Dorns prøver, og nu vil du bestå den næste. Rigtig godt. Men indtil nu har dine udfordringer været barnlige. Det er let at sætte kroppen på prøve. Sindet er noget helt andet.
 
@@ -447,7 +447,7 @@ done = [[Det er den bog, jeg nævnte. Så er der håb om, at du svarer rigtigt p
 
 Når du er klar, så tal med mig igen, så stiller jeg dig et spørgsmål.]] },
 
-[1159] = { en = "Test of Lore", title = "Prøven i lærdom",
+[1159] = { en = "Test of Lore", title = "Lærdommens prøve",
 objective = "Find Parqual Fintallas i Undercity.",
 text = [[Godt klaret, {navn}. Du har bestået den første del af prøven i lærdom, men der er endnu et spørgsmål at svare på. Men det spørgsmål er det ikke mig, der skal stille.
 
@@ -460,7 +460,7 @@ done = [[Har Braug sendt dig? Umuligt.
 
 Trodsede du Dor'Danil, tog et spring i tro og kæmpede mod en mægtig elementar og overmandede den? Bah! Du er nok en bedrager, en eventyrer, der har lyttet med på et værtshus. Og nu tror du, at du har det, der skal til for at bestå min prøve. Så lad gå ... {klasse}.]] },
 
-[6627] = { en = "Test of Lore", title = "Prøven i lærdom",
+[6627] = { en = "Test of Lore", title = "Lærdommens prøve",
 objective = "Svar rigtigt på Braug Dimspirits spørgsmål, og tal så med ham igen. Han bliver i Stonetalon Mountains, til du er klar.",
 text = [[Du har bragt mig bogen, og nu er det tid til dit spørgsmål. Er du klar?
 

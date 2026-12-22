@@ -385,7 +385,7 @@ text = [[Du har fundet en anløben halskæde, men under det matte lag gemmer der
 Skal du få noget ud af halskæden, må du finde ud af, hvor den kommer fra. Måske er seglet og initialerne et sted at begynde ...]],
 progress = [[Du har fat i den forkerte gnom, makker! Jeg var der aldrig! Du kan ikke bevise noget!
 
-Vent lige lidt ... hvem er du? Hvad i alver... hvor har du fundet den halskæde?]],
+Vent lige lidt ... hvem er du? Hvad i alver ... hvor har du fundet den halskæde?]],
 done = "Ja ... jeg er den guldsmed, der lavede halskæden. Jeg er heller ikke typen, der deler oplysninger ud, som om de var gratis. Oplysninger er aldrig gratis, min ven. Skal jeg hjælpe dig, må du hjælpe MIG først." },
 
 [2882] = { en = "Cuergo's Gold", title = "Cuergos guld",
@@ -655,7 +655,7 @@ Tak, fordi du tog mig med til Darnassus, {navn}. Du er fantastisk!]] },
 objective = "Tag det forældreløse barn med til the Stonewrought Dam i Loch Modan. Gå med ham til midten af dæmningen, så han kan se ud over det kæmpestore vandfald.",
 text = [[Ironforge er dér, hvor alle dværgene og gnomerne bor. Tæt på er der et sted, der hedder Loch Modan, og dér har dværgene bygget en KÆMPESTOR dæmning. De siger, at det er noget af det største, nogen nogensinde har lavet. Wow!
 
-Vil du ikke nok tage mig med til Loch Modan og se dæmningen? Jeg tror, den hedder Stone... øh ... Stonewrench Dam? Stonewrought? Stor er den i hvert fald. Jeg vil gerne se ud over det store vandfald. Jeg lover, at jeg ikke læner mig for langt ud!]],
+Vil du ikke nok tage mig med til Loch Modan og se dæmningen? Jeg tror, den hedder Stone ... øh ... Stonewrench Dam? Stonewrought? Stor er den i hvert fald. Jeg vil gerne se ud over det store vandfald. Jeg lover, at jeg ikke læner mig for langt ud!]],
 progress = "Er vi der snart?",
 done = [[WOW, dæmningen var MEGET større, end jeg troede! Jeg kunne næsten ikke høre, hvad jeg selv sagde, for alt det brusende vand! Hey, tror du, den nogensinde løber tør for vand? Tænk, hvad der ville ske, hvis den dumme dæmning nogensinde brast! WOW, det ville være uhyggeligt!
 
@@ -1069,7 +1069,7 @@ Dræb dem, og vend tilbage til mig med deres mojo. Jeg gentager: Jeg vil have di
 [7366] = { en = "The Archbishop's Mercy", title = "Ærkebiskoppens barmhjertighed",
 objective = [[Du har fået til opgave at dræbe fjendtlige spillere fra De Forladte i Alterac Valley.
 
-Dræb en af De Forladte, og vend tilbage til Commander Karl Philips (der vandrer mellem savværket og minen) med et Forsaken-hjerte.]],
+Dræb en af De Forladte, og vend tilbage til Commander Karl Philips (der vandrer mellem savværket og minen) med et hjerte fra en af De Forladte.]],
 text = [[Ærkebiskoppen er lige så venlig, som han er vis. Tænk, at en mand kan se med barmhjertighed på sådan en ussel flok ...
 
 <Commander Philips ryster vantro på hovedet.>

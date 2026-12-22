@@ -90,6 +90,12 @@ Data\Quests\Tanaris.lua
 Data\Quests\Azshara.lua
 Data\Quests\Winterspring.lua
 Data\Quests\Moonglade.lua
+Data\Quests\Ironforge.lua
+Data\Quests\Feralas.lua
+Data\Quests\NoZone.lua
+Data\Quests\Silithus.lua
+Data\Quests\BurningSteppes.lua
+Data\Quests\EasternPlaguelands.lua
 Tooltips.lua
 Quests.lua
 Windows.lua

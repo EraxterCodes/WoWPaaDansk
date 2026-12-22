@@ -170,7 +170,7 @@ Men lad os være sikre. Skaf mig prøver af indurium, så undersøger jeg dets e
 progress = "Fandt du nogen induriumflager, {navn}? Min esse er varm og klar til at afprøve dem.",
 done = "Ah ja, de her er fine. Lad os nu give dem noget varme og se, hvordan de klarer sig ..." },
 
-[2258] = { en = "Badlands Reagent Run", title = "Reagenser fra the Badlands",
+[2258] = { en = "Badlands Reagent Run", title = "På reagensjagt i the Badlands",
 objective = "Bring 5 musvågekråser, 10 klippeprærieulvehugtænder og 5 stenelementarskår til Jarkal Mossmeld i Kargath i the Badlands.",
 text = [[{navn}, jeg kunne bruge din hjælp, hvis du har mod på det. Jeg er en alkymist af et vist ry, og jeg søger din hjælp til at skaffe nogle reagenser, der findes ude i the Badlands.
 
@@ -393,7 +393,7 @@ done = [[Ah, perfekt. Træd tilbage, mens jeg gør mig klar til at skrive mere h
 
 <Lotwil arbejder febrilsk videre.>]] },
 
-[2202] = { en = "Uldaman Reagent Run", title = "Reagenser fra Uldaman",
+[2202] = { en = "Uldaman Reagent Run", title = "På reagensjagt i Uldaman",
 objective = "Bring 12 magentarøde svampehatte til Jarkal Mossmeld i Kargath.",
 text = [[Jeg har hørt om en nyopdaget plante, der hedder magentarøde svampehatte. De gror i klynger i udgravningen ved Uldaman og findes både i de første gange og dybt inde i de mindre udforskede områder. Jeg vil undersøge, om de kan bruges i alkymi, og det er her, du kommer ind.
 
@@ -466,7 +466,7 @@ done = [[Jep, det er i sandhed de tre ædelsten. Godt arbejde! Desværre er dit 
 
 Nej, jeg prøver ikke at tage dig ved næsen, din fjollede {klasse}. Det handler om at lave magiske smykker, smykker i Talvash del Kissel-kvalitet! Man skal bruge en stærk kraftkilde for at give dem lidt saft og kraft. Og den halskæde har ikke mere saft og kraft at give af.]] },
 
-[2203] = { en = "Badlands Reagent Run II", title = "Reagenser fra the Badlands II",
+[2203] = { en = "Badlands Reagent Run II", title = "På reagensjagt i the Badlands II",
 objective = "Brug de tomme undergørerkar på scorched guardian dragons i the Badlands. Når du har fyldt dem, så bring dem til Jarkal Mossmeld i Kargath.",
 text = [[Du har været til stor hjælp for mig, {klasse}. Jeg ville belønne dig med selve opskriften på det bryg, jeg gav dig før ... men jeg vil bede dig om en opgave, der er ret farlig. Hør, hvad jeg beder om.
 
