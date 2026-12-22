@@ -41,6 +41,7 @@ Data\Consumables.lua
 Data\Materials.lua
 Data\Crafted.lua
 Data\Rewards.lua
+Data\World.lua
 Data\Greens.lua
 Data\Enchants.lua
 Data\Quests.lua

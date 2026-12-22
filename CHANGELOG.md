@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.15.0
+
+- About 2,500 more pieces of gear in Danish, from gray to epic: quest rewards, vendor goods, drops from rare creatures and world drops. The names were found by comparing the addon with a full list of Classic items.
+- Words that are the same in Danish, such as "Salt", are no longer noted as missing.
+
 ## 0.14.0
 
 - Danish names for the PvP gear of all ranks and classes: "Premier Warlord's Plate Helm" is "Krigsherrens Fornemme Pladehjelm".

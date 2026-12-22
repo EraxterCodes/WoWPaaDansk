@@ -36,13 +36,13 @@ What we go for:
 | ✅ | Names of the racials, including Skyborne |
 | ✅ | Common buttons, menus, stats and tooltip lines |
 | ✅ | Descriptions of class abilities and talents, for all nine classes |
-| 🔨 | Named gear: blue, epic and legendary. The class armor sets, the legendaries and the loot of all dungeons, Hyjal Summit, The Barrow Deeps, Onyxia, Molten Core and Blackwing Lair are done |
+| ✅ | Named gear: blue, epic and legendary. The class armor sets, the legendaries, the loot of all dungeons, the raids of Forever so far, world drops and quest rewards |
 | ✅ | Names of consumables: potions, elixirs, food and drink, scrolls, bandages, poisons, oils and bombs |
 | ✅ | Names of crafting materials: metal, gems, herbs, leather, cloth, enchanting, parts, meat and fish |
 | ✅ | PvP gear, and what the battlegrounds and factions sell |
 | ✅ | Recipes and what they make, and enchantments |
 | 🔨 | Descriptions of the racials. "Hent tekster" in the settings notes the English ones |
-| 🔨 | Green and white gear, crafted gear and bags. Put together from two parts such as "Bandit" and "Boots", so most of it is done. What is left has a name of its own |
+| ✅ | Gray, white and green gear, crafted gear and bags. Put together from two parts such as "Bandit" and "Boots" where it can be |
 | 🔨 | Quests. 42 so far: the undead starting area, Winter Veil, and quests around level 60. Hand-in texts are missing for some |
 
 These stay in English on purpose:
@@ -92,6 +92,7 @@ Everything is in the `Data` folder:
 | `Data/Raids.lua` | The raids that are new in Forever, and their tier 1 sets |
 | `Data/Consumables.lua` | Potions, food, scrolls and the like |
 | `Data/Materials.lua` | Crafting materials |
+| `Data/World.lua` | Gear from quests, vendors, rare creatures and world drops |
 | `Data/Crafted.lua` | Things made with the professions |
 | `Data/Rewards.lua` | What battlegrounds and factions sell |
 | `Data/Enchants.lua` | The parts of enchantments: "Bracer" + "Lesser" + "Stamina" |
