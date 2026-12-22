@@ -1,8 +1,12 @@
 # Changelog
 
+## 0.38.0
+
+- 25 quests that start in the Blasted Lands
+
 ## 0.37.0
 
-- 41 quests: those that start in the Hinterlands
+- 41 quests that start in the Hinterlands
 
 ## 0.36.0
 
