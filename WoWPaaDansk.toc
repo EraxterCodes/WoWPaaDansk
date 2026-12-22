@@ -59,6 +59,8 @@ Data\Quests\DunMorogh.lua
 Data\Quests\Teldrassil.lua
 Data\Quests\Darkshore.lua
 Data\Quests\LochModan.lua
+Data\Quests\Redridge.lua
+Data\Quests\Stonetalon.lua
 Tooltips.lua
 Quests.lua
 Windows.lua
