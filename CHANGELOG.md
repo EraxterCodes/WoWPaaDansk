@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.28.0
+
+- 74 quests from Ashenvale: Raene's cleansing, the Ashenvale hunt, the sick child in Astranaar, Warsong supplies and the way into Blackfathom Deeps.
+- Three quest items now have the same names as in the Stonetalon quests.
+
 ## 0.27.0
 
 - Many words now match the Danish translation of the roleplaying game Cairn: a spell is a besværgelse (was formular), the spellbook is the Trolddomsbog, a mace is a stridskølle, a club a trækølle, a warhammer a stridshammer, a battle axe a stridsøkse, a glaive a glave, scalemail is skælpanser and gauntlets are stridshandsker.
