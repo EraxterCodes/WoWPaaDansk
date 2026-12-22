@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.0
+
+- Set bonuses: all 313 texts on the list for Forever, from the dungeon sets to Naxxramas and the new raid sets
+- More than 250 rarer "Equip:" and "Chance on hit:" effects on gear
+
 ## 1.0.1
 
 - "Enchanted: Stamina +8" is now "Fortryllet: +8 Udholdenhed", and so are all other permanent enchantments in Forever

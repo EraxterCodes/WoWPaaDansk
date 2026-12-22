@@ -165,6 +165,8 @@ eq('enchanted, coloured',T('|cff00ff00Enchanted: Stamina +8|r'),'|cff00ff00Fortr
 for en,da in {"Pillager's Chestguard of Holy Wrath":"Plyndrerens Brystværn af Hellig Vrede","Bandit Boots of Arcane Resistance":"Banditens Støvler af Mystisk Modstand","Bandit Boots of the Sorcerer":"Banditens Støvler af Troldmanden",
  "Siege Bow of Nature's Wrath":"Naturens Vredes Belejringsbue","Bandit Boots of Odd Wrath":None}.items(): eq('ending '+en,T(en,'item'),da)
 eq('equip',T('Equip: Increases damage done by Holy spells and effects by up to 21.'),'Udstyret: Øger skade fra hellig magi og effekter med op til 21.')
+for en,da in {"(3) Set: Reduces the cooldown of your Barkskin spell by 10 sec.":"(3) Sæt: Nedkølingen på Barkhud er 10 sek kortere.","Set: +10 Intellect.":"Sæt: +10 Intellekt.","Set: Increased Spirit +10":"Sæt: Ånd øget med 10",
+ "Chance on hit: Blasts a target for 20 to 30 Fire damage.":"Chance ved træf: Sprænger et mål for 20 til 30 ildskade.","+10 Oddness.":None}.items(): eq('gear '+en,T(en),da)
 eq('improved',T("Improved Arcane Shot",'spell'),"Forbedret Mystisk Skud")
 eq('secret',ns.Translate(g.SECRET,'line'),None)
 # every trainer ability, talent and racial has a Danish name, and all {words} exist

@@ -45,6 +45,8 @@ What we go for:
 | ✅ | Quest items |
 | ✅ | Recipes and what they make, and enchantments |
 | ✅ | Descriptions of the racials |
+| ✅ | What gear does: set bonuses, "Equip:" and "Chance on hit:" |
+| 🔨 | "Use:" effects of trinkets, potions, scrolls and other items |
 | ✅ | Gray, white and green gear, crafted gear and bags. Put together from two parts such as "Bandit" and "Boots" where it can be |
 | ✅ | Quests: all the old quests with a text, for both sides and in every zone. 4232 in all: title, goal, story and what they say when you hand in |
 | 🔨 | Quests new in Forever. They are in no database, so they come from the lists players [share](#sharing-your-list) |
@@ -88,7 +90,7 @@ Everything is in the `Data` folder:
 | --- | --- |
 | `Data/Words.lua` | Classes, races and shared words such as Arcane and Behemoth |
 | `Data/Spells/` | Names of abilities and talents, one file per class |
-| `Data/Descriptions/` | Descriptions of abilities and talents, one file per class |
+| `Data/Descriptions/` | Descriptions of abilities and talents, one file per class, and what gear does in `Gear.lua` |
 | `Data/Text.lua` | Short lines with numbers in them (`AddText`) and what gear does (`AddDescriptions`) |
 | `Data/Items.lua` | Names of items |
 | `Data/Sets.lua` | Class armor sets and legendaries |
