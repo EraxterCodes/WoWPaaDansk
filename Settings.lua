@@ -39,6 +39,12 @@ function ns.Set(key, value)
     ns.Safely("settings changed", ns.SettingsChanged)
 end
 
+-- For a switch outside the settings page, which then shows the new value if it is open.
+function ns.Toggle(key)
+    ns.Set(key, not ns.Setting(key))
+    Settings.NotifyUpdate(Variable(key))
+end
+
 local function ShowStatus()
     if ns.Setting("collect") then ns.Safely("collect", ns.CollectEverything) end
     Say(("version %s er %s."):format(ns.version, ns.Setting("on") and "slået til" or "slået fra"))
@@ -99,8 +105,7 @@ SLASH_WOWPAADANSK1 = "/wpd"
 SlashCmdList.WOWPAADANSK = function(msg)
     msg = (msg or ""):lower():match("^%s*(.-)%s*$")
     if msg == "" then
-        ns.Set("on", not ns.Setting("on"))
-        Settings.NotifyUpdate(Variable("on")) -- the checkbox, if the page is open
+        ns.Toggle("on")
         Say(ns.Setting("on") and "slået til." or "slået fra.")
     elseif msg == "settings" then
         if InCombatLockdown() then
