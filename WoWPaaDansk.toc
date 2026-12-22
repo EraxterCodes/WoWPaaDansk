@@ -50,6 +50,7 @@ Data\Enchants.lua
 Data\Quests.lua
 Data\Quests\Tirisfal.lua
 Data\Quests\Silverpine.lua
+Data\Quests\Barrens.lua
 Tooltips.lua
 Quests.lua
 Windows.lua

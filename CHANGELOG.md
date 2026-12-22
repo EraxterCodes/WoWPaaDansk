@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.21.0
+
+- 178 more quests in Danish: everything that starts in the Barrens, from Mankrik's wife to the samophlange, with the way into Wailing Caverns, Razorfen Kraul and Razorfen Downs.
+- Wenikee's Nugget Slugs are now metal plugs, not snails.
+
 ## 0.20.0
 
 - 43 more quests in Danish: Silverpine Forest and the road to Shadowfang Keep.

@@ -637,7 +637,7 @@ ns.AddItems({
     ["Nissa's Remains"] = "Nissas Jordiske Rester", ["Nixx's Pledge of Secrecy"] = "Nixxs Tavshedsløfte",
     ["Nixx's Signed Pledge"] = "Nixxs Underskrevne Løfte", ["Nondescript Letter"] = "Uanseligt Brev",
     ["Nori's Mug"] = "Noris Krus", ["Notched Rib"] = "Hakket Ribben", ["Note from Neeru"] = "Seddel fra Neeru",
-    ["Nugget Slug"] = "Guldklumpsnegl", ["OOX-09/HL Distress Beacon"] = "OOX-09/HL-nødsender",
+    ["Nugget Slug"] = "Metalprop", ["OOX-09/HL Distress Beacon"] = "OOX-09/HL-nødsender",
     ["OOX-17/TN Distress Beacon"] = "OOX-17/TN-nødsender", ["OOX-22/FE Distress Beacon"] = "OOX-22/FE-nødsender",
     ["Oathstone of Ysera's Dragonflight"] = "Yseras Drageflugts Edssten",
     ["Obsidian Power Source"] = "Obsidiankraftkilde", ["Of Love and Family"] = "Om Kærlighed og Familie",
