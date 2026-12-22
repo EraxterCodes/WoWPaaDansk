@@ -1701,27 +1701,27 @@ done = [[Jeg sansede din ankomst øjeblikke før, {navn}, men det var ikke let. 
 
 Du skal have ros og belønning for din sejr. Du er æret i stammen, og du er værdig til at bære rovjægerens bælte.]] },
 
-[8067] = { en = "Paragons of Power: The Predator's Mantle", title = "Magtens klenodier: Rovjægerens skulderkappe",
+[8067] = { en = "Paragons of Power: The Predator's Mantle", title = "Magtens klenodier: Rovjægerens skulderkåbe",
 objective = [[Bring følgende Magtens klenodier fra Zul'Gurub til Falthir the Sightless: en Primal Hakkari Aegis. Dit omdømme hos the Zandalar Tribe skal også være mindst Revered.
 
 Falthir the Sightless holder til på Yojamba Isle i Stranglethorn Vale.]],
-text = [[Vi zandalarer sætter pris på det, vi bærer, som et symbol på vores bedrifter. Man behøver ikke at kunne se, hvad nogen bærer, for at sanse, hvad der strømmer fra det. Kraft går ud over synet. Sådan er den zandalariske rovjægers klæder, og højest skatter de deres skulderkappe. Den hjælper med at skjule dem ... og med at gøre dem bemærket, når de ønsker det.
+text = [[Vi zandalarer sætter pris på det, vi bærer, som et symbol på vores bedrifter. Man behøver ikke at kunne se, hvad nogen bærer, for at sanse, hvad der strømmer fra det. Kraft går ud over synet. Sådan er den zandalariske rovjægers klæder, og højest skatter de deres skulderkåbe. Den hjælper med at skjule dem ... og med at gøre dem bemærket, når de ønsker det.
 
-Magtens klenodier venter på dig i Zul'Gurub. Bring mig det, jeg søger, så er rovjægerens skulderkappe din.]],
-progress = "Har dine angreb i Zul'Gurub båret frugt, {navn}? Først når du har bragt mig det, jeg søger, og fuldt ud har vist stammen dit værd, får du en skulderkappe, der ikke overgås af nogen i Zandalar.",
-done = "Sejr ... du skal æres højt i stammen, {navn}. Det var ingen lille bedrift at skaffe de Magtens klenodier, der skulle til skulderkappen, men du klarede det som vores mest dødbringende rovjægere. Du har fortjent din plads iblandt dem, og du har i sandhed fortjent retten til at bære deres skulderkappe." },
+Magtens klenodier venter på dig i Zul'Gurub. Bring mig det, jeg søger, så er rovjægerens skulderkåbe din.]],
+progress = "Har dine angreb i Zul'Gurub båret frugt, {navn}? Først når du har bragt mig det, jeg søger, og fuldt ud har vist stammen dit værd, får du en skulderkåbe, der ikke overgås af nogen i Zandalar.",
+done = "Sejr ... du skal æres højt i stammen, {navn}. Det var ingen lille bedrift at skaffe de Magtens klenodier, der skulle til skulderkåben, men du klarede det som vores mest dødbringende rovjægere. Du har fortjent din plads iblandt dem, og du har i sandhed fortjent retten til at bære deres skulderkåbe." },
 
-[8068] = { en = "Paragons of Power: The Illusionist's Mantle", title = "Magtens klenodier: Illusionistens skulderkappe",
+[8068] = { en = "Paragons of Power: The Illusionist's Mantle", title = "Magtens klenodier: Illusionistens skulderkåbe",
 objective = [[Bring Al'tabim the All-Seeing et Primal Hakkari Shawl. Dit omdømme hos the Zandalar Tribe skal også være mindst Honored.
 
 Al'tabim the All-Seeing holder til på Yojamba Isle i Stranglethorn Vale.]],
 text = [[Magi er en rå, oprindelig kraft, der formes af dem, der er stærke nok til det. Mojo er vores forlængelse af den kraft, og en af de stærkeste måder at bruge den på er illusionen. Hvordan kan man håbe på at vinde over en fjende, der slet ikke er der? Vi zandalarer kender kraften i det, og derfor har illusionister en æresplads i stammen.
 
-Tag de nødvendige Magtens klenodier fra Zul'Gurub, så bliver stammens ære og en mægtig skulderkappe, som vores bedste illusionister bruger, din!]],
+Tag de nødvendige Magtens klenodier fra Zul'Gurub, så bliver stammens ære og en mægtig skulderkåbe, som vores bedste illusionister bruger, din!]],
 progress = "Hvordan gik dit togt i Zul'Gurub? Drev du dine fjender til vanvid med illusionens kraft? Illusion eller ej, deres død, og de Magtens klenodier, der blev taget fra dem, hjælper med at forhindre Hakkars opstandelse.",
 done = [[Sejr! Fra nu af skal du æres i stammen! Zul'Gurub har sandelig smagt Zandalars magt i dag takket være dig, {navn}.
 
-Med stammens velsignelse, tag den zandalariske illusionists skulderkappe. Må den tjene dig godt.]] },
+Med stammens velsignelse, tag den zandalariske illusionists skulderkåbe. Må den tjene dig godt.]] },
 
 [8069] = { en = "Paragons of Power: The Illusionist's Robes", title = "Magtens klenodier: Illusionistens rober",
 objective = [[Bring Al'tabim the All-Seeing en Primal Hakkari Kossack. Dit omdømme hos the Zandalar Tribe skal også være mindst Revered.
@@ -1745,27 +1745,27 @@ done = [[Sejr! De her vil hjælpe os langt på vej med at opbygge vores magt mod
 
 Du har vundet ære hos stammen i dag, {navn}. Tag disse, skriftefaderens håndledsbind, som et symbol på vores tak.]] },
 
-[8071] = { en = "Paragons of Power: The Confessor's Mantle", title = "Magtens klenodier: Skriftefaderens skulderkappe",
+[8071] = { en = "Paragons of Power: The Confessor's Mantle", title = "Magtens klenodier: Skriftefaderens skulderkåbe",
 objective = [[Bring Al'tabim the All-Seeing en Primal Hakkari Aegis. Dit omdømme hos the Zandalar Tribe skal også være mindst Revered.
 
 Al'tabim the All-Seeing holder til på Yojamba Isle i Stranglethorn Vale.]],
-text = [[Zandalars skriftefædre bærer alle en særlig skulderkappe, der viser, at de er stammens bevarere. Skulderkapperne er vævet med mægtig mojo, der hjælper dem med at dømme dem, der truer vores stamme. Som præst må også du bruge din tid på at dømme, hvem der er værdig, og hvem der ikke er. En sådan skulderkappe ville bestemt være en velsignelse for dig.
+text = [[Zandalars skriftefædre bærer alle en særlig skulderkåbe, der viser, at de er stammens bevarere. Skulderkapperne er vævet med mægtig mojo, der hjælper dem med at dømme dem, der truer vores stamme. Som præst må også du bruge din tid på at dømme, hvem der er værdig, og hvem der ikke er. En sådan skulderkåbe ville bestemt være en velsignelse for dig.
 
-Bekæmper du Hakkars håndlangere i Zul'Gurub og bringer mig de Magtens klenodier, jeg søger, giver jeg dig en skulderkappe, der er vores fineste skriftefædre værdig.]],
+Bekæmper du Hakkars håndlangere i Zul'Gurub og bringer mig de Magtens klenodier, jeg søger, giver jeg dig en skulderkåbe, der er vores fineste skriftefædre værdig.]],
 progress = "Har du Magtens klenodier fra Zul'Gurub?",
-done = "Godt gået, {navn}. Hakkars håndlangere har sandelig mærket Zandalars gengældelse i dag takket være dig. Dine handlinger har givet dig en varig æresplads i stammen. Med vores velsignelse, tag denne skriftefaders skulderkappe som din egen!" },
+done = "Godt gået, {navn}. Hakkars håndlangere har sandelig mærket Zandalars gengældelse i dag takket være dig. Dine handlinger har givet dig en varig æresplads i stammen. Med vores velsignelse, tag denne skriftefaders skulderkåbe som din egen!" },
 
-[8072] = { en = "Paragons of Power: The Madcap's Mantle", title = "Magtens klenodier: Vovehalsens skulderkappe",
+[8072] = { en = "Paragons of Power: The Madcap's Mantle", title = "Magtens klenodier: Vovehalsens skulderkåbe",
 objective = [[Bring Falthir the Sightless en Primal Hakkari Girdle. Dit omdømme hos the Zandalar Tribe skal også være mindst Honored.
 
 Falthir the Sightless holder til på Yojamba Isle i Stranglethorn Vale.]],
-text = [[En af Zandalars legendariske vovehalse var Khar'vaxal the Cracked. Legenden siger, at da Kar'xavan for første gang mødte stammens fjender, brugte han sin skulderkappe, der var vævet med selve "vanviddets væv". Hans skikkelse var hyllet ikke kun i kappen, men også i hans to dolkes blændende fart. I dag skatter vovehalse deres skulderkappe som et tegn på deres plads i stammen.
+text = [[En af Zandalars legendariske vovehalse var Khar'vaxal the Cracked. Legenden siger, at da Kar'xavan for første gang mødte stammens fjender, brugte han sin skulderkåbe, der var vævet med selve "vanviddets væv". Hans skikkelse var hyllet ikke kun i kappen, men også i hans to dolkes blændende fart. I dag skatter vovehalse deres skulderkåbe som et tegn på deres plads i stammen.
 
-Bring mig de Magtens klenodier, jeg søger, så er en sådan skulderkappe din, og du kan væve vanvid over dine egne fjender.]],
+Bring mig de Magtens klenodier, jeg søger, så er en sådan skulderkåbe din, og du kan væve vanvid over dine egne fjender.]],
 progress = [[Du er vendt tilbage. Har du de Magtens klenodier, jeg skal bruge?
 
 Legenden om Khar'vaxal the Cracked minder os i dag om, at ingen fjende, uanset hvor stor en trussel, er umulig at besejre. Kaos bringer alle i knæ, så meget er sikkert ... og det er måske det mindst kaotiske ved kaos.]],
-done = "Sejren er vores i dag takket være det vanvid, du har sået blandt vores fælles fjender! Du skal æres i Zandalar, og der er ingen bedre måde at vise taknemmelighed for dine gerninger på end at give dig vovehalsens skulderkappe!" },
+done = "Sejren er vores i dag takket være det vanvid, du har sået blandt vores fælles fjender! Du skal æres i Zandalar, og der er ingen bedre måde at vise taknemmelighed for dine gerninger på end at give dig vovehalsens skulderkåbe!" },
 
 [8073] = { en = "Paragons of Power: The Madcap's Tunic", title = "Magtens klenodier: Vovehalsens tunika",
 objective = [[Bring Falthir the Sightless en Primal Hakkari Aegis. Dit omdømme hos the Zandalar Tribe skal også være mindst Revered.
@@ -1801,7 +1801,7 @@ done = [[Jeg ved, hvad du måtte igennem for at bringe mig Magtens klenodier, {n
 
 Her, tag varslerens brynje, og bær den med stolthed!]] },
 
-[8076] = { en = "Paragons of Power: The Demoniac's Mantle", title = "Magtens klenodier: Den dæmonbesattes skulderkappe",
+[8076] = { en = "Paragons of Power: The Demoniac's Mantle", title = "Magtens klenodier: Den dæmonbesattes skulderkåbe",
 objective = [[Bring Al'tabim the All-Seeing et Primal Hakkari Sash. Dit omdømme hos the Zandalar Tribe skal også være mindst Honored.
 
 Al'tabim the All-Seeing holder til på Yojamba Isle i Stranglethorn Vale.]],
@@ -1811,7 +1811,7 @@ Rejs til Zul'Gurub, og vind de Magtens klenodier, vi har brug for. Gør det, så
 progress = "Har du hentet Magtens klenodier fra Zul'Gurub? Vi tager den kraft, der slumrer i dem, og gør den til vores egen, men lykkes det dig, giver vi dig din egen belønning i form af magt ...",
 done = [[Godt gået, {navn}. Magtens klenodier fra Zul'Gurub bør minde os om spildt magt. Gurubashi var stærke på deres højdepunkt, men de lod sig fortære af magten. En dæmonbesat ved, at det spil, de spiller, er meget lig det, men den kraft, der slippes løs, er ofte netop det, der skal til for at overleve.
 
-Brug denne skulderkappe som en æret allieret af Zandalar ... den vil tjene dig godt.]] },
+Brug denne skulderkåbe som en æret allieret af Zandalar ... den vil tjene dig godt.]] },
 
 [8077] = { en = "Paragons of Power: The Demoniac's Robes", title = "Magtens klenodier: Den dæmonbesattes rober",
 objective = [[Bring Al'tabim the All-Seeing en Primal Hakkari Kossack. Dit omdømme hos the Zandalar Tribe skal også være mindst Revered.
