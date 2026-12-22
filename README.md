@@ -5,6 +5,7 @@ quests, translated with a bit of fantasy: Arcane Shot is *Mystisk Skud*, Blink i
 Cheap Shot is *Under Bæltestedet*.
 
 The game client must run in English. Hold Alt before you point at something to read the original.
+In the quest log, untick *Dansk* at the top of a quest to read it in English.
 
 ## Ideas, better translations and bugs
 

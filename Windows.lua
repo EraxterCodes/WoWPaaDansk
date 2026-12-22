@@ -9,7 +9,9 @@ local MAX_DEPTH = 12
 local seen = setmetatable({}, { __mode = "k" })
 
 function ns.SetDanish(region, danish)
-    seen[region] = { english = ns.Readable(region:GetText()), shown = danish }
+    local text, was = ns.Readable(region:GetText()), seen[region]
+    -- The quest log fills its page in two rounds; in the second the text is already Danish.
+    seen[region] = { english = was and was.shown == text and was.english or text, shown = danish }
     region:SetText(danish)
 end
 
@@ -77,6 +79,7 @@ function ns.SettingsChanged()
     wipe(seen)
     ns.ClearCache()
     Refresh()
+    ns.RefreshQuests()
 end
 
 -- Pages, tabs and lists are filled again as the player clicks around in a window, so an open

@@ -40,13 +40,19 @@ function F:GetChildren() return unpack(self.children) end
 function F:HookScript(s,f) self.scripts[s]=f end
 F.SetScript=F.HookScript
 function F:RegisterEvent() end
+for _,n in ipairs{"SetSize","SetPoint","SetFrameLevel"} do F[n]=function() end end
+function F:GetFrameLevel() return 1 end
+function F:SetChecked(v) self.checked=v end
+function F:SetShown(v) self.shown=v end
+function F:CreateFontString() return New("FontString",nil,self) end
 function F:NumLines() return #self.lines end
 function F:GetLeftLine(i) return self.lines[i] end
 function F:GetRightLine(i) return self.rights[i] end
 function New(kind,name,parent) local f=setmetatable({kind=kind,shown=true,regions={},children={},scripts={},lines={},rights={}},F)
  if name then _G[name]=f end
  if parent then table.insert(kind=="FontString" and parent.regions or parent.children,f) end return f end
-CreateFrame=function(k) lastFrame=New("Frame"); return lastFrame end
+CreateFrame=function(k,_,parent) lastFrame=New(k,nil,parent); return lastFrame end
+QuestMapFrame={DetailsFrame=New("Frame")}; QuestMapFrame.DetailsFrame.BackFrame=New("Frame")
 GameTooltip=New("GameTooltip")
 function Tip(lines) local t=New("GameTooltip"); for i,l in ipairs(lines) do t.lines[i]=New("FontString"); t.lines[i].text=l end return t end
 QuestInfoFrame={questLog=false}
@@ -212,6 +218,16 @@ off('items',('Pattern: Tough Scorpid Boots','item')); off('quests'); off('ui',('
 assert len(list(g.boxes.values()))==20 and g.registered
 L.execute('boxes.classes.set(false)'); eq('quest class',ns.FillQuestText('{klasse}'),'Hunter'.lower()); L.execute('boxes.classes.set(true)')
 L.execute('QID=363 QT="Rude Awakening"; QuestInfo_Display({},D); boxes.quests.set(false)'); eq('quest back',g.QuestInfoDescriptionText.text,"About"); L.execute('boxes.quests.set(true)')
+# the tickbox in the quest log. The game fills the page in two rounds, and the second leaves the texts alone
+L.execute('QuestInfoFrame.questLog=true; QuestInfo_Display({},D); box=QuestMapFrame.DetailsFrame.BackFrame.children[1]')
+page=lambda:(g.QuestInfoTitleHeader.text,g.QuestInfoDescriptionText.text,g.Heading.text,g.box.checked)
+danish=page(); eq('ticked',(danish[0],danish[2],danish[3],g.box.shown),('En brat opvågnen','Questmål',True,True)); assert danish[1]!='About'
+L.execute('ns.SettingsChanged(); for _,f in ipairs{QuestInfoTitleHeader,QuestInfoDescriptionText} do ns.SetDanish(f,f.text) end; notified=nil; box.scripts.OnClick(box)')
+eq('unticked',page(),('Rude Awakening','About','Questmål',False)); eq('settings page follows',(g.notified,g.boxes.quests.get()),('WoWPaaDansk_quests',False))
+L.execute('box.scripts.OnClick(box)'); eq('ticked again',page(),danish)
+L.execute('boxes.quests.set(false)'); eq('box follows settings page',page()[3],False); L.execute('boxes.quests.set(true)')
+L.execute('local f=C_QuestLog.GetTitleForQuestID; C_QuestLog.GetTitleForQuestID=function() return "Unknown" end; QuestInfo_Display({},D); C_QuestLog.GetTitleForQuestID=f'); eq('no box without Danish',g.box.shown,False)
+L.execute('QuestInfoFrame.questLog=false')
 # commands
 L.execute('SlashCmdList.WOWPAADANSK("")'); eq('all off',(T('Hunter'),T('Arcane Shot','spell'),g.notified),(None,None,'WoWPaaDansk_on'))
 eq('known while off',ns.IsTranslated('Arcane Shot','spell'),True); L.execute('SlashCmdList.WOWPAADANSK("")'); eq('all on',T('Hunter'),'Jæger')

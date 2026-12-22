@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.34.0
+
+- A tickbox, *Dansk*, at the top of a quest in the quest log switches between the Danish text and the English original. It is the same switch as Quests in the settings
+- Changing a setting now also changes the quest that is on screen
+
 ## 0.33.0
 
 - The last racials: Eureka!, Elune's Light, Read Leyline, Skysight, Will to Survive, Shatter Curse and more, and the list of languages
