@@ -44,7 +44,7 @@ What we go for:
 | ✅ | Keys, mounts, pets, boxes, junk and other odds and ends |
 | ✅ | Quest items |
 | ✅ | Recipes and what they make, and enchantments |
-| 🔨 | Descriptions of the racials. "Hent tekster" in the settings notes the English ones |
+| ✅ | Descriptions of the racials |
 | ✅ | Gray, white and green gear, crafted gear and bags. Put together from two parts such as "Bandit" and "Boots" where it can be |
 | 🔨 | Quests. 1939 so far: Tirisfal Glades, Silverpine Forest, the Barrens, Mulgore, Durotar, Elwynn Forest, Westfall, Dun Morogh, Teldrassil, Darkshore, Loch Modan, Redridge Mountains, Stonetalon Mountains, Ashenvale, Duskwood, Wetlands, Hillsbrad, Thousand Needles, Desolace, Arathi Highlands, Dustwallow Marsh, quests new in Forever, Badlands, Swamp of Sorrows, Alterac Mountains, Stranglethorn Vale, Winter Veil, and quests around level 60. The rest of the old quests come zone by zone |
 
