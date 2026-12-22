@@ -79,6 +79,7 @@ Data\Quests\BlastedLands.lua
 Data\Quests\SearingGorge.lua
 Data\Quests\UnGoro.lua
 Data\Quests\Felwood.lua
+Data\Quests\WesternPlaguelands.lua
 Tooltips.lua
 Quests.lua
 Windows.lua
