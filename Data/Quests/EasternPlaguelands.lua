@@ -1961,7 +1961,7 @@ done = "De her giver verdens bedste ruller med ål. Ja, du hørte rigtigt: I HEL
 objective = "For 30 af Daggryets hæderstegn og 30 af Korstogets hæderstegn må du vælge en genstand fra Argent Dawns skatkammer.",
 text = [[Vær hilset, min ven. Har du hæderstegn fra Daggryet eller Korstoget, som du gerne vil indløse til genstande med magisk kraft?
 
-Jeg må advare dig: Køb med omdømmet Friendly hos Daggryet koster et klækkeligt tillæg. Jeg vil råde dig til at skaffe dig et bedre omdømme hos Daggryet, før du går videre med dine planer.]],
+Jeg må advare dig: Køb med omdømmet {Friendly} hos Daggryet koster et klækkeligt tillæg. Jeg vil råde dig til at skaffe dig et bedre omdømme hos Daggryet, før du går videre med dine planer.]],
 progress = "Vælg med omhu. Pengene bliver ikke betalt tilbage.",
 done = "Farvel, {navn}. Det var en fornøjelse at handle med dig." },
 
@@ -1969,7 +1969,7 @@ done = "Farvel, {navn}. Det var en fornøjelse at handle med dig." },
 objective = "For 110 af Daggryets hæderstegn og 110 af Korstogets hæderstegn må du vælge en genstand fra Argent Dawns skatkammer.",
 text = [[Vær hilset, min ven. Har du hæderstegn fra Daggryet eller Korstoget, som du gerne vil indløse til genstande med stor kraft?
 
-Jeg må advare dig: Køb med omdømmet Friendly hos Daggryet koster et særdeles klækkeligt tillæg. Jeg vil råde dig til at skaffe dig et bedre omdømme hos Daggryet, før du går videre med dine planer.]],
+Jeg må advare dig: Køb med omdømmet {Friendly} hos Daggryet koster et særdeles klækkeligt tillæg. Jeg vil råde dig til at skaffe dig et bedre omdømme hos Daggryet, før du går videre med dine planer.]],
 progress = "Vælg med omhu. Pengene bliver ikke betalt tilbage.",
 done = "Farvel, {navn}. Det var en fornøjelse at handle med dig." },
 
@@ -1977,7 +1977,7 @@ done = "Farvel, {navn}. Det var en fornøjelse at handle med dig." },
 objective = "For 20 af Daggryets hæderstegn og 20 af Korstogets hæderstegn må du vælge en genstand fra Argent Dawns skatkammer.",
 text = [[Vær hilset, min ven. Har du hæderstegn fra Daggryet eller Korstoget, som du gerne vil indløse til genstande med magisk kraft?
 
-Jeg må advare dig: Køb med omdømmet Honored hos Daggryet koster et temmelig afskrækkende tillæg. Jeg vil råde dig til at skaffe dig et bedre omdømme hos Daggryet, før du går videre med dine planer.]],
+Jeg må advare dig: Køb med omdømmet {Honored} hos Daggryet koster et temmelig afskrækkende tillæg. Jeg vil råde dig til at skaffe dig et bedre omdømme hos Daggryet, før du går videre med dine planer.]],
 progress = "Vælg med omhu. Pengene bliver ikke betalt tilbage.",
 done = "Farvel, {navn}. Det var en fornøjelse at handle med dig." },
 
@@ -1985,7 +1985,7 @@ done = "Farvel, {navn}. Det var en fornøjelse at handle med dig." },
 objective = "For 75 af Daggryets hæderstegn og 75 af Korstogets hæderstegn må du vælge en genstand fra Argent Dawns skatkammer.",
 text = [[Vær hilset, min ven. Har du hæderstegn fra Daggryet eller Korstoget, som du gerne vil indløse til genstande med stor kraft?
 
-Jeg må advare dig: Køb med omdømmet Honored hos Daggryet koster et særdeles klækkeligt tillæg. Jeg vil råde dig til at skaffe dig et bedre omdømme hos Daggryet, før du går videre med dine planer.]],
+Jeg må advare dig: Køb med omdømmet {Honored} hos Daggryet koster et særdeles klækkeligt tillæg. Jeg vil råde dig til at skaffe dig et bedre omdømme hos Daggryet, før du går videre med dine planer.]],
 progress = "Vælg med omhu. Pengene bliver ikke betalt tilbage.",
 done = "Farvel, {navn}. Det var en fornøjelse at handle med dig." },
 
@@ -1993,7 +1993,7 @@ done = "Farvel, {navn}. Det var en fornøjelse at handle med dig." },
 objective = "For 45 af Daggryets hæderstegn og 45 af Korstogets hæderstegn må du vælge en genstand fra Argent Dawns skatkammer.",
 text = [[Vær hilset, min ven. Har du hæderstegn fra Daggryet eller Korstoget, som du gerne vil indløse til genstande med stor kraft?
 
-Jeg må advare dig: Episke køb med omdømmet Revered hos Daggryet er stadig ret dyre. Jeg vil råde dig til at skaffe dig et bedre omdømme hos Daggryet, før du går videre med dine planer.]],
+Jeg må advare dig: Episke køb med omdømmet {Revered} hos Daggryet er stadig ret dyre. Jeg vil råde dig til at skaffe dig et bedre omdømme hos Daggryet, før du går videre med dine planer.]],
 progress = "Vælg med omhu. Pengene bliver ikke betalt tilbage.",
 done = "Farvel, {navn}. Det var en fornøjelse at handle med dig." },
 
@@ -2001,7 +2001,7 @@ done = "Farvel, {navn}. Det var en fornøjelse at handle med dig." },
 objective = "For 7 af Daggryets hæderstegn og 7 af Korstogets hæderstegn må du vælge en genstand fra Argent Dawns skatkammer.",
 text = [[Vær hilset, min ven. Har du hæderstegn fra Daggryet eller Korstoget, som du gerne vil indløse til genstande med magisk kraft?
 
-De genstande, der tilbydes dem, som er Revered hos Daggryet, har ganske rimelige priser. Jeg opfordrer dig til at købe noget!]],
+De genstande, der tilbydes dem, som er {Revered} hos Daggryet, har ganske rimelige priser. Jeg opfordrer dig til at købe noget!]],
 progress = "Vælg med omhu. Pengene bliver ikke betalt tilbage.",
 done = "Farvel, {navn}. Det var en fornøjelse at handle med dig." },
 
@@ -2009,7 +2009,7 @@ done = "Farvel, {navn}. Det var en fornøjelse at handle med dig." },
 objective = "For 6 af Daggryets hæderstegn og 6 af Korstogets hæderstegn må du vælge en genstand fra Argent Dawns skatkammer.",
 text = [[Vær hilset, min ven. Har du hæderstegn fra Daggryet eller Korstoget, som du gerne vil indløse til genstande med magisk kraft?
 
-De genstande, der tilbydes dem, som er Exalted hos Daggryet, er sat ned. Jeg opfordrer dig til at købe noget!]],
+De genstande, der tilbydes dem, som er {Exalted} hos Daggryet, er sat ned. Jeg opfordrer dig til at købe noget!]],
 progress = "Vælg med omhu. Pengene bliver ikke betalt tilbage.",
 done = "Farvel, {navn}. Det var en fornøjelse at handle med dig." },
 
@@ -2017,7 +2017,7 @@ done = "Farvel, {navn}. Det var en fornøjelse at handle med dig." },
 objective = "For 27 af Daggryets hæderstegn og 27 af Korstogets hæderstegn må du vælge en genstand fra Argent Dawns skatkammer.",
 text = [[Vær hilset, min ven. Har du hæderstegn fra Daggryet eller Korstoget, som du gerne vil indløse til genstande med stor kraft?
 
-De, som er Exalted hos Daggryet, får vores allerstørste rabatter! Jeg opfordrer dig til at købe noget.]],
+De, som er {Exalted} hos Daggryet, får vores allerstørste rabatter! Jeg opfordrer dig til at købe noget.]],
 progress = "Vælg med omhu. Pengene bliver ikke betalt tilbage.",
 done = "Farvel, {navn}. Det var en fornøjelse at handle med dig." },
 
@@ -2034,13 +2034,13 @@ progress = "Har du materialerne med?",
 done = "Her er din bestilling, {navn}. Leveret som lovet!" },
 
 [9236] = { en = "Icebane Breastplate", title = "Isbanebrystplade",
-objective = "Craftsman Wilhelm ved Light's Hope Chapel i the Eastern Plaguelands vil have 8 frosne runer, 16 thoriumbarrer, 2 arcanitbarrer, 4 af vandets essenser og 300 guldmønter. Du skal også have omdømmet Exalted hos Argent Dawn.",
+objective = "Craftsman Wilhelm ved Light's Hope Chapel i the Eastern Plaguelands vil have 8 frosne runer, 16 thoriumbarrer, 2 arcanitbarrer, 4 af vandets essenser og 300 guldmønter. Du skal også have omdømmet {Exalted} hos Argent Dawn.",
 text = "Takket være dig og Omarion (må han hvile i fred) kan jeg nu lave en isbanebrystplade. Du skal bare bringe mig materialerne og betale en lille arbejdsløn.",
 progress = "Har du materialerne med?",
 done = "Her er din bestilling, {navn}. Leveret som lovet!" },
 
 [9237] = { en = "Glacial Cloak", title = "Gletsjerkappe",
-objective = "Craftsman Wilhelm ved Light's Hope Chapel i the Eastern Plaguelands vil have 5 frosne runer, 4 ruller runestof, 2 af vandets essenser, 4 stykker jernvævssilke og 200 guldmønter. Du skal også have omdømmet Exalted hos Argent Dawn.",
+objective = "Craftsman Wilhelm ved Light's Hope Chapel i the Eastern Plaguelands vil have 5 frosne runer, 4 ruller runestof, 2 af vandets essenser, 4 stykker jernvævssilke og 200 guldmønter. Du skal også have omdømmet {Exalted} hos Argent Dawn.",
 text = "Takket være dig og Omarion, må han hvile i fred, kan jeg nu lave en gletsjerkappe. Du skal bare bringe mig materialerne og betale en lille arbejdsløn.",
 progress = "Har du materialerne med?",
 done = "Her er din bestilling, {navn}. Leveret som lovet!" },
@@ -2058,7 +2058,7 @@ progress = "Har du materialerne med?",
 done = "Her er din bestilling, {navn}. Leveret som lovet!" },
 
 [9240] = { en = "Glacial Vest", title = "Gletsjervest",
-objective = "Craftsman Wilhelm ved Light's Hope Chapel i the Eastern Plaguelands vil have 8 frosne runer, 8 ruller runestof, 6 af vandets essenser, 4 stykker jernvævssilke og 300 guldmønter. Du skal også have omdømmet Exalted hos Argent Dawn.",
+objective = "Craftsman Wilhelm ved Light's Hope Chapel i the Eastern Plaguelands vil have 8 frosne runer, 8 ruller runestof, 6 af vandets essenser, 4 stykker jernvævssilke og 300 guldmønter. Du skal også have omdømmet {Exalted} hos Argent Dawn.",
 text = "Takket være dig og Omarion, må han hvile i fred, kan jeg nu lave en gletsjervest. Du skal bare bringe mig materialerne og betale en lille arbejdsløn.",
 progress = "Har du materialerne med?",
 done = "Her er din bestilling, {navn}. Leveret som lovet!" },
@@ -2076,7 +2076,7 @@ progress = "Har du materialerne med?",
 done = "Her er din bestilling, {navn}. Leveret som lovet!" },
 
 [9243] = { en = "Polar Tunic", title = "Polartunika",
-objective = "Craftsman Wilhelm ved Light's Hope Chapel i the Eastern Plaguelands vil have 8 frosne runer, 16 stykker fortryllet læder, 5 af vandets essenser, 5 garvede robuste skind og 300 guldmønter. Du skal også have omdømmet Exalted hos Argent Dawn.",
+objective = "Craftsman Wilhelm ved Light's Hope Chapel i the Eastern Plaguelands vil have 8 frosne runer, 16 stykker fortryllet læder, 5 af vandets essenser, 5 garvede robuste skind og 300 guldmønter. Du skal også have omdømmet {Exalted} hos Argent Dawn.",
 text = "Takket være dig og Omarion, må han hvile i fred, kan jeg nu lave en polartunika. Du skal bare bringe mig materialerne og betale en lille arbejdsløn.",
 progress = "Har du materialerne med?",
 done = "Her er din bestilling, {navn}. Leveret som lovet!" },
@@ -2094,7 +2094,7 @@ progress = "Har du materialerne med?",
 done = "Her er din bestilling, {navn}. Leveret som lovet!" },
 
 [9246] = { en = "Icy Scale Breastplate", title = "Isskælsbrystplade",
-objective = "Craftsman Wilhelm ved Light's Hope Chapel i the Eastern Plaguelands vil have 8 frosne runer, 24 tunge skorpionskæl, 7 af vandets essenser, 5 garvede robuste skind og 300 guldmønter. Du skal også have omdømmet Exalted hos Argent Dawn.",
+objective = "Craftsman Wilhelm ved Light's Hope Chapel i the Eastern Plaguelands vil have 8 frosne runer, 24 tunge skorpionskæl, 7 af vandets essenser, 5 garvede robuste skind og 300 guldmønter. Du skal også have omdømmet {Exalted} hos Argent Dawn.",
 text = "Takket være dig og Omarion (må han hvile i fred) kan jeg nu lave en isskælsbrystplade. Du skal bare bringe mig materialerne og betale en lille arbejdsløn.",
 progress = "Har du materialerne med?",
 done = "Her er din bestilling, {navn}. Leveret som lovet!" },
@@ -2113,15 +2113,15 @@ text = [[Fylakteriet er alt, hvad der er tilbage af Naxxramas' herre. Din sunde 
 Nogen ved Light's Hope vil betale dig en formue for denne genstand. Hvad gør det så, om Kel'Thuzad genvinder sin fulde kraft?]] },
 
 [9121] = { en = "The Dread Citadel - Naxxramas", title = "Rædselsborgen - Naxxramas",
-objective = "Archmage Angela Dosantos ved Light's Hope Chapel i the Eastern Plaguelands vil have 5 mystiske krystaller, 2 nexuskrystaller, 1 retskaffen kugle og 60 guldmønter. Du skal også have omdømmet Honored hos Argent Dawn.",
+objective = "Archmage Angela Dosantos ved Light's Hope Chapel i the Eastern Plaguelands vil have 5 mystiske krystaller, 2 nexuskrystaller, 1 retskaffen kugle og 60 guldmønter. Du skal også have omdømmet {Honored} hos Argent Dawn.",
 text = [[Dybt inde i Plaguewood ligger indgangen til rædselsborgen Naxxramas. Hidtil er alle forsøg på at trænge ind strandet på de magiske værn, der er lagt over runeportalen. Altså indtil nu.
 
-Vi har fundet en måde at komme ind på ved hjælp af mystisk tilsløring, et gammelt trylleri fra Kirin Tor, som jeg selv har pillet lidt ved. Da din hengivenhed for Daggryets sag lader noget tilbage at ønske, {navn}, bliver prisen høj. Du kan sige nej og komme igen for at få rabat, når dit omdømme er Revered eller Exalted.]],
+Vi har fundet en måde at komme ind på ved hjælp af mystisk tilsløring, et gammelt trylleri fra Kirin Tor, som jeg selv har pillet lidt ved. Da din hengivenhed for Daggryets sag lader noget tilbage at ønske, {navn}, bliver prisen høj. Du kan sige nej og komme igen for at få rabat, når dit omdømme er {Revered} eller {Exalted}.]],
 progress = "Ingen er gået ind i Naxxramas og har levet længe nok til at fortælle om det.",
 done = "Du vil mærke en let prikken, {navn}. Den betyder, at det virker. Når det er overstået, kan du komme ind i Naxxramas ved at træde op på runeportalen i Plaguewood." },
 
 [9122] = { en = "The Dread Citadel - Naxxramas", title = "Rædselsborgen - Naxxramas",
-objective = "Archmage Angela Dosantos ved Light's Hope Chapel i the Eastern Plaguelands vil have 2 mystiske krystaller, 1 nexuskrystal og 30 guldmønter. Du skal også have omdømmet Revered hos Argent Dawn.",
+objective = "Archmage Angela Dosantos ved Light's Hope Chapel i the Eastern Plaguelands vil have 2 mystiske krystaller, 1 nexuskrystal og 30 guldmønter. Du skal også have omdømmet {Revered} hos Argent Dawn.",
 text = [[Dybt inde i Plaguewood ligger indgangen til rædselsborgen Naxxramas. Hidtil er alle forsøg på at trænge ind strandet på de magiske værn, der er lagt over runeportalen. Altså indtil nu.
 
 Vi har fundet en måde at komme ind på ved hjælp af en slags varig mystisk tilsløring, et gammelt trylleri fra Kirin Tor, som jeg selv har pillet lidt ved. Når det er sagt, er tilsløringen kostbar. Da din hengivenhed for Daggryets sag er beundringsværdig, vil vi gerne bære en del af udgifterne.]],
@@ -2129,7 +2129,7 @@ progress = "Ingen er gået ind i Naxxramas og har levet længe nok til at fortæ
 done = "Du vil mærke en let prikken, {navn}. Den betyder, at det virker. Når det er overstået, kan du komme ind i Naxxramas ved at træde op på runeportalen i Plaguewood." },
 
 [9123] = { en = "The Dread Citadel - Naxxramas", title = "Rædselsborgen - Naxxramas",
-objective = "Archmage Angela Dosantos ved Light's Hope Chapel i the Eastern Plaguelands giver dig mystisk tilsløring uden beregning. Du skal have omdømmet Exalted hos Argent Dawn.",
+objective = "Archmage Angela Dosantos ved Light's Hope Chapel i the Eastern Plaguelands giver dig mystisk tilsløring uden beregning. Du skal have omdømmet {Exalted} hos Argent Dawn.",
 text = [[Dybt inde i Plaguewood ligger indgangen til rædselsborgen Naxxramas. Hidtil er alle forsøg på at trænge ind strandet på de magiske værn, der er lagt over runeportalen. Altså indtil nu.
 
 Vi har fundet en måde at komme ind på ved hjælp af en slags varig mystisk tilsløring, et gammelt trylleri fra Kirin Tor, som jeg selv har pillet lidt ved. Når det er sagt, er tilsløringen kostbar, men din hengivenhed for Daggryets sag er urokkelig! Vi betaler det hele for dig.]],
@@ -2337,7 +2337,7 @@ done = [[Han må have været helt fra snøvsen, da han skrev det her! Omarion og
 Nå, men det åbner unægtelig for nogle nye muligheder, {navn}. Nu kan jeg lave flere ting, mod et lille gebyr og betaling for materialerne, naturligvis.]] },
 
 [9378] = { en = "DND FLAG The Dread Citadel - Naxxramas", title = "Rædselsborgen - Naxxramas",
-objective = "Archmage Angela Dosantos ved Light's Hope Chapel i the Eastern Plaguelands giver dig mystisk tilsløring uden beregning. Du skal have omdømmet Exalted hos Argent Dawn.",
+objective = "Archmage Angela Dosantos ved Light's Hope Chapel i the Eastern Plaguelands giver dig mystisk tilsløring uden beregning. Du skal have omdømmet {Exalted} hos Argent Dawn.",
 text = [[Dybt inde i Plaguewood ligger indgangen til rædselsborgen Naxxramas. Hidtil er alle forsøg på at trænge ind strandet på de magiske værn, der er lagt over runeportalen. Altså indtil nu.
 
 Vi har fundet en måde at komme ind på ved hjælp af en slags varig mystisk tilsløring, et gammelt trylleri fra Kirin Tor, som jeg selv har pillet lidt ved. Når det er sagt, er tilsløringen kostbar, men din hengivenhed for Daggryets sag er urokkelig! Vi betaler det hele for dig.]] },

@@ -712,30 +712,30 @@ Gå, {navn}. Meld tilbage til mig, når opgaven er udført.]] },
 [8260] = { en = "Arathor Basic Care Package", title = "Enkel forsyningspakke fra Arathor",
 done = [[Du er så sandelig begyndt at bevise dit værd over for os, {navn}. Tag venligst denne forsyningspakke som belønning! I den finder du proviant og forbindinger, der kun kan bruges i Arathi Basin.
 
-Bliver du ved med at bevise dit værd i Arathi Basin, kan du også købe disse ting. Proviant kan købes, når du er Honored hos os, og forbindinger, når du er Revered.]] },
+Bliver du ved med at bevise dit værd i Arathi Basin, kan du også købe disse ting. Proviant kan købes, når du er {Honored} hos os, og forbindinger, når du er {Revered}.]] },
 
 [8263] = { en = "Defiler's Basic Care Package", title = "Enkel forsyningspakke fra the Defilers",
 done = [[Du er så sandelig begyndt at bevise dit værd over for os, {navn}. Tag venligst denne forsyningspakke som belønning! I den finder du proviant og forbindinger, der kun kan bruges i Arathi Basin.
 
-Bliver du ved med at bevise dit værd i Arathi Basin, kan du også købe disse ting. Proviant kan købes, når du er Honored hos os, og forbindinger, når du er Revered.]] },
+Bliver du ved med at bevise dit værd i Arathi Basin, kan du også købe disse ting. Proviant kan købes, når du er {Honored} hos os, og forbindinger, når du er {Revered}.]] },
 
 [8261] = { en = "Arathor Standard Care Package", title = "Almindelig forsyningspakke fra Arathor",
 done = [[Du er så sandelig begyndt at bevise dit værd over for os, {navn}. Tag venligst denne forsyningspakke som belønning! I den finder du proviant og forbindinger, der kun kan bruges i Arathi Basin.
 
-Bliver du ved med at bevise dit værd i Arathi Basin, kan du også købe disse ting. Proviant kan købes, når du er Honored hos os, og forbindinger, når du er Revered.]] },
+Bliver du ved med at bevise dit værd i Arathi Basin, kan du også købe disse ting. Proviant kan købes, når du er {Honored} hos os, og forbindinger, når du er {Revered}.]] },
 
 [8264] = { en = "Defiler's Standard Care Package", title = "Almindelig forsyningspakke fra the Defilers",
 done = [[Du er så sandelig begyndt at bevise dit værd over for os, {navn}. Tag venligst denne forsyningspakke som belønning! I den finder du proviant og forbindinger, der kun kan bruges i Arathi Basin.
 
-Bliver du ved med at bevise dit værd i Arathi Basin, kan du også købe disse ting. Proviant kan købes, når du er Honored hos os, og forbindinger, når du er Revered.]] },
+Bliver du ved med at bevise dit værd i Arathi Basin, kan du også købe disse ting. Proviant kan købes, når du er {Honored} hos os, og forbindinger, når du er {Revered}.]] },
 
 [8262] = { en = "Arathor Advanced Care Package", title = "Avanceret forsyningspakke fra Arathor",
 done = [[Du er så sandelig begyndt at bevise dit værd over for os, {navn}. Tag venligst denne forsyningspakke som belønning! I den finder du proviant og forbindinger, der kun kan bruges i Arathi Basin.
 
-Bliver du ved med at bevise dit værd i Arathi Basin, kan du også købe disse ting. Proviant kan købes, når du er Honored hos os, og forbindinger, når du er Revered.]] },
+Bliver du ved med at bevise dit værd i Arathi Basin, kan du også købe disse ting. Proviant kan købes, når du er {Honored} hos os, og forbindinger, når du er {Revered}.]] },
 
 [8265] = { en = "Defiler's Advanced Care Package", title = "Avanceret forsyningspakke fra the Defilers",
 done = [[Du er så sandelig begyndt at bevise dit værd over for os, {navn}. Tag venligst denne forsyningspakke som belønning! I den finder du proviant og forbindinger, der kun kan bruges i Arathi Basin.
 
-Bliver du ved med at bevise dit værd i Arathi Basin, kan du også købe disse ting. Proviant kan købes, når du er Honored hos os, og forbindinger, når du er Revered.]] },
+Bliver du ved med at bevise dit værd i Arathi Basin, kan du også købe disse ting. Proviant kan købes, når du er {Honored} hos os, og forbindinger, når du er {Revered}.]] },
 })

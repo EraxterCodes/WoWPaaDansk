@@ -804,17 +804,17 @@ done = "Tak, venlige {race}. Min søsters ånd glæder sig over din indsats." },
 [7863] = { en = "Sentinel Basic Care Package", title = "Vogternes enkle hjælpepakke",
 done = [[Du er bestemt begyndt at bevise dit værd over for os, {navn}. Tag denne hjælpepakke som belønning! I den finder du rationer og forbindinger, der kun kan bruges inde i Warsong Gulch.
 
-Når du bliver ved med at bevise dit værd i kløften, kan du også købe disse ting. Rationer kan købes, når du er Friendly hos os, og forbindinger, når du er Honored.]] },
+Når du bliver ved med at bevise dit værd i kløften, kan du også købe disse ting. Rationer kan købes, når du er {Friendly} hos os, og forbindinger, når du er {Honored}.]] },
 
 [7864] = { en = "Sentinel Standard Care Package", title = "Vogternes almindelige hjælpepakke",
 done = [[Du er bestemt begyndt at bevise dit værd over for os, {navn}. Tag denne hjælpepakke som belønning! I den finder du rationer og forbindinger, der kun kan bruges inde i Warsong Gulch.
 
-Når du bliver ved med at bevise dit værd i kløften, kan du også købe disse ting. Rationer kan købes, når du er Friendly hos os, og forbindinger, når du er Honored.]] },
+Når du bliver ved med at bevise dit værd i kløften, kan du også købe disse ting. Rationer kan købes, når du er {Friendly} hos os, og forbindinger, når du er {Honored}.]] },
 
 [7865] = { en = "Sentinel Advanced Care Package", title = "Vogternes avancerede hjælpepakke",
 done = [[Du er bestemt begyndt at bevise dit værd over for os, {navn}. Tag denne hjælpepakke som belønning! I den finder du rationer og forbindinger, der kun kan bruges inde i Warsong Gulch.
 
-Når du bliver ved med at bevise dit værd i kløften, kan du også købe disse ting. Rationer kan købes, når du er Friendly hos os, og forbindinger, når du er Honored.]] },
+Når du bliver ved med at bevise dit værd i kløften, kan du også købe disse ting. Rationer kan købes, når du er {Friendly} hos os, og forbindinger, når du er {Honored}.]] },
 
 [8725] = { en = "Riversong the Elder", title = "Riversong the Elder",
 done = "Himlen rummer i sine talløse stjerner svar på jordiske gåder, {navn}. Mon ikke de vise og de heldige kan se op og finde sandheden?" },

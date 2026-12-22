@@ -66,6 +66,8 @@ QuestInfo_Display=function(_,p) QuestInfoTitleHeader.text=QT; QuestInfoObjective
 C_AddOns={GetAddOnMetadata=function() return 'test' end}
 C_Item={GetItemNameByID=function(i) return ({[1]="Hearthstone",[2]="Weird Thing"})[i] end}
 C_Spell={GetSpellName=function(i) return ({[10]="Arcane Shot",[11]="Odd Spell"})[i] end,GetSpellDescription=function(i) return ({[10]="An instant shot that causes 145 Arcane damage.",[11]="Does odd things."})[i] end,RequestLoadSpellData=function() end}
+C_Reputation={GetNumFactions=function() return 2 end,GetFactionDataByIndex=function(i) return ({{factionID=21,description="A city."},{factionID=469,description=""}})[i] end}
+REPUTATION_TEST="Help."
 C_SpellBook={GetNumSpellBookSkillLines=function() return 1 end,GetSpellBookSkillLineInfo=function() return {itemIndexOffset=0,numSpellBookItems=2} end,GetSpellBookItemInfo=function(s) return {spellID=9+s} end}
 GetInventoryItemID=function(_,s) return s<3 and s or nil end
 C_Container={GetContainerNumSlots=function() return 1 end,GetContainerItemID=function() return 2 end}
@@ -117,7 +119,7 @@ for i,q in ns.quests.items():
     if not (q.text or q.done or q.progress): bad+=1; print('quest',i,'has no text')
     for k in q: 
         for w in re.findall(r'\{(\w+)\}',q[k]):
-            if w.lower() not in('navn','klasse','race'): bad+=1; print('quest',i,w)
+            if w.lower() not in('navn','klasse','race') and not ns.words[w.lower()]: bad+=1; print('quest',i,w)
 # lines
 for en,da in {
  "Rank 8":"Rang 8","35 yd range":"35 m rækkevidde","6 sec cooldown":"6 sek. nedkøling","1.5 sec cast":"1,5 sek. kastetid",
@@ -220,6 +222,11 @@ ticker(); ticker()''')
 eq('menu',g.fs.text,"Log ud"); eq('once',g.fs.sets,1); eq('edit',g.es.text,"Name")
 L.execute('fs.text="Options"; ticker()'); eq('redo',g.fs.text,"Indstillinger")
 L.execute('fs.text="Options"; ticker(); boxes.ui.set(false); ticker()'); eq('off, back to English at once',g.fs.text,"Options"); L.execute('boxes.ui.set(true)'); eq('on again',g.fs.text,"Indstillinger")
+# reputation: the game writes the standing again when the mouse leaves the bar
+L.execute('CharacterFrame=New("Frame"); bar=New("StatusBar",nil,CharacterFrame); rep=New("FontString",nil,bar); rep.text="Friendly"; ticker()'); eq('standing',g.rep.text,"Venlig")
+L.execute('rep.text="1200 / 6000"; ticker(); rep.text="Friendly"; ticker()'); eq('standing after hover',g.rep.text,"Venlig")
+eq('needs standing',T('Requires Argent Dawn - Honored'),'Kræver Argent Dawn - Hædret'); eq('needs skill still works',T('Requires Leatherworking (225)'),'Kræver Læderarbejde (225)')
+eq('standing in quest',ns.FillQuestText('mindst {Exalted}'),'mindst Ophøjet')
 # one switch per category; the others keep working
 def off(key,*texts):
     L.execute('boxes.%s.set(false)'%key)
@@ -256,6 +263,7 @@ L.execute('collector.scripts.OnEvent(collector,"PLAYER_LOGIN"); flush(); QID=123
 L.execute('QID=8746 QT="Metzen the Reindeer"; collector.scripts.OnEvent(collector,"QUEST_DETAIL")'); eq('translated quest is not noted',g.WoWPaaDanskDB.missing.quests[8746],None)
 L.execute('ns.quests[8746].done=nil; collector.scripts.OnEvent(collector,"QUEST_COMPLETE")'); eq('but its hand-in text is',g.WoWPaaDanskDB.missing.quests[8746].done,"Done, <name>."); L.execute('WoWPaaDanskDB.missing.quests[8746]=nil')
 m=g.WoWPaaDanskDB.missing
+eq('reputation noted',dict(m.reputation),{21:'A city.','REPUTATION_TEST':'Help.'})
 eq('items',dict(m['items']),{2:"Weird Thing"}); eq('spells',list(m.spells.keys()),[11]); eq('quests',sorted(m.quests.keys()),[999,1234])
 eq('name out',m.quests[1234].text+m.quests[1234].done+m.quests[999].text,"Hello <name>, brave one.Done, <name>.Text for <name>")
 L.execute('local keep=ticker; buttons.Klassetekster(); while not cancelled do ticker() end; flush(); ticker=keep')

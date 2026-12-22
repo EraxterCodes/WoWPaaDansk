@@ -25,6 +25,12 @@ ns.AddWords("ui", {
     ["Arcane"] = "Mystisk",
 })
 
+-- How a faction sees the player, from worst to best. The names of the factions stay in English.
+ns.AddWords("ui", {
+    ["Hated"] = "Hadet", ["Hostile"] = "Fjendtlig", ["Unfriendly"] = "Uvenlig", ["Neutral"] = "Neutral",
+    ["Friendly"] = "Venlig", ["Honored"] = "Hædret", ["Revered"] = "Højagtet", ["Exalted"] = "Ophøjet",
+})
+
 -- Words that come back in many names of items. Each item still has its full Danish name in its
 -- own file, with {Devilsaur} where the word goes, because Danish endings differ from name to name.
 -- nil: they are not texts of their own, so no switch belongs to them.

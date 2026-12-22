@@ -38,6 +38,9 @@ ns.AddUI({
     ["Postage:"] = "Porto:", ["Send Money"] = "Send penge", ["C.O.D."] = "Efterkrav", ["Open All"] = "Åbn alle",
     ["Name"] = "Navn", ["Class"] = "Klasse", ["Lvl"] = "Niv.", ["Standing"] = "Status", ["At War"] = "I krig",
     ["Move to Inactive"] = "Flyt til inaktive", ["Show as Experience Bar"] = "Vis som erfaringsbjælke",
+    ["Inactive"] = "Inaktive", ["Other"] = "Andre", ["Factions"] = "Fraktioner",
+    ["Alliance Forces"] = "Alliancens styrker", ["Horde Forces"] = "Hordens styrker",
+    ["PvP Rank Points"] = "PvP-rangpoint",
 
     -- Spellbook
     ["Passive"] = "Passiv", ["Hide Passives"] = "Skjul passive", ["General"] = "Generelt",

@@ -64,7 +64,7 @@ progress = "Er du bange for Kolkar? Hvorfor dræber du dem ikke? Måske har du g
 done = "Nu frygter Kolkar dig! Jeg håber, at du lo, da du dræbte dem. Det er bedre at le, når man dræber, så fjenden kan se, at han er svag." },
 
 [1367] = { en = "Magram Alliance", title = "Forbund med Magram",
-objective = "Opnå ryet Friendly hos Magram, og tal så med Warug.",
+objective = "Opnå ryet {Friendly} hos Magram, og tal så med Warug.",
 text = [[For at slå kentaurerne må vi vende deres had mod dem selv. Vi går i forbund med en af klanerne, og gennem dem lærer vi, hvordan vi besejrer dem alle.
 
 Vælger du at gå i forbund med Magram, så dræb deres fjender, Gelkis. Det vinder dig respekt hos Magram. Når du har vundet nok, så mød Magrams talsmand, Warug, i udkanten af Magram Village i det sydøstlige Desolace.]],
@@ -76,7 +76,7 @@ done = [[Gelkis græder, når de hører dit navn, {navn}. De frygter dig, og de 
 Måske er du stærk ligesom Magram. Vi får se ...]] },
 
 [1368] = { en = "Gelkis Alliance", title = "Forbund med Gelkis",
-objective = "Opnå ryet Friendly hos Gelkis, og tal så med Uthek the Wise.",
+objective = "Opnå ryet {Friendly} hos Gelkis, og tal så med Uthek the Wise.",
 text = [[For at slå kentaurerne må vi vende deres had mod dem selv. Vi går i forbund med en af klanerne, og gennem dem lærer vi, hvordan vi besejrer dem alle.
 
 Vælger du at gå i forbund med Gelkis, så dræb deres mest forhadte rival, Magram. Når du har vundet Gelkis' respekt, så mød Gelkis-shamanen Uthek the Wise i udkanten af Gelkis Village i det sydvestlige Desolace.]],
@@ -312,7 +312,7 @@ progress = "Er du ikke vores fjende, så gør du, hvad jeg beder om!",
 done = "Ja, det er sådan en, jeg havde! Jeg får den til at bevæge sig igen. Den får mig til at le!" },
 
 [1382] = { en = "Strange Alliance", title = "Et sært forbund",
-objective = "Opnå ryet Friendly hos Gelkis, og tal så med Uthek the Wise.",
+objective = "Opnå ryet {Friendly} hos Gelkis, og tal så med Uthek the Wise.",
 text = [[Vi er heldige, at kentaurklanerne kæmper indbyrdes, for samlede de sig til én styrke, ville de være ustoppelige. Ja, vi er heldige, og vi bør udnytte vores fordel.
 
 En af kentaurklanerne, Gelkis, ligger i brutal krig med Magram-klanen. Angriber vi Magram, kan vi måske indgå et forbund med Gelkis.
@@ -326,7 +326,7 @@ done = [[Dit navn hviskes blandt Gelkis. Du har meget Magram-blod på hænderne.
 Måske er det også godt, at vi taler sammen. Om, hvad du kan gøre for Gelkis, og hvad vi kan gøre for dig.]] },
 
 [1385] = { en = "Brutal Politics", title = "Brutal politik",
-objective = "Opnå ryet Friendly hos Magram, og tal så med Warug.",
+objective = "Opnå ryet {Friendly} hos Magram, og tal så med Warug.",
 text = [[Desolace er et land i krig. Kentaurerne fører krig mod hinanden, og vi tror, at vinderen vil vælte ud og true vores fæstninger. Det kan vi ikke tillade.
 
 Vi må lære at slå kentaurerne, og for at gøre det ... må vi gå i forbund med en af klanerne. Magram-kentaurerne ligger i krig med Gelkis. Kæmper du mod Gelkis, vil Magram måske overveje et forbund.

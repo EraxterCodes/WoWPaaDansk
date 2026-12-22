@@ -656,7 +656,7 @@ objective = "Bring 10 kompakte slibesten, 10 massive slibesten og 10 tunge slibe
 text = "Cenarion Holds vagt mangler slibesten. Skaf en portion, og aflever dem straks til Captain Vish Kozus i Cenarion Hold." },
 
 [8544] = { en = "Conqueror's Spaulders", title = "Erobrerens skulderstykker",
-objective = "Bring Qiraji Bindings of Command, 2 af nattens idoler, 5 stenskarabæer og 5 lerskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Neutral, før du kan fuldføre opgaven.",
+objective = "Bring Qiraji Bindings of Command, 2 af nattens idoler, 5 stenskarabæer og 5 lerskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Neutral}, før du kan fuldføre opgaven.",
 text = [[Hos os siges det, at de dødelige folkeslags udsmykkede skulderrustninger begyndte som et forsøg på at efterligne en drages vinger.
 
 Bring mig de bånd, qirajiernes øverste ledere bærer, så former jeg dem til et sæt skulderplader, der er frygteligere end selv Nefarians vinger!]],
@@ -664,7 +664,7 @@ progress = "Har du samlet de materialer, jeg har brug for?",
 done = "Af de materialer, du bringer, og af skællene fra vores faldne qirajifjender laver jeg disse skulderplader til dig, dødelige. Må de give dig den beskyttelse, du har brug for, og må synet af dem slå vores fjender med rædsel." },
 
 [8548] = { en = "Volunteer's Battlegear", title = "Den frivilliges kampudstyr",
-objective = "Bring 5 af Cenarions kampemblemer, 3 af Cenarions forsyningsemblemer og 7 af Cenarions taktiske emblemer til Vargus i Cenarion Hold i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst Friendly, før du kan fuldføre opgaven.",
+objective = "Bring 5 af Cenarions kampemblemer, 3 af Cenarions forsyningsemblemer og 7 af Cenarions taktiske emblemer til Vargus i Cenarion Hold i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst {Friendly}, før du kan fuldføre opgaven.",
 text = [[De emblemer, du får for at løse kampopgaver, forsyningsopgaver og taktiske opgaver for Cenarion Hold, er ikke kun til pynt, {navn}.
 
 Du gør klogt i at gemme dem. Når du beviser din troskab mod vores orden, kan jeg til gengæld for emblemerne tilbyde dig noget af det udstyr, vi gemmer til vores nærmeste allierede.]],
@@ -672,7 +672,7 @@ progress = "Det er i vores egen bedste interesse at holde vores mest trofaste al
 done = "Flot arbejde, {navn}. Tag imod dette på vegne af Cenarion Circle. Du har så sandelig fortjent det, min ven!" },
 
 [8556] = { en = "Signet of Unyielding Strength", title = "Den ubøjelige styrkes signetring",
-objective = "Bring 1 qirajiembedsring, 2 lysende idoler, 5 bronzeskarabæer og 5 elfenbensskarabæer til Windcaller Yessendra i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst Honored, før du kan fuldføre opgaven.",
+objective = "Bring 1 qirajiembedsring, 2 lysende idoler, 5 bronzeskarabæer og 5 elfenbensskarabæer til Windcaller Yessendra i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst {Honored}, før du kan fuldføre opgaven.",
 text = [[Rygtet siger, at de ringe, qirajiernes løjtnanter bærer, giver dem frygtindgydende evner. De fordærvede ædelsten, der pryder dem, kunne i teorien skiftes ud med renere materialer, så man fik ringe uden fordærv.
 
 De ædelsten, der pryder qirajiernes idoler, ville passe rigtig godt, for de er af bedre kvalitet.
@@ -682,7 +682,7 @@ progress = "Har du ringen og materialerne med til mig, {navn}?",
 done = "Jeg skifter ringens ædelsten ud for dig. Du vil opdage, at virkningen er langt mere ... behagelig." },
 
 [8557] = { en = "Drape of Unyielding Strength", title = "Den ubøjelige styrkes drapering",
-objective = "Bring 1 krigerisk qirajidrapering, 2 onyksidoler, 5 sølvskarabæer og 5 knogleskarabæer til Keyl Swiftclaw i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst Revered, før du kan fuldføre opgaven.",
+objective = "Bring 1 krigerisk qirajidrapering, 2 onyksidoler, 5 sølvskarabæer og 5 knogleskarabæer til Keyl Swiftclaw i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst {Revered}, før du kan fuldføre opgaven.",
 text = [[Det glæder mig at høre, at du hjælper os med vores angreb på Ahn'Qiraj, {navn}. Jeg kan lave noget beskyttende til dig, som vil være en hjælp i kampen mod vores fjende, {klasse}.
 
 Jeg skal bruge en af qirajiernes draperinger, som jeg selvfølgelig syer om, så den passer dig. Jeg skal også bruge idoler og skarabæer, som jeg laver et passende spænde af.
@@ -694,7 +694,7 @@ done = [[Ah ja ... draperingen er fejlfri.
 Tag kappen, {navn}. Må den beskytte dig mod qirajiernes modbydelige magi.]] },
 
 [8558] = { en = "Sickle of Unyielding Strength", title = "Den ubøjelige styrkes segl",
-objective = "Bring 1 pigget qirajifæste, 2 alabastidoler, 5 krystalskarabæer og 5 stenskarabæer til Warden Haro i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst Exalted, før du kan fuldføre opgaven.",
+objective = "Bring 1 pigget qirajifæste, 2 alabastidoler, 5 krystalskarabæer og 5 stenskarabæer til Warden Haro i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst {Exalted}, før du kan fuldføre opgaven.",
 text = [[Qirajierne og deres tjenere bruger ting, der er lavet af de sjældneste og fineste materialer: knogler fra gigantiske fortidsvæsner, ædelsten fra jordens dyb, metaller, der er rene og stærke.
 
 Bare synet af qirajiernes ting giver mig lyst til at udøve mit håndværk på deres knuste og smeltede stykker. Bevis din troskab mod cirklen, {navn}, så laver jeg et mægtigt våben til dig af qirajiernes fineste materialer.]],
@@ -704,7 +704,7 @@ done = [[Godt klaret, {klasse}. Det er et mesterligt fæste ... balancen er perf
 Tag dit våben, {navn}. Brug det med stor selvtillid, og slå vores fjender!]] },
 
 [8559] = { en = "Conqueror's Greaves", title = "Erobrerens kampstøvler",
-objective = "Bring Qiraji Bindings of Command, 2 af krigens idoler, 5 elfenbensskarabæer og 5 guldskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Neutral, før du kan fuldføre opgaven.",
+objective = "Bring Qiraji Bindings of Command, 2 af krigens idoler, 5 elfenbensskarabæer og 5 guldskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Neutral}, før du kan fuldføre opgaven.",
 text = [[Qirajiernes magi er stærk og ældgammel. De mægtigste qirajier bruger ting med så stor kraft, at selv en drage ville tøve.
 
 Bring mig Qiraji Bindings of Command og nogle mindre materialer, så laver jeg et par mægtige støvler til dig.
@@ -716,7 +716,7 @@ done = [[Godt klaret, {navn}. Du har bevist, at du ikke er nogen almindelig død
 Jeg giver dig disse i tillid til, at de hjælper dig med at knuse de modbydelige qirajier.]] },
 
 [8560] = { en = "Conqueror's Legguards", title = "Erobrerens benskinner",
-objective = "Bring Ouros ubeskadigede hud, 2 af dødens idoler, 5 bronzeskarabæer og 5 elfenbensskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Friendly, før du kan fuldføre opgaven.",
+objective = "Bring Ouros ubeskadigede hud, 2 af dødens idoler, 5 bronzeskarabæer og 5 elfenbensskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Friendly}, før du kan fuldføre opgaven.",
 text = [[Vil du bevise dit værd over for mit folk, dødelige? Godt, måske kan vi være hinanden til gensidig hjælp.
 
 Den ældgamle sandorm, Ouro, er et væsen med sagnomspunden kraft. Rygtet siger, at selve den gamle gud skabte ham som en hån mod livet.
@@ -728,7 +728,7 @@ progress = "Har du de materialer med, jeg har brug for, {navn}?",
 done = "Ja ... ormens skind bliver et fremragende beskyttende lag. Sammen med de stærkeste dele fra de qirajier, vi har tilintetgjort på vejen hertil, burde det blive et formidabelt stykke rustning. Må det hjælpe dig, når du møder de usigelige rædsler, der venter derinde!" },
 
 [8561] = { en = "Conqueror's Crown", title = "Erobrerens krone",
-objective = "Bring Vek'nilashs pandebånd, 2 af solens idoler, 5 stenskarabæer og 5 krystalskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Friendly, før du kan fuldføre opgaven.",
+objective = "Bring Vek'nilashs pandebånd, 2 af solens idoler, 5 stenskarabæer og 5 krystalskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Friendly}, før du kan fuldføre opgaven.",
 text = [[Tvillingekejserne ... deres uophørlige hvisken tærer langsomt på min forstand. De håner mig, for de ved, at jeg ikke kan gå længere ind i deres rige og redde min bror Arygos.
 
 I mine syner ser jeg deres uhyrlige ansigter prydet af mægtige kroner. Men jeg skal få min hævn ... jeg vil forvandle disse symboler på qirajiernes magt til nogle, der passer bedre til os.
@@ -740,7 +740,7 @@ done = [[Det lykkedes dig! Tvillingekejsernes hvisken er forstummet.
 Tag dette som belønning. Bare synet af det vil slå qirajiernes hjerter med rædsel ... det skal minde dem om deres faldne ledere og om den dødelige, der dræbte dem.]] },
 
 [8562] = { en = "Conqueror's Breastplate", title = "Erobrerens brystplade",
-objective = "Bring den gamle guds rygskjold, 2 af krigens idoler, 5 sølvskarabæer og 5 knogleskarabæer til Vethsera i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Honored, før du kan fuldføre opgaven.",
+objective = "Bring den gamle guds rygskjold, 2 af krigens idoler, 5 sølvskarabæer og 5 knogleskarabæer til Vethsera i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Honored}, før du kan fuldføre opgaven.",
 text = [[Den unævnelige gamle gud vågner langsomt af sin slummer under Ahn'Qiraj. Den frygtelige skæbne, der venter Azeroth, kan komme om dage eller om år. Tid betyder intet for væsner med hans magt.
 
 Når stjernerne står rigtigt, vil han lade sin frygtelige vrede gå ud over alt levende. Du må finde ham før da og finde en måde at gøre en ende på hans eksistens.
@@ -758,7 +758,7 @@ Tag imod denne brystplade som symbol på den hæder og den byrde, der følger af
 Må dens kraft hjælpe dig med de udfordringer, der venter dig, gudedræber!]] },
 
 [8572] = { en = "Veteran's Battlegear", title = "Veteranens kampudstyr",
-objective = "Bring 7 af Cenarions kampemblemer, 4 af Cenarions forsyningsemblemer og 4 af Cenarions taktiske emblemer til Vargus i Cenarion Hold i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst Honored, før du kan fuldføre opgaven.",
+objective = "Bring 7 af Cenarions kampemblemer, 4 af Cenarions forsyningsemblemer og 4 af Cenarions taktiske emblemer til Vargus i Cenarion Hold i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst {Honored}, før du kan fuldføre opgaven.",
 text = [[De emblemer, du får for at løse kampopgaver, forsyningsopgaver og taktiske opgaver for Cenarion Hold, er ikke kun til pynt, {navn}.
 
 Du gør klogt i at gemme dem. Når du beviser din troskab mod vores orden, kan jeg til gengæld for emblemerne tilbyde dig noget af det udstyr, vi gemmer til vores nærmeste allierede.]],
@@ -766,7 +766,7 @@ progress = "Det er i vores egen bedste interesse at holde vores mest trofaste al
 done = "Flot arbejde, {navn}. Tag imod dette på vegne af Cenarion Circle. Du har så sandelig fortjent det, min ven!" },
 
 [8573] = { en = "Champion's Battlegear", title = "Mesterkæmperens kampudstyr",
-objective = "Bring 15 af Cenarions kampemblemer, 20 af Cenarions forsyningsemblemer, 20 af Cenarions taktiske emblemer og 1 af Cenarius' mærker til Vargus i Cenarion Hold i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst Exalted, før du kan fuldføre opgaven.",
+objective = "Bring 15 af Cenarions kampemblemer, 20 af Cenarions forsyningsemblemer, 20 af Cenarions taktiske emblemer og 1 af Cenarius' mærker til Vargus i Cenarion Hold i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst {Exalted}, før du kan fuldføre opgaven.",
 text = [[De emblemer, du får for at løse kampopgaver, forsyningsopgaver og taktiske opgaver for Cenarion Hold, er ikke kun til pynt, {navn}.
 
 Du gør klogt i at gemme dem. Når du beviser din troskab mod vores orden, kan jeg til gengæld for emblemerne tilbyde dig noget af det udstyr, vi gemmer til vores nærmeste allierede.]],
@@ -774,7 +774,7 @@ progress = "Det er i vores egen bedste interesse at holde vores mest trofaste al
 done = "Flot arbejde, {navn}. Tag imod dette på vegne af Cenarion Circle. Du har så sandelig fortjent det, min ven!" },
 
 [8574] = { en = "Stalwart's Battlegear", title = "Den standhaftiges kampudstyr",
-objective = "Bring 15 af Cenarions kampemblemer, 20 af Cenarions forsyningsemblemer, 17 af Cenarions taktiske emblemer og 1 af Remulos' mærker til Vargus i Cenarion Hold i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst Revered, før du kan fuldføre opgaven.",
+objective = "Bring 15 af Cenarions kampemblemer, 20 af Cenarions forsyningsemblemer, 17 af Cenarions taktiske emblemer og 1 af Remulos' mærker til Vargus i Cenarion Hold i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst {Revered}, før du kan fuldføre opgaven.",
 text = [[De emblemer, du får for at løse kampopgaver, forsyningsopgaver og taktiske opgaver for Windcaller Proudhorn, er ikke kun til pynt, {navn}.
 
 Du gør klogt i at gemme dem. Når du beviser din troskab mod vores orden, kan jeg til gengæld for emblemerne tilbyde dig noget af det udstyr, vi gemmer til vores nærmeste allierede.]],
@@ -792,7 +792,7 @@ done = [[Jeg ser, at du ikke er nogen almindelig dødelig, {navn}. Dine chancer 
 Ligesom Anachronos og Staghelm besejrede qirajierne for tusind år siden gennem forbundet mellem dødelige og drager, skal også vi slutte en pagt. Vind bronzedrageflokkens tillid, så vinder du også vores. Først da gør vi dig til en sand forkæmper.]] },
 
 [8592] = { en = "Tiara of the Oracle", title = "Oraklets tiara",
-objective = "Bring Vek'nilashs pandebånd, 2 af vismandens idoler, 5 sølvskarabæer og 5 knogleskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Friendly, før du kan fuldføre opgaven.",
+objective = "Bring Vek'nilashs pandebånd, 2 af vismandens idoler, 5 sølvskarabæer og 5 knogleskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Friendly}, før du kan fuldføre opgaven.",
 text = [[Tvillingekejserne ... deres uophørlige hvisken tærer langsomt på min forstand. De håner mig, for de ved, at jeg ikke kan gå længere ind i deres rige og redde min bror Arygos.
 
 I mine syner ser jeg deres uhyrlige ansigter prydet af mægtige kroner. Men jeg skal få min hævn ... jeg vil forvandle disse symboler på qirajiernes magt til nogle, der passer bedre til os.
@@ -804,7 +804,7 @@ done = [[Det lykkedes dig! Tvillingekejsernes hvisken er forstummet.
 Tag dette som belønning. Bare synet af det vil slå qirajiernes hjerter med rædsel ... det skal minde dem om deres faldne ledere og om den dødelige, der dræbte dem.]] },
 
 [8593] = { en = "Trousers of the Oracle", title = "Oraklets bukser",
-objective = "Bring Ouros ubeskadigede hud, 2 af livets idoler, 5 guldskarabæer og 5 lerskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Friendly, før du kan fuldføre opgaven.",
+objective = "Bring Ouros ubeskadigede hud, 2 af livets idoler, 5 guldskarabæer og 5 lerskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Friendly}, før du kan fuldføre opgaven.",
 text = [[Vil du bevise dit værd over for mit folk, dødelige? Godt, måske kan vi være hinanden til gensidig hjælp.
 
 Den ældgamle sandorm, Ouro, er et væsen med sagnomspunden kraft. Rygtet siger, at selve den gamle gud skabte ham som en hån mod livet.
@@ -816,7 +816,7 @@ progress = "Har du de materialer med, jeg har brug for, {navn}?",
 done = "Ja ... ormens skind bliver et fremragende beskyttende lag. Sammen med de stærkeste dele fra de qirajier, vi har tilintetgjort på vejen hertil, burde det blive et formidabelt stykke rustning. Må det hjælpe dig, når du møder de usigelige rædsler, der venter derinde!" },
 
 [8594] = { en = "Mantle of the Oracle", title = "Oraklets skulderkåbe",
-objective = "Bring Qiraji Bindings of Command, 2 af genfødslens idoler, 5 sølvskarabæer og 5 elfenbensskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Neutral, før du kan fuldføre opgaven.",
+objective = "Bring Qiraji Bindings of Command, 2 af genfødslens idoler, 5 sølvskarabæer og 5 elfenbensskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Neutral}, før du kan fuldføre opgaven.",
 text = [[Hos os siges det, at de dødelige folkeslags udsmykkede skulderrustninger begyndte som et forsøg på at efterligne en drages vinger.
 
 Bring mig de bånd, qirajiernes øverste ledere bærer, så former jeg dem til et sæt skulderplader, der er frygteligere end selv Nefarians vinger!]],
@@ -828,7 +828,7 @@ progress = "At dræbe én af qirajiernes herrer er en bemærkelsesværdig bedrif
 done = "Du tjener os fortsat godt, {navn}. Vores pagt står ved magt." },
 
 [8596] = { en = "Footwraps of the Oracle", title = "Oraklets fodbind",
-objective = "Bring Qiraji Bindings of Command, 2 af dødens idoler, 5 bronzeskarabæer og 5 guldskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Neutral, før du kan fuldføre opgaven.",
+objective = "Bring Qiraji Bindings of Command, 2 af dødens idoler, 5 bronzeskarabæer og 5 guldskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Neutral}, før du kan fuldføre opgaven.",
 text = [[Qirajiernes magi er stærk og ældgammel. De mægtigste qirajier bruger ting med så stor kraft, at selv en drage ville tøve.
 
 Bring mig Qiraji Bindings of Command og nogle mindre materialer, så laver jeg et par mægtige støvler til dig.
@@ -840,7 +840,7 @@ done = [[Godt klaret, {navn}. Du har bevist, at du ikke er nogen almindelig død
 Jeg giver dig disse i tillid til, at de hjælper dig med at knuse de modbydelige qirajier.]] },
 
 [8602] = { en = "Stormcaller's Pauldrons", title = "Stormkalderens skulderplader",
-objective = "Bring Qiraji Bindings of Dominance, 2 af livets idoler, 5 guldskarabæer og 5 krystalskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Neutral, før du kan fuldføre opgaven.",
+objective = "Bring Qiraji Bindings of Dominance, 2 af livets idoler, 5 guldskarabæer og 5 krystalskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Neutral}, før du kan fuldføre opgaven.",
 text = [[Hos os siges det, at de dødelige folkeslags udsmykkede skulderrustninger begyndte som et forsøg på at efterligne en drages vinger.
 
 Bring mig de bånd, qirajiernes øverste ledere bærer, så former jeg dem til et sæt skulderplader, der er frygteligere end selv Nefarians vinger!]],
@@ -848,7 +848,7 @@ progress = "Har du samlet de materialer, jeg har brug for?",
 done = "Af de materialer, du bringer, og af skællene fra vores faldne qirajifjender laver jeg disse skulderplader til dig, dødelige. Må de give dig den beskyttelse, du har brug for, og må synet af dem slå vores fjender med rædsel." },
 
 [8603] = { en = "Vestments of the Oracle", title = "Oraklets klædning",
-objective = "Bring den gamle guds skal, 2 af dødens idoler, 5 stenskarabæer og 5 krystalskarabæer til Vethsera i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Honored, før du kan fuldføre opgaven.",
+objective = "Bring den gamle guds skal, 2 af dødens idoler, 5 stenskarabæer og 5 krystalskarabæer til Vethsera i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Honored}, før du kan fuldføre opgaven.",
 text = [[Den unævnelige gamle gud vågner langsomt af sin slummer under Ahn'Qiraj. Den frygtelige skæbne, der venter Azeroth, kan komme om dage eller om år. Tid betyder intet for væsner med hans magt.
 
 Når stjernerne står rigtigt, vil han lade sin frygtelige vrede gå ud over alt levende. Du må finde ham før da og finde en måde at gøre en ende på hans eksistens.
@@ -866,7 +866,7 @@ Tag imod denne klædning som symbol på den hæder og den byrde, der følger af 
 Må dens kraft hjælpe dig med de udfordringer, der venter dig, gudedræber!]] },
 
 [8621] = { en = "Stormcaller's Footguards", title = "Stormkalderens fodværn",
-objective = "Bring Qiraji Bindings of Dominance, 2 af vismandens idoler, 5 bronzeskarabæer og 5 lerskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Neutral, før du kan fuldføre opgaven.",
+objective = "Bring Qiraji Bindings of Dominance, 2 af vismandens idoler, 5 bronzeskarabæer og 5 lerskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Neutral}, før du kan fuldføre opgaven.",
 text = [[Qirajiernes magi er stærk og ældgammel. De mægtigste qirajier bruger ting med så stor kraft, at selv en drage ville tøve.
 
 Bring mig Qiraji Bindings of Dominance og nogle mindre materialer, så laver jeg et par mægtige støvler til dig.
@@ -875,7 +875,7 @@ Du får brug for dem i kampen mod fjenden.]],
 progress = "Har du skaffet de ting, jeg bad om, {navn}?" },
 
 [8622] = { en = "Stormcaller's Hauberk", title = "Stormkalderens brynje",
-objective = "Bring den gamle guds rygskjold, 2 af vismandens idoler, 5 sølvskarabæer og 5 knogleskarabæer til Vethsera i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Honored, før du kan fuldføre opgaven.",
+objective = "Bring den gamle guds rygskjold, 2 af vismandens idoler, 5 sølvskarabæer og 5 knogleskarabæer til Vethsera i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Honored}, før du kan fuldføre opgaven.",
 text = [[Den unævnelige gamle gud vågner langsomt af sin slummer under Ahn'Qiraj. Den frygtelige skæbne, der venter Azeroth, kan komme om dage eller om år. Tid betyder intet for væsner med hans magt.
 
 Når stjernerne står rigtigt, vil han lade sin frygtelige vrede gå ud over alt levende. Du må finde ham før da og finde en måde at gøre en ende på hans eksistens.
@@ -884,7 +884,7 @@ Gør det, og bring mig et stykke af hans skal. Så skænker jeg dig en rustning,
 progress = "Har du skaffet de ting, jeg bad om, {navn}?" },
 
 [8623] = { en = "Stormcaller's Diadem", title = "Stormkalderens diadem",
-objective = "Bring Vek'lors diadem, 2 af genfødslens idoler, 5 stenskarabæer og 5 krystalskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Friendly, før du kan fuldføre opgaven.",
+objective = "Bring Vek'lors diadem, 2 af genfødslens idoler, 5 stenskarabæer og 5 krystalskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Friendly}, før du kan fuldføre opgaven.",
 text = [[Tvillingekejserne ... deres uophørlige hvisken tærer langsomt på min forstand. De håner mig, for de ved, at jeg ikke kan gå længere ind i deres rige og redde min bror Arygos.
 
 I mine syner ser jeg deres uhyrlige ansigter prydet af mægtige kroner. Men jeg skal få min hævn ... jeg vil forvandle disse symboler på qirajiernes magt til nogle, der passer bedre til os.
@@ -893,7 +893,7 @@ Bring mig de materialer, jeg har brug for, {navn}. Så giver jeg dig en hovedbek
 progress = "Har du skaffet de ting, jeg bad om, {navn}?" },
 
 [8624] = { en = "Stormcaller's Leggings", title = "Stormkalderens bukser",
-objective = "Bring den store sandorms skind, 2 af stridens idoler, 5 bronzeskarabæer og 5 elfenbensskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Friendly, før du kan fuldføre opgaven.",
+objective = "Bring den store sandorms skind, 2 af stridens idoler, 5 bronzeskarabæer og 5 elfenbensskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Friendly}, før du kan fuldføre opgaven.",
 text = [[Vil du bevise dit værd over for mit folk, dødelige? Godt, måske kan vi være hinanden til gensidig hjælp.
 
 Den ældgamle sandorm, Ouro, er et væsen med sagnomspunden kraft. Rygtet siger, at selve den gamle gud skabte ham som en hån mod livet.
@@ -904,7 +904,7 @@ Bring mig en prøve af hans hud sammen med nogle mindre materialer, så laver je
 progress = "Har du skaffet de ting, jeg bad om, {navn}?" },
 
 [8625] = { en = "Enigma Shoulderpads", title = "Mysteriets skulderpuder",
-objective = "Bring Qiraji Bindings of Dominance, 2 af dødens idoler, 5 stenskarabæer og 5 bronzeskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Neutral, før du kan fuldføre opgaven.",
+objective = "Bring Qiraji Bindings of Dominance, 2 af dødens idoler, 5 stenskarabæer og 5 bronzeskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Neutral}, før du kan fuldføre opgaven.",
 text = [[Hos os siges det, at de dødelige folkeslags udsmykkede skulderrustninger begyndte som et forsøg på at efterligne en drages vinger.
 
 Bring mig de bånd, qirajiernes øverste ledere bærer, så former jeg dem til et sæt skulderplader, der er frygteligere end selv Nefarians vinger!]],
@@ -912,7 +912,7 @@ progress = "Har du samlet de materialer, jeg har brug for?",
 done = "Af de materialer, du bringer, og af skællene fra vores faldne qirajifjender laver jeg disse skulderplader til dig, dødelige. Må de give dig den beskyttelse, du har brug for, og må synet af dem slå vores fjender med rædsel." },
 
 [8626] = { en = "Striker's Footguards", title = "Angriberens fodværn",
-objective = "Bring Qiraji Bindings of Command, 2 af livets idoler, 5 stenskarabæer og 5 knogleskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Neutral, før du kan fuldføre opgaven.",
+objective = "Bring Qiraji Bindings of Command, 2 af livets idoler, 5 stenskarabæer og 5 knogleskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Neutral}, før du kan fuldføre opgaven.",
 text = [[Qirajiernes magi er stærk og ældgammel. De mægtigste qirajier bruger ting med så stor kraft, at selv en drage ville tøve.
 
 Bring mig Qiraji Bindings of Command og nogle mindre materialer, så laver jeg et par mægtige støvler til dig.
@@ -924,7 +924,7 @@ done = [[Godt klaret, {navn}. Du har bevist, at du ikke er nogen almindelig død
 Jeg giver dig disse i tillid til, at de hjælper dig med at knuse de modbydelige qirajier.]] },
 
 [8627] = { en = "Avenger's Breastplate", title = "Hævnerens brystplade",
-objective = "Bring den gamle guds rygskjold, 2 af vismandens idoler, 5 sølvskarabæer og 5 knogleskarabæer til Vethsera i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Honored, før du kan fuldføre opgaven.",
+objective = "Bring den gamle guds rygskjold, 2 af vismandens idoler, 5 sølvskarabæer og 5 knogleskarabæer til Vethsera i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Honored}, før du kan fuldføre opgaven.",
 text = [[Den unævnelige gamle gud vågner langsomt af sin slummer under Ahn'Qiraj. Den frygtelige skæbne, der venter Azeroth, kan komme om dage eller om år. Tid betyder intet for væsner med hans magt.
 
 Når stjernerne står rigtigt, vil han lade sin frygtelige vrede gå ud over alt levende. Du må finde ham før da og finde en måde at gøre en ende på hans eksistens.
@@ -942,7 +942,7 @@ Tag imod denne brystplade som symbol på den hæder og den byrde, der følger af
 Må dens kraft hjælpe dig med de udfordringer, der venter dig, gudedræber!]] },
 
 [8628] = { en = "Avenger's Crown", title = "Hævnerens krone",
-objective = "Bring Vek'lors diadem, 2 af genfødslens idoler, 5 stenskarabæer og 5 krystalskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Friendly, før du kan fuldføre opgaven.",
+objective = "Bring Vek'lors diadem, 2 af genfødslens idoler, 5 stenskarabæer og 5 krystalskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Friendly}, før du kan fuldføre opgaven.",
 text = [[Tvillingekejserne ... deres uophørlige hvisken tærer langsomt på min forstand. De håner mig, for de ved, at jeg ikke kan gå længere ind i deres rige og redde min bror Arygos.
 
 I mine syner ser jeg deres uhyrlige ansigter prydet af mægtige kroner. Men jeg skal få min hævn ... jeg vil forvandle disse symboler på qirajiernes magt til nogle, der passer bedre til os.
@@ -952,7 +952,7 @@ progress = "Har du samlet de materialer, jeg har brug for?",
 done = "Af de materialer, du bringer, og af skællene fra vores faldne qirajifjender laver jeg disse skulderplader til dig, dødelige. Må de give dig den beskyttelse, du har brug for, og må synet af dem slå vores fjender med rædsel." },
 
 [8629] = { en = "Avenger's Legguards", title = "Hævnerens benskinner",
-objective = "Bring den store sandorms skind, 2 af stridens idoler, 5 bronzeskarabæer og 5 elfenbensskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Friendly, før du kan fuldføre opgaven.",
+objective = "Bring den store sandorms skind, 2 af stridens idoler, 5 bronzeskarabæer og 5 elfenbensskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Friendly}, før du kan fuldføre opgaven.",
 text = [[Vil du bevise dit værd over for mit folk, dødelige? Godt, måske kan vi være hinanden til gensidig hjælp.
 
 Den ældgamle sandorm, Ouro, er et væsen med sagnomspunden kraft. Rygtet siger, at selve den gamle gud skabte ham som en hån mod livet.
@@ -964,7 +964,7 @@ progress = "Har du de materialer med, jeg har brug for, {navn}?",
 done = "Ja ... ormens skind bliver et fremragende beskyttende lag. Sammen med de stærkeste dele fra de qirajier, vi har tilintetgjort på vejen hertil, burde det blive et formidabelt stykke rustning. Må det hjælpe dig, når du møder de usigelige rædsler, der venter derinde!" },
 
 [8630] = { en = "Avenger's Pauldrons", title = "Hævnerens skulderplader",
-objective = "Bring Qiraji Bindings of Dominance, 2 af livets idoler, 5 krystalskarabæer og 5 guldskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Neutral, før du kan fuldføre opgaven.",
+objective = "Bring Qiraji Bindings of Dominance, 2 af livets idoler, 5 krystalskarabæer og 5 guldskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Neutral}, før du kan fuldføre opgaven.",
 text = [[Hos os siges det, at de dødelige folkeslags udsmykkede skulderrustninger begyndte som et forsøg på at efterligne en drages vinger.
 
 Bring mig de bånd, qirajiernes øverste ledere bærer, så former jeg dem til et sæt skulderplader, der er frygteligere end selv Nefarians vinger!]],
@@ -972,7 +972,7 @@ progress = "Har du samlet de materialer, jeg har brug for?",
 done = "Af de materialer, du bringer, og af skællene fra vores faldne qirajifjender laver jeg disse skulderplader til dig, dødelige. Må de give dig den beskyttelse, du har brug for, og må synet af dem slå vores fjender med rædsel." },
 
 [8631] = { en = "Enigma Leggings", title = "Mysteriets bukser",
-objective = "Bring Ouros ubeskadigede hud, 2 af vismandens idoler, 5 sølvskarabæer og 5 knogleskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Friendly, før du kan fuldføre opgaven.",
+objective = "Bring Ouros ubeskadigede hud, 2 af vismandens idoler, 5 sølvskarabæer og 5 knogleskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Friendly}, før du kan fuldføre opgaven.",
 text = [[Vil du bevise dit værd over for mit folk, dødelige? Godt, måske kan vi være hinanden til gensidig hjælp.
 
 Den ældgamle sandorm, Ouro, er et væsen med sagnomspunden kraft. Rygtet siger, at selve den gamle gud skabte ham som en hån mod livet.
@@ -983,7 +983,7 @@ Bring mig en prøve af hans hud sammen med nogle mindre materialer, så laver je
 progress = "Har du skaffet de ting, jeg bad om, {navn}?" },
 
 [8632] = { en = "Enigma Circlet", title = "Mysteriets pandebånd",
-objective = "Bring Vek'nilashs pandebånd, 2 af nattens idoler, 5 bronzeskarabæer og 5 elfenbensskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Friendly, før du kan fuldføre opgaven.",
+objective = "Bring Vek'nilashs pandebånd, 2 af nattens idoler, 5 bronzeskarabæer og 5 elfenbensskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Friendly}, før du kan fuldføre opgaven.",
 text = [[Tvillingekejserne ... deres uophørlige hvisken tærer langsomt på min forstand. De håner mig, for de ved, at jeg ikke kan gå længere ind i deres rige og redde min bror Arygos.
 
 I mine syner ser jeg deres uhyrlige ansigter prydet af mægtige kroner. Men jeg skal få min hævn ... jeg vil forvandle disse symboler på qirajiernes magt til nogle, der passer bedre til os.
@@ -995,7 +995,7 @@ done = [[Det lykkedes dig! Tvillingekejsernes hvisken er forstummet.
 Tag dette som belønning. Bare synet af det vil slå qirajiernes hjerter med rædsel ... det skal minde dem om deres faldne ledere og om den dødelige, der dræbte dem.]] },
 
 [8633] = { en = "Enigma Robes", title = "Mysteriets rober",
-objective = "Bring den gamle guds skal, 2 af solens idoler, 5 guldskarabæer og 5 lerskarabæer til Vethsera i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Honored, før du kan fuldføre opgaven.",
+objective = "Bring den gamle guds skal, 2 af solens idoler, 5 guldskarabæer og 5 lerskarabæer til Vethsera i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Honored}, før du kan fuldføre opgaven.",
 text = [[Den unævnelige gamle gud vågner langsomt af sin slummer under Ahn'Qiraj. Den frygtelige skæbne, der venter Azeroth, kan komme om dage eller om år. Tid betyder intet for væsner med hans magt.
 
 Når stjernerne står rigtigt, vil han lade sin frygtelige vrede gå ud over alt levende. Du må finde ham før da og finde en måde at gøre en ende på hans eksistens.
@@ -1013,7 +1013,7 @@ Tag imod disse rober som symbol på den hæder og den byrde, der følger af dine
 Må deres kraft hjælpe dig med de udfordringer, der venter dig, gudedræber!]] },
 
 [8634] = { en = "Enigma Boots", title = "Mysteriets støvler",
-objective = "Bring Qiraji Bindings of Dominance, 2 af solens idoler, 5 sølvskarabæer og 5 krystalskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Neutral, før du kan fuldføre opgaven.",
+objective = "Bring Qiraji Bindings of Dominance, 2 af solens idoler, 5 sølvskarabæer og 5 krystalskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Neutral}, før du kan fuldføre opgaven.",
 text = [[Qirajiernes magi er stærk og ældgammel. De mægtigste qirajier bruger ting med så stor kraft, at selv en drage ville tøve.
 
 Bring mig Qiraji Bindings of Dominance og nogle mindre materialer, så laver jeg et par mægtige støvler til dig.
@@ -1025,7 +1025,7 @@ done = [[Godt klaret, {navn}. Du har bevist, at du ikke er nogen almindelig død
 Jeg giver dig disse i tillid til, at de hjælper dig med at knuse de modbydelige qirajier.]] },
 
 [8637] = { en = "Deathdealer's Boots", title = "Dødsuddelerens støvler",
-objective = "Bring Qiraji Bindings of Command, 2 af stridens idoler, 5 krystalskarabæer og 5 knogleskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Neutral, før du kan fuldføre opgaven.",
+objective = "Bring Qiraji Bindings of Command, 2 af stridens idoler, 5 krystalskarabæer og 5 knogleskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Neutral}, før du kan fuldføre opgaven.",
 text = [[Qirajiernes magi er stærk og ældgammel. De mægtigste qirajier bruger ting med så stor kraft, at selv en drage ville tøve.
 
 Bring mig Qiraji Bindings of Command og nogle mindre materialer, så laver jeg et par mægtige støvler til dig.
@@ -1037,7 +1037,7 @@ done = [[Godt klaret, {navn}. Du har bevist, at du ikke er nogen almindelig død
 Jeg giver dig disse i tillid til, at de hjælper dig med at knuse de modbydelige qirajier.]] },
 
 [8638] = { en = "Deathdealer's Vest", title = "Dødsuddelerens vest",
-objective = "Bring den gamle guds rygskjold, 2 af stridens idoler, 5 bronzeskarabæer og 5 elfenbensskarabæer til Vethsera i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Honored, før du kan fuldføre opgaven.",
+objective = "Bring den gamle guds rygskjold, 2 af stridens idoler, 5 bronzeskarabæer og 5 elfenbensskarabæer til Vethsera i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Honored}, før du kan fuldføre opgaven.",
 text = [[Den unævnelige gamle gud vågner langsomt af sin slummer under Ahn'Qiraj. Den frygtelige skæbne, der venter Azeroth, kan komme om dage eller om år. Tid betyder intet for væsner med hans magt.
 
 Når stjernerne står rigtigt, vil han lade sin frygtelige vrede gå ud over alt levende. Du må finde ham før da og finde en måde at gøre en ende på hans eksistens.
@@ -1055,7 +1055,7 @@ Tag imod denne brystplade som symbol på den hæder og den byrde, der følger af
 Må dens kraft hjælpe dig med de udfordringer, der venter dig, gudedræber!]] },
 
 [8639] = { en = "Deathdealer's Helm", title = "Dødsuddelerens hjelm",
-objective = "Bring Vek'lors diadem, 2 af krigens idoler, 5 guldskarabæer og 5 lerskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Friendly, før du kan fuldføre opgaven.",
+objective = "Bring Vek'lors diadem, 2 af krigens idoler, 5 guldskarabæer og 5 lerskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Friendly}, før du kan fuldføre opgaven.",
 text = [[Tvillingekejserne ... deres uophørlige hvisken tærer langsomt på min forstand. De håner mig, for de ved, at jeg ikke kan gå længere ind i deres rige og redde min bror Arygos.
 
 I mine syner ser jeg deres uhyrlige ansigter prydet af mægtige kroner. Men jeg skal få min hævn ... jeg vil forvandle disse symboler på qirajiernes magt til nogle, der passer bedre til os.
@@ -1067,7 +1067,7 @@ done = [[Det lykkedes dig! Tvillingekejsernes hvisken er forstummet.
 Tag dette som belønning. Bare synet af det vil slå qirajiernes hjerter med rædsel ... det skal minde dem om deres faldne ledere og om den dødelige, der dræbte dem.]] },
 
 [8640] = { en = "Deathdealer's Leggings", title = "Dødsuddelerens bukser",
-objective = "Bring Ouros ubeskadigede hud, 2 af nattens idoler, 5 stenskarabæer og 5 krystalskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Friendly, før du kan fuldføre opgaven.",
+objective = "Bring Ouros ubeskadigede hud, 2 af nattens idoler, 5 stenskarabæer og 5 krystalskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Friendly}, før du kan fuldføre opgaven.",
 text = [[Vil du bevise dit værd over for mit folk, dødelige? Godt, måske kan vi være hinanden til gensidig hjælp.
 
 Den ældgamle sandorm, Ouro, er et væsen med sagnomspunden kraft. Rygtet siger, at selve den gamle gud skabte ham som en hån mod livet.
@@ -1078,7 +1078,7 @@ Bring mig en prøve af hans hud sammen med nogle mindre materialer, så laver je
 progress = "Har du skaffet de ting, jeg bad om, {navn}?" },
 
 [8641] = { en = "Deathdealer's Spaulders", title = "Dødsuddelerens skulderstykker",
-objective = "Bring Qiraji Bindings of Command, 2 af solens idoler, 5 sølvskarabæer og 5 lerskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Neutral, før du kan fuldføre opgaven.",
+objective = "Bring Qiraji Bindings of Command, 2 af solens idoler, 5 sølvskarabæer og 5 lerskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Neutral}, før du kan fuldføre opgaven.",
 text = [[Hos os siges det, at de dødelige folkeslags udsmykkede skulderrustninger begyndte som et forsøg på at efterligne en drages vinger.
 
 Bring mig de bånd, qirajiernes øverste ledere bærer, så former jeg dem til et sæt skulderplader, der er frygteligere end selv Nefarians vinger!]],
@@ -1089,7 +1089,7 @@ done = "Af de materialer, du bringer, og af skællene fra vores faldne qirajifje
 done = "Det er godt at vide, at folkene i dette land stadig ærer de ældgamle racer. Jeg ønsker dig alt godt, {navn}, og giver dig dette tegn ..." },
 
 [8655] = { en = "Avenger's Greaves", title = "Hævnerens kampstøvler",
-objective = "Bring Qiraji Bindings of Dominance, 2 af vismandens idoler, 5 bronzeskarabæer og 5 lerskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Neutral, før du kan fuldføre opgaven.",
+objective = "Bring Qiraji Bindings of Dominance, 2 af vismandens idoler, 5 bronzeskarabæer og 5 lerskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Neutral}, før du kan fuldføre opgaven.",
 text = [[Qirajiernes magi er stærk og ældgammel. De mægtigste qirajier bruger ting med så stor kraft, at selv en drage ville tøve.
 
 Bring mig Qiraji Bindings of Dominance og nogle mindre materialer, så laver jeg et par mægtige støvler til dig.
@@ -1101,7 +1101,7 @@ done = [[Godt klaret, {navn}. Du har bevist, at du ikke er nogen almindelig død
 Jeg giver dig disse i tillid til, at de hjælper dig med at knuse de modbydelige qirajier.]] },
 
 [8656] = { en = "Striker's Hauberk", title = "Angriberens brynje",
-objective = "Bring den gamle guds rygskjold, 2 af livets idoler, 5 guldskarabæer og 5 lerskarabæer til Vethsera i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Honored, før du kan fuldføre opgaven.",
+objective = "Bring den gamle guds rygskjold, 2 af livets idoler, 5 guldskarabæer og 5 lerskarabæer til Vethsera i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Honored}, før du kan fuldføre opgaven.",
 text = [[Den unævnelige gamle gud vågner langsomt af sin slummer under Ahn'Qiraj. Den frygtelige skæbne, der venter Azeroth, kan komme om dage eller om år. Tid betyder intet for væsner med hans magt.
 
 Når stjernerne står rigtigt, vil han lade sin frygtelige vrede gå ud over alt levende. Du må finde ham før da og finde en måde at gøre en ende på hans eksistens.
@@ -1119,7 +1119,7 @@ Tag imod denne brystplade som symbol på den hæder og den byrde, der følger af
 Må dens kraft hjælpe dig med de udfordringer, der venter dig, gudedræber!]] },
 
 [8657] = { en = "Striker's Diadem", title = "Angriberens diadem",
-objective = "Bring Vek'lors diadem, 2 af stridens idoler, 5 bronzeskarabæer og 5 elfenbensskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Friendly, før du kan fuldføre opgaven.",
+objective = "Bring Vek'lors diadem, 2 af stridens idoler, 5 bronzeskarabæer og 5 elfenbensskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Friendly}, før du kan fuldføre opgaven.",
 text = [[Tvillingekejserne ... deres uophørlige hvisken tærer langsomt på min forstand. De håner mig, for de ved, at jeg ikke kan gå længere ind i deres rige og redde min bror Arygos.
 
 I mine syner ser jeg deres uhyrlige ansigter prydet af mægtige kroner. Men jeg skal få min hævn ... jeg vil forvandle disse symboler på qirajiernes magt til nogle, der passer bedre til os.
@@ -1131,7 +1131,7 @@ done = [[Det lykkedes dig! Tvillingekejsernes hvisken er forstummet.
 Tag dette som belønning. Bare synet af det vil slå qirajiernes hjerter med rædsel ... det skal minde dem om deres faldne ledere og om den dødelige, der dræbte dem.]] },
 
 [8658] = { en = "Striker's Leggings", title = "Angriberens bukser",
-objective = "Bring den store sandorms skind, 2 af solens idoler, 5 sølvskarabæer og 5 knogleskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Friendly, før du kan fuldføre opgaven.",
+objective = "Bring den store sandorms skind, 2 af solens idoler, 5 sølvskarabæer og 5 knogleskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Friendly}, før du kan fuldføre opgaven.",
 text = [[Vil du bevise dit værd over for mit folk, dødelige? Godt, måske kan vi være hinanden til gensidig hjælp.
 
 Den ældgamle sandorm, Ouro, er et væsen med sagnomspunden kraft. Rygtet siger, at selve den gamle gud skabte ham som en hån mod livet.
@@ -1142,7 +1142,7 @@ Bring mig en prøve af hans hud sammen med nogle mindre materialer, så laver je
 progress = "Har du skaffet de ting, jeg bad om, {navn}?" },
 
 [8659] = { en = "Striker's Pauldrons", title = "Angriberens skulderplader",
-objective = "Bring Qiraji Bindings of Command, 2 af krigens idoler, 5 krystalskarabæer og 5 elfenbensskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Neutral, før du kan fuldføre opgaven.",
+objective = "Bring Qiraji Bindings of Command, 2 af krigens idoler, 5 krystalskarabæer og 5 elfenbensskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Neutral}, før du kan fuldføre opgaven.",
 text = [[Hos os siges det, at de dødelige folkeslags udsmykkede skulderrustninger begyndte som et forsøg på at efterligne en drages vinger.
 
 Bring mig de bånd, qirajiernes øverste ledere bærer, så former jeg dem til et sæt skulderplader, der er frygteligere end selv Nefarians vinger!]],
@@ -1150,7 +1150,7 @@ progress = "Har du samlet de materialer, jeg har brug for?",
 done = "Af de materialer, du bringer, og af skællene fra vores faldne qirajifjender laver jeg disse skulderplader til dig, dødelige. Må de give dig den beskyttelse, du har brug for, og må synet af dem slå vores fjender med rædsel." },
 
 [8660] = { en = "Doomcaller's Footwraps", title = "Dommedagskalderens fodbind",
-objective = "Bring Qiraji Bindings of Dominance, 2 af nattens idoler, 5 lerskarabæer og 5 elfenbensskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Neutral, før du kan fuldføre opgaven.",
+objective = "Bring Qiraji Bindings of Dominance, 2 af nattens idoler, 5 lerskarabæer og 5 elfenbensskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Neutral}, før du kan fuldføre opgaven.",
 text = [[Qirajiernes magi er stærk og ældgammel. De mægtigste qirajier bruger ting med så stor kraft, at selv en drage ville tøve.
 
 Bring mig Qiraji Bindings of Dominance og nogle mindre materialer, så laver jeg et par mægtige støvler til dig.
@@ -1162,7 +1162,7 @@ done = [[Godt klaret, {navn}. Du har bevist, at du ikke er nogen almindelig død
 Jeg giver dig disse i tillid til, at de hjælper dig med at knuse de modbydelige qirajier.]] },
 
 [8661] = { en = "Doomcaller's Robes", title = "Dommedagskalderens rober",
-objective = "Bring den gamle guds skal, 2 af nattens idoler, 5 stenskarabæer og 5 krystalskarabæer til Vethsera i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Honored, før du kan fuldføre opgaven.",
+objective = "Bring den gamle guds skal, 2 af nattens idoler, 5 stenskarabæer og 5 krystalskarabæer til Vethsera i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Honored}, før du kan fuldføre opgaven.",
 text = [[Den unævnelige gamle gud vågner langsomt af sin slummer under Ahn'Qiraj. Den frygtelige skæbne, der venter Azeroth, kan komme om dage eller om år. Tid betyder intet for væsner med hans magt.
 
 Når stjernerne står rigtigt, vil han lade sin frygtelige vrede gå ud over alt levende. Du må finde ham før da og finde en måde at gøre en ende på hans eksistens.
@@ -1170,7 +1170,7 @@ Når stjernerne står rigtigt, vil han lade sin frygtelige vrede gå ud over alt
 Gør det, og bring mig et stykke af hans skal. Så skænker jeg dig en rustning, som ingen dødelig nogensinde har båret ... en rustning, der er værdig for den, der har dræbt en gud!]] },
 
 [8662] = { en = "Doomcaller's Circlet", title = "Dommedagskalderens pandebånd",
-objective = "Bring Vek'nilashs pandebånd, 2 af dødens idoler, 5 sølvskarabæer og 5 knogleskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Friendly, før du kan fuldføre opgaven.",
+objective = "Bring Vek'nilashs pandebånd, 2 af dødens idoler, 5 sølvskarabæer og 5 knogleskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Friendly}, før du kan fuldføre opgaven.",
 text = [[Tvillingekejserne ... deres uophørlige hvisken tærer langsomt på min forstand. De håner mig, for de ved, at jeg ikke kan gå længere ind i deres rige og redde min bror Arygos.
 
 I mine syner ser jeg deres uhyrlige ansigter prydet af mægtige kroner. Men jeg skal få min hævn ... jeg vil forvandle disse symboler på qirajiernes magt til nogle, der passer bedre til os.
@@ -1182,7 +1182,7 @@ done = [[Det lykkedes dig! Tvillingekejsernes hvisken er forstummet.
 Tag dette som belønning. Bare synet af det vil slå qirajiernes hjerter med rædsel ... det skal minde dem om deres faldne ledere og om den dødelige, der dræbte dem.]] },
 
 [8663] = { en = "Doomcaller's Trousers", title = "Dommedagskalderens bukser",
-objective = "Bring den store sandorms skind, 2 af genfødslens idoler, 5 guldskarabæer og 5 lerskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Friendly, før du kan fuldføre opgaven.",
+objective = "Bring den store sandorms skind, 2 af genfødslens idoler, 5 guldskarabæer og 5 lerskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Friendly}, før du kan fuldføre opgaven.",
 text = [[Vil du bevise dit værd over for mit folk, dødelige? Godt, måske kan vi være hinanden til gensidig hjælp.
 
 Den ældgamle sandorm, Ouro, er et væsen med sagnomspunden kraft. Rygtet siger, at selve den gamle gud skabte ham som en hån mod livet.
@@ -1194,7 +1194,7 @@ progress = "Har du de materialer med, jeg har brug for, {navn}?",
 done = "Ja ... ormens skind bliver et fremragende beskyttende lag. Sammen med de stærkeste dele fra de qirajier, vi har tilintetgjort på vejen hertil, burde det blive et formidabelt stykke rustning. Må det hjælpe dig, når du møder de usigelige rædsler, der venter derinde!" },
 
 [8664] = { en = "Doomcaller's Mantle", title = "Dommedagskalderens skulderkåbe",
-objective = "Bring Qiraji Bindings of Dominance, 2 af vismandens idoler, 5 bronzeskarabæer og 5 knogleskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Neutral, før du kan fuldføre opgaven.",
+objective = "Bring Qiraji Bindings of Dominance, 2 af vismandens idoler, 5 bronzeskarabæer og 5 knogleskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Neutral}, før du kan fuldføre opgaven.",
 text = [[Hos os siges det, at de dødelige folkeslags udsmykkede skulderrustninger begyndte som et forsøg på at efterligne en drages vinger.
 
 Bring mig de bånd, qirajiernes øverste ledere bærer, så former jeg dem til et sæt skulderplader, der er frygteligere end selv Nefarians vinger!]],
@@ -1202,7 +1202,7 @@ progress = "Har du samlet de materialer, jeg har brug for?",
 done = "Af de materialer, du bringer, og af skællene fra vores faldne qirajifjender laver jeg disse skulderplader til dig, dødelige. Må de give dig den beskyttelse, du har brug for, og må synet af dem slå vores fjender med rædsel." },
 
 [8665] = { en = "Genesis Boots", title = "Skabelsens støvler",
-objective = "Bring Qiraji Bindings of Dominance, 2 af genfødslens idoler, 5 stenskarabæer og 5 sølvskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Neutral, før du kan fuldføre opgaven.",
+objective = "Bring Qiraji Bindings of Dominance, 2 af genfødslens idoler, 5 stenskarabæer og 5 sølvskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Neutral}, før du kan fuldføre opgaven.",
 text = [[Qirajiernes magi er stærk og ældgammel. De mægtigste qirajier bruger ting med så stor kraft, at selv en drage ville tøve.
 
 Bring mig Qiraji Bindings of Dominance og nogle mindre materialer, så laver jeg et par mægtige støvler til dig.
@@ -1214,7 +1214,7 @@ done = [[Godt klaret, {navn}. Du har bevist, at du ikke er nogen almindelig død
 Jeg giver dig disse i tillid til, at de hjælper dig med at knuse de modbydelige qirajier.]] },
 
 [8666] = { en = "Genesis Vest", title = "Skabelsens vest",
-objective = "Bring den gamle guds skal, 2 af genfødslens idoler, 5 bronzeskarabæer og 5 elfenbensskarabæer til Vethsera i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Honored, før du kan fuldføre opgaven.",
+objective = "Bring den gamle guds skal, 2 af genfødslens idoler, 5 bronzeskarabæer og 5 elfenbensskarabæer til Vethsera i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Honored}, før du kan fuldføre opgaven.",
 text = [[Den unævnelige gamle gud vågner langsomt af sin slummer under Ahn'Qiraj. Den frygtelige skæbne, der venter Azeroth, kan komme om dage eller om år. Tid betyder intet for væsner med hans magt.
 
 Når stjernerne står rigtigt, vil han lade sin frygtelige vrede gå ud over alt levende. Du må finde ham før da og finde en måde at gøre en ende på hans eksistens.
@@ -1232,7 +1232,7 @@ Tag imod denne brystplade som symbol på den hæder og den byrde, der følger af
 Må dens kraft hjælpe dig med de udfordringer, der venter dig, gudedræber!]] },
 
 [8667] = { en = "Genesis Helm", title = "Skabelsens hjelm",
-objective = "Bring Vek'lors diadem, 2 af livets idoler, 5 guldskarabæer og 5 lerskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Friendly, før du kan fuldføre opgaven.",
+objective = "Bring Vek'lors diadem, 2 af livets idoler, 5 guldskarabæer og 5 lerskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Friendly}, før du kan fuldføre opgaven.",
 text = [[Tvillingekejserne ... deres uophørlige hvisken tærer langsomt på min forstand. De håner mig, for de ved, at jeg ikke kan gå længere ind i deres rige og redde min bror Arygos.
 
 I mine syner ser jeg deres uhyrlige ansigter prydet af mægtige kroner. Men jeg skal få min hævn ... jeg vil forvandle disse symboler på qirajiernes magt til nogle, der passer bedre til os.
@@ -1244,7 +1244,7 @@ done = [[Det lykkedes dig! Tvillingekejsernes hvisken er forstummet.
 Tag dette som belønning. Bare synet af det vil slå qirajiernes hjerter med rædsel ... det skal minde dem om deres faldne ledere og om den dødelige, der dræbte dem.]] },
 
 [8668] = { en = "Genesis Trousers", title = "Skabelsens bukser",
-objective = "Bring den store sandorms skind, 2 af krigens idoler, 5 stenskarabæer og 5 krystalskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Friendly, før du kan fuldføre opgaven.",
+objective = "Bring den store sandorms skind, 2 af krigens idoler, 5 stenskarabæer og 5 krystalskarabæer til Kandrostrasz i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Friendly}, før du kan fuldføre opgaven.",
 text = [[Vil du bevise dit værd over for mit folk, dødelige? Godt, måske kan vi være hinanden til gensidig hjælp.
 
 Den ældgamle sandorm, Ouro, er et væsen med sagnomspunden kraft. Rygtet siger, at selve den gamle gud skabte ham som en hån mod livet.
@@ -1256,7 +1256,7 @@ progress = "Har du de materialer med, jeg har brug for, {navn}?",
 done = "Ja ... ormens skind bliver et fremragende beskyttende lag. Sammen med de stærkeste dele fra de qirajier, vi har tilintetgjort på vejen hertil, burde det blive et formidabelt stykke rustning. Må det hjælpe dig, når du møder de usigelige rædsler, der venter derinde!" },
 
 [8669] = { en = "Genesis Shoulderpads", title = "Skabelsens skulderpuder",
-objective = "Bring Qiraji Bindings of Dominance, 2 af stridens idoler, 5 guldskarabæer og 5 knogleskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst Neutral, før du kan fuldføre opgaven.",
+objective = "Bring Qiraji Bindings of Dominance, 2 af stridens idoler, 5 guldskarabæer og 5 knogleskarabæer til Andorgos i Ahn'Qiraj. Dit omdømme hos the Brood of Nozdormu skal også være mindst {Neutral}, før du kan fuldføre opgaven.",
 text = [[Hos os siges det, at de dødelige folkeslags udsmykkede skulderrustninger begyndte som et forsøg på at efterligne en drages vinger.
 
 Bring mig de bånd, qirajiernes øverste ledere bærer, så former jeg dem til et sæt skulderplader, der er frygteligere end selv Nefarians vinger!]],
@@ -1269,7 +1269,7 @@ text = "Der er tilkaldt forstærkninger til angrebet på Hive'Zora. Du er udvalg
 progress = "Har du noget at fortælle mig, {klasse}?" },
 
 [8689] = { en = "Shroud of Infinite Wisdom", title = "Den uendelige visdoms svøb",
-objective = "Bring 1 krigerisk qirajidrapering, 2 jaspisidoler, 5 guldskarabæer og 5 lerskarabæer til Keyl Swiftclaw i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst Revered, før du kan fuldføre opgaven.",
+objective = "Bring 1 krigerisk qirajidrapering, 2 jaspisidoler, 5 guldskarabæer og 5 lerskarabæer til Keyl Swiftclaw i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst {Revered}, før du kan fuldføre opgaven.",
 text = [[Det glæder mig at høre, at du hjælper os med vores angreb på Ahn'Qiraj, {navn}. Jeg kan lave noget beskyttende til dig, som vil være en hjælp i kampen mod vores fjende, {klasse}.
 
 Jeg skal bruge en af qirajiernes draperinger, som jeg selvfølgelig syer om, så den passer dig. Jeg skal også bruge idoler og skarabæer, som jeg laver et passende spænde af.
@@ -1281,7 +1281,7 @@ done = [[Ah ja ... draperingen er fejlfri.
 Tag kappen, {navn}. Må den beskytte dig mod qirajiernes modbydelige magi.]] },
 
 [8690] = { en = "Cloak of the Gathering Storm", title = "Det optrækkende uvejrs kappe",
-objective = "Bring 1 majestætisk qirajidrapering, 2 obsidianidoler, 5 lerskarabæer og 5 guldskarabæer til Keyl Swiftclaw i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst Revered, før du kan fuldføre opgaven.",
+objective = "Bring 1 majestætisk qirajidrapering, 2 obsidianidoler, 5 lerskarabæer og 5 guldskarabæer til Keyl Swiftclaw i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst {Revered}, før du kan fuldføre opgaven.",
 text = [[Det glæder mig at høre, at du hjælper os med vores angreb på Ahn'Qiraj, {navn}. Jeg kan lave noget beskyttende til dig, som vil være en hjælp i kampen mod vores fjende, {klasse}.
 
 Jeg skal bruge en af qirajiernes draperinger, som jeg selvfølgelig syer om, så den passer dig. Jeg skal også bruge idoler og skarabæer, som jeg laver et passende spænde af.
@@ -1293,7 +1293,7 @@ done = [[Ah ja ... draperingen er fejlfri.
 Tag kappen, {navn}. Må den beskytte dig mod qirajiernes modbydelige magi.]] },
 
 [8691] = { en = "Drape of Vaulted Secrets", title = "De gemte hemmeligheders drapering",
-objective = "Bring 1 krigerisk qirajidrapering, 2 alabastidoler, 5 stenskarabæer og 5 krystalskarabæer til Keyl Swiftclaw i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst Revered, før du kan fuldføre opgaven.",
+objective = "Bring 1 krigerisk qirajidrapering, 2 alabastidoler, 5 stenskarabæer og 5 krystalskarabæer til Keyl Swiftclaw i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst {Revered}, før du kan fuldføre opgaven.",
 text = [[Det glæder mig at høre, at du hjælper os med vores angreb på Ahn'Qiraj, {navn}. Jeg kan lave noget beskyttende til dig, som vil være en hjælp i kampen mod vores fjende, {klasse}.
 
 Jeg skal bruge en af qirajiernes draperinger, som jeg selvfølgelig syer om, så den passer dig. Jeg skal også bruge idoler og skarabæer, som jeg laver et passende spænde af.
@@ -1305,7 +1305,7 @@ done = [[Ah ja ... draperingen er fejlfri.
 Tag kappen, {navn}. Må den beskytte dig mod qirajiernes modbydelige magi.]] },
 
 [8692] = { en = "Cloak of Unending Life", title = "Det uendelige livs kappe",
-objective = "Bring 1 majestætisk qirajidrapering, 2 cinnoberrøde idoler, 5 sølvskarabæer og 5 knogleskarabæer til Keyl Swiftclaw i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst Revered, før du kan fuldføre opgaven.",
+objective = "Bring 1 majestætisk qirajidrapering, 2 cinnoberrøde idoler, 5 sølvskarabæer og 5 knogleskarabæer til Keyl Swiftclaw i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst {Revered}, før du kan fuldføre opgaven.",
 text = [[Det glæder mig at høre, at du hjælper os med vores angreb på Ahn'Qiraj, {navn}. Jeg kan lave noget beskyttende til dig, som vil være en hjælp i kampen mod vores fjende, {klasse}.
 
 Jeg skal bruge en af qirajiernes draperinger, som jeg selvfølgelig syer om, så den passer dig. Jeg skal også bruge idoler og skarabæer, som jeg laver et passende spænde af.
@@ -1317,7 +1317,7 @@ done = [[Ah ja ... draperingen er fejlfri.
 Tag kappen, {navn}. Må den beskytte dig mod qirajiernes modbydelige magi.]] },
 
 [8693] = { en = "Cloak of Veiled Shadows", title = "De slørede skyggers kappe",
-objective = "Bring 1 krigerisk qirajidrapering, 2 azurblå idoler, 5 bronzeskarabæer og 5 elfenbensskarabæer til Keyl Swiftclaw i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst Revered, før du kan fuldføre opgaven.",
+objective = "Bring 1 krigerisk qirajidrapering, 2 azurblå idoler, 5 bronzeskarabæer og 5 elfenbensskarabæer til Keyl Swiftclaw i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst {Revered}, før du kan fuldføre opgaven.",
 text = [[Det glæder mig at høre, at du hjælper os med vores angreb på Ahn'Qiraj, {navn}. Jeg kan lave noget beskyttende til dig, som vil være en hjælp i kampen mod vores fjende, {klasse}.
 
 Jeg skal bruge en af qirajiernes draperinger, som jeg selvfølgelig syer om, så den passer dig. Jeg skal også bruge idoler og skarabæer, som jeg laver et passende spænde af.
@@ -1329,7 +1329,7 @@ done = [[Ah ja ... draperingen er fejlfri.
 Tag kappen, {navn}. Må den beskytte dig mod qirajiernes modbydelige magi.]] },
 
 [8694] = { en = "Shroud of Unspoken Names", title = "De unævnte navnes svøb",
-objective = "Bring 1 majestætisk qirajidrapering, 2 ravidoler, 5 elfenbensskarabæer og 5 bronzeskarabæer til Keyl Swiftclaw i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst Revered, før du kan fuldføre opgaven.",
+objective = "Bring 1 majestætisk qirajidrapering, 2 ravidoler, 5 elfenbensskarabæer og 5 bronzeskarabæer til Keyl Swiftclaw i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst {Revered}, før du kan fuldføre opgaven.",
 text = [[Det glæder mig at høre, at du hjælper os med vores angreb på Ahn'Qiraj, {navn}. Jeg kan lave noget beskyttende til dig, som vil være en hjælp i kampen mod vores fjende, {klasse}.
 
 Jeg skal bruge en af qirajiernes draperinger, som jeg selvfølgelig syer om, så den passer dig. Jeg skal også bruge idoler og skarabæer, som jeg laver et passende spænde af.
@@ -1341,7 +1341,7 @@ done = [[Ah ja ... draperingen er fejlfri.
 Tag kappen, {navn}. Må den beskytte dig mod qirajiernes modbydelige magi.]] },
 
 [8695] = { en = "Cape of Eternal Justice", title = "Den evige retfærdigheds kappe",
-objective = "Bring 1 majestætisk qirajidrapering, 2 obsidianidoler, 5 guldskarabæer og 5 lerskarabæer til Keyl Swiftclaw i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst Revered, før du kan fuldføre opgaven.",
+objective = "Bring 1 majestætisk qirajidrapering, 2 obsidianidoler, 5 guldskarabæer og 5 lerskarabæer til Keyl Swiftclaw i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst {Revered}, før du kan fuldføre opgaven.",
 text = [[Det glæder mig at høre, at du hjælper os med vores angreb på Ahn'Qiraj, {navn}. Jeg kan lave noget beskyttende til dig, som vil være en hjælp i kampen mod vores fjende, {klasse}.
 
 Jeg skal bruge en af qirajiernes draperinger, som jeg selvfølgelig syer om, så den passer dig. Jeg skal også bruge idoler og skarabæer, som jeg laver et passende spænde af.
@@ -1353,7 +1353,7 @@ done = [[Ah ja ... draperingen er fejlfri.
 Tag kappen, {navn}. Må den beskytte dig mod qirajiernes modbydelige magi.]] },
 
 [8696] = { en = "Cloak of the Unseen Path", title = "Den usete stis kappe",
-objective = "Bring 1 majestætisk qirajidrapering, 2 lysende idoler, 5 stenskarabæer og 5 krystalskarabæer til Keyl Swiftclaw i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst Revered, før du kan fuldføre opgaven.",
+objective = "Bring 1 majestætisk qirajidrapering, 2 lysende idoler, 5 stenskarabæer og 5 krystalskarabæer til Keyl Swiftclaw i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst {Revered}, før du kan fuldføre opgaven.",
 text = [[Det glæder mig at høre, at du hjælper os med vores angreb på Ahn'Qiraj, {navn}. Jeg kan lave noget beskyttende til dig, som vil være en hjælp i kampen mod vores fjende, {klasse}.
 
 Jeg skal bruge en af qirajiernes draperinger, som jeg selvfølgelig syer om, så den passer dig. Jeg skal også bruge idoler og skarabæer, som jeg laver et passende spænde af.
@@ -1365,7 +1365,7 @@ done = [[Ah ja ... draperingen er fejlfri.
 Tag kappen, {navn}. Må den beskytte dig mod qirajiernes modbydelige magi.]] },
 
 [8697] = { en = "Ring of Infinite Wisdom", title = "Den uendelige visdoms ring",
-objective = "Bring 1 ceremoniel qirajiring, 2 obsidianidoler, 5 sølvskarabæer og 5 knogleskarabæer til Windcaller Yessendra i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst Honored, før du kan fuldføre opgaven.",
+objective = "Bring 1 ceremoniel qirajiring, 2 obsidianidoler, 5 sølvskarabæer og 5 knogleskarabæer til Windcaller Yessendra i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst {Honored}, før du kan fuldføre opgaven.",
 text = [[Rygtet siger, at de ringe, qirajiernes løjtnanter bærer, giver dem frygtindgydende evner. De fordærvede ædelsten, der pryder dem, kunne i teorien skiftes ud med renere materialer, så man fik ringe uden fordærv.
 
 De ædelsten, der pryder qirajiernes idoler, ville passe rigtig godt, for de er af bedre kvalitet.
@@ -1375,7 +1375,7 @@ progress = "Har du ringen og materialerne med til mig, {navn}?",
 done = "Jeg skifter ringens ædelsten ud for dig. Du vil opdage, at virkningen er langt mere ... behagelig." },
 
 [8698] = { en = "Ring of the Gathering Storm", title = "Det optrækkende uvejrs ring",
-objective = "Bring 1 qirajiembedsring, 2 cinnoberrøde idoler, 5 sølvskarabæer og 5 knogleskarabæer til Windcaller Yessendra i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst Honored, før du kan fuldføre opgaven.",
+objective = "Bring 1 qirajiembedsring, 2 cinnoberrøde idoler, 5 sølvskarabæer og 5 knogleskarabæer til Windcaller Yessendra i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst {Honored}, før du kan fuldføre opgaven.",
 text = [[Rygtet siger, at de ringe, qirajiernes løjtnanter bærer, giver dem frygtindgydende evner. De fordærvede ædelsten, der pryder dem, kunne i teorien skiftes ud med renere materialer, så man fik ringe uden fordærv.
 
 De ædelsten, der pryder qirajiernes idoler, ville passe rigtig godt, for de er af bedre kvalitet.
@@ -1385,7 +1385,7 @@ progress = "Har du ringen og materialerne med til mig, {navn}?",
 done = "Jeg skifter ringens ædelsten ud for dig. Du vil opdage, at virkningen er langt mere ... behagelig." },
 
 [8699] = { en = "Band of Vaulted Secrets", title = "De gemte hemmeligheders ring",
-objective = "Bring 1 qirajiembedsring, 2 azurblå idoler, 5 guldskarabæer og 5 lerskarabæer til Windcaller Yessendra i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst Honored, før du kan fuldføre opgaven.",
+objective = "Bring 1 qirajiembedsring, 2 azurblå idoler, 5 guldskarabæer og 5 lerskarabæer til Windcaller Yessendra i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst {Honored}, før du kan fuldføre opgaven.",
 text = [[Rygtet siger, at de ringe, qirajiernes løjtnanter bærer, giver dem frygtindgydende evner. De fordærvede ædelsten, der pryder dem, kunne i teorien skiftes ud med renere materialer, så man fik ringe uden fordærv.
 
 De ædelsten, der pryder qirajiernes idoler, ville passe rigtig godt, for de er af bedre kvalitet.
@@ -1395,7 +1395,7 @@ progress = "Har du ringen og materialerne med til mig, {navn}?",
 done = "Jeg skifter ringens ædelsten ud for dig. Du vil opdage, at virkningen er langt mere ... behagelig." },
 
 [8700] = { en = "Band of Unending Life", title = "Det uendelige livs ring",
-objective = "Bring 1 qirajiembedsring, 2 alabastidoler, 5 bronzeskarabæer og 5 elfenbensskarabæer til Windcaller Yessendra i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst Honored, før du kan fuldføre opgaven.",
+objective = "Bring 1 qirajiembedsring, 2 alabastidoler, 5 bronzeskarabæer og 5 elfenbensskarabæer til Windcaller Yessendra i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst {Honored}, før du kan fuldføre opgaven.",
 text = [[Rygtet siger, at de ringe, qirajiernes løjtnanter bærer, giver dem frygtindgydende evner. De fordærvede ædelsten, der pryder dem, kunne i teorien skiftes ud med renere materialer, så man fik ringe uden fordærv.
 
 De ædelsten, der pryder qirajiernes idoler, ville passe rigtig godt, for de er af bedre kvalitet.
@@ -1405,7 +1405,7 @@ progress = "Har du ringen og materialerne med til mig, {navn}?",
 done = "Jeg skifter ringens ædelsten ud for dig. Du vil opdage, at den færdige ring er langt mere ... behagelig." },
 
 [8701] = { en = "Band of Veiled Shadows", title = "De slørede skyggers ring",
-objective = "Bring 1 ceremoniel qirajiring, 2 onyksidoler, 5 stenskarabæer og 5 krystalskarabæer til Windcaller Yessendra i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst Honored, før du kan fuldføre opgaven.",
+objective = "Bring 1 ceremoniel qirajiring, 2 onyksidoler, 5 stenskarabæer og 5 krystalskarabæer til Windcaller Yessendra i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst {Honored}, før du kan fuldføre opgaven.",
 text = [[Rygtet siger, at de ringe, qirajiernes løjtnanter bærer, giver dem frygtindgydende evner. De fordærvede ædelsten, der pryder dem, kunne i teorien skiftes ud med renere materialer, så man fik ringe uden fordærv.
 
 De ædelsten, der pryder qirajiernes idoler, ville passe rigtig godt, for de er af bedre kvalitet.
@@ -1415,7 +1415,7 @@ progress = "Har du ringen og materialerne med til mig, {navn}?",
 done = "Jeg skifter ringens ædelsten ud for dig. Du vil opdage, at virkningen er langt mere ... behagelig." },
 
 [8702] = { en = "Ring of Unspoken Names", title = "De unævnte navnes ring",
-objective = "Bring 1 ceremoniel qirajiring, 2 jaspisidoler, 5 stenskarabæer og 5 krystalskarabæer til Windcaller Yessendra i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst Honored, før du kan fuldføre opgaven.",
+objective = "Bring 1 ceremoniel qirajiring, 2 jaspisidoler, 5 stenskarabæer og 5 krystalskarabæer til Windcaller Yessendra i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst {Honored}, før du kan fuldføre opgaven.",
 text = [[Rygtet siger, at de ringe, qirajiernes løjtnanter bærer, giver dem frygtindgydende evner. De fordærvede ædelsten, der pryder dem, kunne i teorien skiftes ud med renere materialer, så man fik ringe uden fordærv.
 
 De ædelsten, der pryder qirajiernes idoler, ville passe rigtig godt, for de er af bedre kvalitet.
@@ -1425,7 +1425,7 @@ progress = "Har du ringen og materialerne med til mig, {navn}?",
 done = "Jeg skifter ringens ædelsten ud for dig. Du vil opdage, at virkningen er langt mere ... behagelig." },
 
 [8703] = { en = "Ring of Eternal Justice", title = "Den evige retfærdigheds ring",
-objective = "Bring 1 qirajiembedsring, 2 cinnoberrøde idoler, 5 sølvskarabæer og 5 knogleskarabæer til Windcaller Yessendra i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst Honored, før du kan fuldføre opgaven.",
+objective = "Bring 1 qirajiembedsring, 2 cinnoberrøde idoler, 5 sølvskarabæer og 5 knogleskarabæer til Windcaller Yessendra i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst {Honored}, før du kan fuldføre opgaven.",
 text = [[Rygtet siger, at de ringe, qirajiernes løjtnanter bærer, giver dem frygtindgydende evner. De fordærvede ædelsten, der pryder dem, kunne i teorien skiftes ud med renere materialer, så man fik ringe uden fordærv.
 
 De ædelsten, der pryder qirajiernes idoler, ville passe rigtig godt, for de er af bedre kvalitet.
@@ -1435,7 +1435,7 @@ progress = "Har du ringen og materialerne med til mig, {navn}?",
 done = "Jeg skifter ringens ædelsten ud for dig. Du vil opdage, at virkningen er langt mere ... behagelig." },
 
 [8704] = { en = "Signet of the Unseen Path", title = "Den usete stis signetring",
-objective = "Bring 1 ceremoniel qirajiring, 2 ravidoler, 5 guldskarabæer og 5 lerskarabæer til Windcaller Yessendra i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst Honored, før du kan fuldføre opgaven.",
+objective = "Bring 1 ceremoniel qirajiring, 2 ravidoler, 5 guldskarabæer og 5 lerskarabæer til Windcaller Yessendra i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst {Honored}, før du kan fuldføre opgaven.",
 text = [[Rygtet siger, at de ringe, qirajiernes løjtnanter bærer, giver dem frygtindgydende evner. De fordærvede ædelsten, der pryder dem, kunne i teorien skiftes ud med renere materialer, så man fik ringe uden fordærv.
 
 De ædelsten, der pryder qirajiernes idoler, ville passe rigtig godt, for de er af bedre kvalitet.
@@ -1445,7 +1445,7 @@ progress = "Har du ringen og materialerne med til mig, {navn}?",
 done = "Jeg skifter ringens ædelsten ud for dig. Du vil opdage, at virkningen er langt mere ... behagelig." },
 
 [8705] = { en = "Gavel of Infinite Wisdom", title = "Den uendelige visdoms dommerhammer",
-objective = "Bring 1 udsmykket qirajifæste, 2 lysende idoler, 5 bronzeskarabæer og 5 elfenbensskarabæer til Warden Haro i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst Exalted, før du kan fuldføre opgaven.",
+objective = "Bring 1 udsmykket qirajifæste, 2 lysende idoler, 5 bronzeskarabæer og 5 elfenbensskarabæer til Warden Haro i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst {Exalted}, før du kan fuldføre opgaven.",
 text = [[Qirajierne og deres tjenere bruger ting, der er lavet af de sjældneste og fineste materialer: knogler fra gigantiske fortidsvæsner, ædelsten fra jordens dyb, metaller, der er rene og stærke.
 
 Bare synet af qirajiernes ting giver mig lyst til at udøve mit håndværk på deres knuste og smeltede stykker. Bevis din troskab mod cirklen, {navn}, så laver jeg et mægtigt våben til dig af qirajiernes fineste materialer.]],
@@ -1455,7 +1455,7 @@ done = [[Godt klaret, {klasse}. Det er et mesterligt fæste ... balancen er perf
 Tag dit våben, {navn}. Brug det med stor selvtillid, og slå vores fjender!]] },
 
 [8706] = { en = "Hammer of the Gathering Storm", title = "Det optrækkende uvejrs hammer",
-objective = "Bring 1 pigget qirajifæste, 2 ravidoler, 5 elfenbensskarabæer og 5 bronzeskarabæer til Warden Haro i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst Exalted, før du kan fuldføre opgaven.",
+objective = "Bring 1 pigget qirajifæste, 2 ravidoler, 5 elfenbensskarabæer og 5 bronzeskarabæer til Warden Haro i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst {Exalted}, før du kan fuldføre opgaven.",
 text = [[Qirajierne og deres tjenere bruger ting, der er lavet af de sjældneste og fineste materialer: knogler fra gigantiske fortidsvæsner, ædelsten fra jordens dyb, metaller, der er rene og stærke.
 
 Bare synet af qirajiernes ting giver mig lyst til at udøve mit håndværk på deres knuste og smeltede stykker. Bevis din troskab mod cirklen, {navn}, så laver jeg et mægtigt våben til dig af qirajiernes fineste materialer.]],
@@ -1465,7 +1465,7 @@ done = [[Godt klaret, {klasse}. Det er et mesterligt fæste ... balancen er perf
 Tag dit våben, {navn}. Brug det med stor selvtillid, og slå vores fjender!]] },
 
 [8707] = { en = "Blade of Vaulted Secrets", title = "De gemte hemmeligheders klinge",
-objective = "Bring 1 udsmykket qirajifæste, 2 obsidianidoler, 5 sølvskarabæer og 5 knogleskarabæer til Warden Haro i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst Exalted, før du kan fuldføre opgaven.",
+objective = "Bring 1 udsmykket qirajifæste, 2 obsidianidoler, 5 sølvskarabæer og 5 knogleskarabæer til Warden Haro i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst {Exalted}, før du kan fuldføre opgaven.",
 text = [[Qirajierne og deres tjenere bruger ting, der er lavet af de sjældneste og fineste materialer: knogler fra gigantiske fortidsvæsner, ædelsten fra jordens dyb, metaller, der er rene og stærke.
 
 Bare synet af qirajiernes ting giver mig lyst til at udøve mit håndværk på deres knuste og smeltede stykker. Bevis din troskab mod cirklen, {navn}, så laver jeg et mægtigt våben til dig af qirajiernes fineste materialer.]],
@@ -1475,7 +1475,7 @@ done = [[Godt klaret, {klasse}. Det er et mesterligt fæste ... balancen er perf
 Tag dit våben, {navn}. Brug det med stor selvtillid, og slå vores fjender!]] },
 
 [8708] = { en = "Mace of Unending Life", title = "Det uendelige livs stridskølle",
-objective = "Bring 1 udsmykket qirajifæste, 2 jaspisidoler, 5 krystalskarabæer og 5 stenskarabæer til Warden Haro i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst Exalted, før du kan fuldføre opgaven.",
+objective = "Bring 1 udsmykket qirajifæste, 2 jaspisidoler, 5 krystalskarabæer og 5 stenskarabæer til Warden Haro i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst {Exalted}, før du kan fuldføre opgaven.",
 text = [[Qirajierne og deres tjenere bruger ting, der er lavet af de sjældneste og fineste materialer: knogler fra gigantiske fortidsvæsner, ædelsten fra jordens dyb, metaller, der er rene og stærke.
 
 Bare synet af qirajiernes ting giver mig lyst til at udøve mit håndværk på deres knuste og smeltede stykker. Bevis din troskab mod cirklen, {navn}, så laver jeg et mægtigt våben til dig af qirajiernes fineste materialer.]],
@@ -1485,7 +1485,7 @@ done = [[Godt klaret, {klasse}. Det er et mesterligt fæste ... balancen er perf
 Tag dit våben, {navn}. Brug det med stor selvtillid, og slå vores fjender!]] },
 
 [8709] = { en = "Dagger of Veiled Shadows", title = "De slørede skyggers daggert",
-objective = "Bring 1 pigget qirajifæste, 2 cinnoberrøde idoler, 5 guldskarabæer og 5 lerskarabæer til Warden Haro i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst Exalted, før du kan fuldføre opgaven.",
+objective = "Bring 1 pigget qirajifæste, 2 cinnoberrøde idoler, 5 guldskarabæer og 5 lerskarabæer til Warden Haro i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst {Exalted}, før du kan fuldføre opgaven.",
 text = [[Qirajierne og deres tjenere bruger ting, der er lavet af de sjældneste og fineste materialer: knogler fra gigantiske fortidsvæsner, ædelsten fra jordens dyb, metaller, der er rene og stærke.
 
 Bare synet af qirajiernes ting giver mig lyst til at udøve mit håndværk på deres knuste og smeltede stykker. Bevis din troskab mod cirklen, {navn}, så laver jeg et mægtigt våben til dig af qirajiernes fineste materialer.]],
@@ -1495,7 +1495,7 @@ done = [[Godt klaret, {klasse}. Det er et mesterligt fæste ... balancen er perf
 Tag dit våben, {navn}. Brug det med stor selvtillid, og slå vores fjender!]] },
 
 [8710] = { en = "Kris of Unspoken Names", title = "De unævnte navnes kris",
-objective = "Bring 1 udsmykket qirajifæste, 2 onyksidoler, 5 guldskarabæer og 5 lerskarabæer til Warden Haro i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst Exalted, før du kan fuldføre opgaven.",
+objective = "Bring 1 udsmykket qirajifæste, 2 onyksidoler, 5 guldskarabæer og 5 lerskarabæer til Warden Haro i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst {Exalted}, før du kan fuldføre opgaven.",
 text = [[Qirajierne og deres tjenere bruger ting, der er lavet af de sjældneste og fineste materialer: knogler fra gigantiske fortidsvæsner, ædelsten fra jordens dyb, metaller, der er rene og stærke.
 
 Bare synet af qirajiernes ting giver mig lyst til at udøve mit håndværk på deres knuste og smeltede stykker. Bevis din troskab mod cirklen, {navn}, så laver jeg et mægtigt våben til dig af qirajiernes fineste materialer.]],
@@ -1505,7 +1505,7 @@ done = [[Godt klaret, {klasse}. Det er et mesterligt fæste ... balancen er perf
 Tag dit våben, {navn}. Brug det med stor selvtillid, og slå vores fjender!]] },
 
 [8711] = { en = "Blade of Eternal Justice", title = "Den evige retfærdigheds klinge",
-objective = "Bring 1 pigget qirajifæste, 2 ravidoler, 5 bronzeskarabæer og 5 elfenbensskarabæer til Warden Haro i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst Exalted, før du kan fuldføre opgaven.",
+objective = "Bring 1 pigget qirajifæste, 2 ravidoler, 5 bronzeskarabæer og 5 elfenbensskarabæer til Warden Haro i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst {Exalted}, før du kan fuldføre opgaven.",
 text = [[Qirajierne og deres tjenere bruger ting, der er lavet af de sjældneste og fineste materialer: knogler fra gigantiske fortidsvæsner, ædelsten fra jordens dyb, metaller, der er rene og stærke.
 
 Bare synet af qirajiernes ting giver mig lyst til at udøve mit håndværk på deres knuste og smeltede stykker. Bevis din troskab mod cirklen, {navn}, så laver jeg et mægtigt våben til dig af qirajiernes fineste materialer.]],
@@ -1515,7 +1515,7 @@ done = [[Godt klaret, {klasse}. Det er et mesterligt fæste ... balancen er perf
 Tag dit våben, {navn}. Brug det med stor selvtillid, og slå vores fjender!]] },
 
 [8712] = { en = "Scythe of the Unseen Path", title = "Den usete stis le",
-objective = "Bring 1 pigget qirajifæste, 2 azurblå idoler, 5 sølvskarabæer og 5 knogleskarabæer til Warden Haro i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst Exalted, før du kan fuldføre opgaven.",
+objective = "Bring 1 pigget qirajifæste, 2 azurblå idoler, 5 sølvskarabæer og 5 knogleskarabæer til Warden Haro i Silithus. Dit omdømme hos Cenarion Circle skal også være mindst {Exalted}, før du kan fuldføre opgaven.",
 text = [[Qirajierne og deres tjenere bruger ting, der er lavet af de sjældneste og fineste materialer: knogler fra gigantiske fortidsvæsner, ædelsten fra jordens dyb, metaller, der er rene og stærke.
 
 Bare synet af qirajiernes ting giver mig lyst til at udøve mit håndværk på deres knuste og smeltede stykker. Bevis din troskab mod cirklen, {navn}, så laver jeg et mægtigt våben til dig af qirajiernes fineste materialer.]],
@@ -1818,7 +1818,7 @@ progress = "Det her er ikke bare et snuptag, {navn}. Du får brug for at tage ve
 done = "Ravenholdt takker dig, helt! Vælg, hvad du vil have!" },
 
 [9248] = { en = "A Humble Offering", title = "En ydmyg gave",
-objective = "Aurel Goldleaf i Cenarion Hold i Silithus vil have dig til at bringe hende 1 afgrundsscepter. Dit omdømme hos Cenarion Circle skal også være Honored.",
+objective = "Aurel Goldleaf i Cenarion Hold i Silithus vil have dig til at bringe hende 1 afgrundsscepter. Dit omdømme hos Cenarion Circle skal også være {Honored}.",
 text = "Ishnu-alah, {race}. Vis mig bevis på, at en af herrerne i the Abyssal Council er død, så belønner jeg dig med en genstand, der burde hjælpe dig i dine kampe mod qirajierne.",
 progress = "Fandu-dath-belore? Åh, undskyld mig, {navn}. Jeg genkendte dig ikke. Har du scepteret?",
 done = [[Ande'thoras-ethil. Det betyder "må dine sorger svinde" på mit modersmål.

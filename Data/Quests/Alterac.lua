@@ -279,7 +279,7 @@ Du er nu en af Frostwolf, {navn}. Tillykke.
 
 Bær altid dette hæderstegn på dig. Når du stiger i graderne hos Frostwolf, bytter jeg hæderstegnet ud med andre, mægtigere hæderstegn.
 
-En dag bliver du måske Exalted hos the Frostwolf Clan. Kommer den dag nogensinde, får du Kommandoens Øje.]] },
+En dag bliver du måske {Exalted} hos the Frostwolf Clan. Kommer den dag nogensinde, får du Kommandoens Øje.]] },
 
 [7162] = { en = "Proving Grounds", title = "Prøvelsens plads",
 objective = "Rejs til Icewing Caverns sydvest for Dun Baldar i Alterac Valley, og hent Stormpike-banneret. Bring Stormpike-banneret tilbage til Lieutenant Haggerdin i Alterac Mountains.",
@@ -337,12 +337,12 @@ done = [[<Warmaster Laggrond brøler.>
 De er allerede begyndt at fortælle historier om dine gerninger, soldat. Stormpike ryster af frygt, når dit navn bliver nævnt. Fortsæt!]] },
 
 [7166] = { en = "Legendary Heroes", title = "Legendariske helte",
-text = [[Du udstråler myndighed og magt, {klasse}. Du er Exalted i Frostwolfs øjne, og fjenden kryber sammen, når dit navn bliver nævnt.
+text = [[Du udstråler myndighed og magt, {klasse}. Du er {Exalted} i Frostwolfs øjne, og fjenden kryber sammen, når dit navn bliver nævnt.
 
 Rejs dig, Frostwolfs helt. Rejs dig, og bliv hædret!
 
 Vis dit hæderstegn frem.]],
-progress = [[Du udstråler myndighed og magt, {klasse}. Du er Exalted i Frostwolfs øjne, og fjenden kryber sammen, når dit navn bliver nævnt.
+progress = [[Du udstråler myndighed og magt, {klasse}. Du er {Exalted} i Frostwolfs øjne, og fjenden kryber sammen, når dit navn bliver nævnt.
 
 Rejs dig, Frostwolfs helt. Rejs dig, og bliv hædret!
 
@@ -394,7 +394,7 @@ Du har vundet ærefrygt i garden. Vis dit hæderstegn frem!]],
 done = "Da vi først mødtes, havde jeg aldrig gættet, at en helt var på vej. Fortsæt, soldat!" },
 
 [7171] = { en = "Legendary Heroes", title = "Legendariske helte",
-text = [[Du udstråler myndighed og magt, {klasse}. Du er Exalted i Frostwolfs øjne, og fjenden kryber sammen, når dit navn bliver nævnt.
+text = [[Du udstråler myndighed og magt, {klasse}. Du er {Exalted} i Frostwolfs øjne, og fjenden kryber sammen, når dit navn bliver nævnt.
 
 Rejs dig, Frostwolfs helt. Rejs dig, og bliv hædret!
 

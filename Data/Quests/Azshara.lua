@@ -430,7 +430,7 @@ For så lille en skabning har du vist stor snarrådighed.
 En dag kan vi måske slutte et ægte forbund mellem din slags og the Waterlords.]] },
 
 [6823] = { en = "Agent of Hydraxis", title = "Hydraxis' agent",
-objective = "Bliv Honored hos the Hydraxian Waterlords, og tal så med Duke Hydraxis i Azshara.",
+objective = "Bliv {Honored} hos the Hydraxian Waterlords, og tal så med Duke Hydraxis i Azshara.",
 text = [[Ønsker du i sandhed et forbund med os, så indbyder jeg dig til at føre krig mod vores fjender, luftens, jordens og ildens tjenere. Hvert nederlag, du påfører dem, svækker deres fodfæste her og beviser yderligere din troskab mod vores sag.
 
 Felttoget bliver langt, men holder du ud, bliver din hæder og ære stor.]],

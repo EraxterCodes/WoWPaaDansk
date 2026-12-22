@@ -989,7 +989,7 @@ Bring mig femogtyve tapperhedstegn som tegn på din hyldest, så giver jeg dig d
 progress = "Vær hilset, mægtige præst! Har du de tapperhedstegn, jeg bad dig om? Når du har givet mig dem, får du din egen kromatiske skulderkåbe.",
 done = [[Yderst imponerende, {navn}. Daggryets kromatiske skulderkåbe er nu din!
 
-Så længe du er Exalted hos Argent Dawn, kan du købe flere kromatiske skulderkåber. Du kan få dem med det samme hos enhver af Daggryets kvartermestre.]] },
+Så længe du er {Exalted} hos Argent Dawn, kan du købe flere kromatiske skulderkåber. Du kan få dem med det samme hos enhver af Daggryets kvartermestre.]] },
 
 [5521] = { en = "Chromatic Mantle of the Dawn", title = "Daggryets kromatiske skulderkåbe",
 objective = "Bring 25 af Argent Dawns tapperhedstegn til Quartermaster Lightspark ved Chillwind Camp i Western Plaguelands.",
@@ -999,7 +999,7 @@ Bring mig femogtyve tapperhedstegn som tegn på din hyldest, så giver jeg dig d
 progress = "Vær hilset, mægtige {klasse}! Har du de tapperhedstegn, jeg bad dig om? Når du har givet mig dem, får du din egen kromatiske skulderkåbe.",
 done = [[Yderst imponerende, {navn}. Daggryets kromatiske skulderkåbe er nu din!
 
-Så længe du er Exalted hos Argent Dawn, kan du købe flere kromatiske skulderkåber. Du kan få dem med det samme hos enhver af Daggryets kvartermestre.]] },
+Så længe du er {Exalted} hos Argent Dawn, kan du købe flere kromatiske skulderkåber. Du kan få dem med det samme hos enhver af Daggryets kvartermestre.]] },
 
 [9317] = { en = "Consecrated Sharpening Stones", title = "Indviede hvæssesten",
 progress = "Bringer du mig otte nekrotiske runer fra Svøbens angribere, kan jeg give dig en indviet hvæssesten. Den burde være en stor hjælp i kampen mod Lichkongens håndlangere.",

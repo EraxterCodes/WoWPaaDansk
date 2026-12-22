@@ -462,6 +462,9 @@ local function Composed(s)
 
     local needs = s:match("^Requires:? (.+)$")
     if needs then
+        local faction, standing = needs:match("^(.+) %- (%a+)$") -- "Requires Argent Dawn - Honored"
+        standing = standing and Phrase(standing)
+        if standing then return "Kræver " .. faction .. " - " .. standing end
         local v = List(needs)
         return v and ("Kræver " .. v)
     end

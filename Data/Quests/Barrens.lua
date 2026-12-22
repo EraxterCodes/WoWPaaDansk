@@ -1631,7 +1631,7 @@ Det tager noget tid at lave den, så du må komme igen. Jeg sender den faktisk a
 [7866] = { en = "Outrider Basic Care Package", title = "Outriders almindelige forsyningspakke",
 done = [[Du er sandelig begyndt at bevise dit værd over for os, {navn}. Tag denne forsyningspakke som belønning! I den finder du rationer og forbindinger, der kun kan bruges i Warsong Gulch.
 
-Når du bliver ved med at bevise dit værd derinde, kan du også købe dem. Rationer kan købes, når dit omdømme hos os er Friendly, og forbindinger, når det er Honored.]] },
+Når du bliver ved med at bevise dit værd derinde, kan du også købe dem. Rationer kan købes, når dit omdømme hos os er {Friendly}, og forbindinger, når det er {Honored}.]] },
 
 [1184] = { en = "Parts of the Swarm", title = "Dele af sværmen",
 objective = "Vend tilbage til Belgrom Rockmaul i Orgrimmar.",
@@ -1808,7 +1808,7 @@ Det var en stor bedrift at tage kampen op med en Infernal, og denne belønning p
 [7867] = { en = "Outrider Standard Care Package", title = "Outriders bedre forsyningspakke",
 done = [[Du er sandelig begyndt at bevise dit værd over for os, {navn}. Tag denne forsyningspakke som belønning! I den finder du rationer og forbindinger, der kun kan bruges i Warsong Gulch.
 
-Når du bliver ved med at bevise dit værd derinde, kan du også købe dem. Rationer kan købes, når dit omdømme hos os er Friendly, og forbindinger, når det er Honored.]] },
+Når du bliver ved med at bevise dit værd derinde, kan du også købe dem. Rationer kan købes, når dit omdømme hos os er {Friendly}, og forbindinger, når det er {Honored}.]] },
 
 [3633] = { en = "Goblin Engineering", title = "Goblinernes ingeniørkunst",
 objective = "Vil du lære mere om goblinernes ingeniørkunst, så bring håndbogen i ingeniørretninger til Nixx Sprocketspring i Gadgetzan.",
@@ -1869,7 +1869,7 @@ Jeg er glad for at høre, at Islen kunne hjælpe os. Hun har altid haft et stær
 [7868] = { en = "Outrider Advanced Care Package", title = "Outriders bedste forsyningspakke",
 done = [[Du er sandelig begyndt at bevise dit værd over for os, {navn}. Tag denne forsyningspakke som belønning! I den finder du rationer og forbindinger, der kun kan bruges i Warsong Gulch.
 
-Når du bliver ved med at bevise dit værd derinde, kan du også købe dem. Rationer kan købes, når dit omdømme hos os er Friendly, og forbindinger, når det er Honored.]] },
+Når du bliver ved med at bevise dit værd derinde, kan du også købe dem. Rationer kan købes, når dit omdømme hos os er {Friendly}, og forbindinger, når det er {Honored}.]] },
 
 [8680] = { en = "Windtotem the Elder", title = "Windtotem the Elder",
 done = "Din ånd brænder af liv, unge {klasse}. Jeg tager imod den hyldest, du giver, og tilbyder til gengæld dette tegn ..." },
