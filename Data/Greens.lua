@@ -89,6 +89,33 @@ ns.AddGearTypes({
     ["Medallion"] = "c Medaljon", ["Talisman"] = "c Talisman",
 })
 
+-- The random endings. "Ørnens" + "Belejringsbue" when the item has a full name of its own, and
+-- "Banditens Støvler af Ørnen" when it is put together. Where dropping the last s is not enough,
+-- both ways are written: "Den Hellige Vredes/Hellig Vrede".
+ns.AddGearEndings({
+    ["of the Monkey"] = "Abens", ["of the Eagle"] = "Ørnens", ["of the Bear"] = "Bjørnens",
+    ["of the Whale"] = "Hvalens", ["of the Owl"] = "Uglens", ["of the Gorilla"] = "Gorillaens",
+    ["of the Falcon"] = "Falkens", ["of the Boar"] = "Vildsvinets", ["of the Wolf"] = "Ulvens",
+    ["of the Tiger"] = "Tigerens", ["of Strength"] = "Styrkens", ["of Agility"] = "Behændighedens",
+    ["of Stamina"] = "Udholdenhedens", ["of Intellect"] = "Intellektets", ["of Spirit"] = "Åndens",
+    ["of Power"] = "Kraftens", ["of Defense"] = "Forsvarets", ["of Magic"] = "Magiens",
+    ["of Healing"] = "Helbredelsens", ["of Regeneration"] = "Regenerationens",
+    ["of Concentration"] = "Koncentrationens", ["of Eluding"] = "Undvigelsens",
+    ["of the Sorcerer"] = "Troldmandens", ["of the Elder"] = "Den Ældstes", ["of the Channeler"] = "Besværgerens",
+    ["of the Physician"] = "Lægens", ["of the Prophet"] = "Profetens", ["of the Hierophant"] = "Hierofantens",
+    ["of the Bandit"] = "Banditens", ["of the Beast"] = "Bæstets", ["of the Champion"] = "Mesterkæmperens",
+    ["of the Defender"] = "Forsvarerens", ["of the Knight"] = "Ridderens",
+    ["of Arcane Wrath"] = "Den Mystiske Vredes/{Arcane} Vrede", ["of Fiery Wrath"] = "Den Flammende Vredes/Flammende Vrede",
+    ["of Frozen Wrath"] = "Den Frosne Vredes/Frossen Vrede", ["of Holy Wrath"] = "Den Hellige Vredes/Hellig Vrede",
+    ["of Nature's Wrath"] = "Naturens Vredes/Naturens Vrede", ["of Shadow Wrath"] = "Skyggevredens",
+    ["of Arcane Protection"] = "Den Mystiske Beskyttelses/{Arcane} Beskyttelse", ["of Fire Protection"] = "Ildbeskyttelsens",
+    ["of Frost Protection"] = "Frostbeskyttelsens", ["of Nature Protection"] = "Naturbeskyttelsens",
+    ["of Shadow Protection"] = "Skyggebeskyttelsens",
+    ["of Arcane Resistance"] = "Den Mystiske Modstands/{Arcane} Modstand", ["of Fire Resistance"] = "Ildmodstandens",
+    ["of Frost Resistance"] = "Frostmodstandens", ["of Nature Resistance"] = "Naturmodstandens",
+    ["of Shadow Resistance"] = "Skyggemodstandens",
+})
+
 -- The first part: "Banditens" + "Støvler". A dash joins them: "Kobber-" + "Støvler" = "Kobberstøvler".
 -- An adjective has its three forms for en, et and more than one: "Tyk/Tykt/Tykke Læder-".
 
@@ -990,4 +1017,13 @@ ns.AddItems({
     ["Volcanic Hammer"] = "Vulkansk Hammer", ["Ebon Hand"] = "Ibenholtshånden", ["Blackfury"] = "Sortraseri",
     ["Blackguard"] = "Sortgardisten", ["Nightfall Axe"] = "Mørkefaldets Økse", ["Persuader"] = "Overtaleren",
     ["Stormherald"] = "Stormherolden",
+})
+
+-- Gear from the Abyssal servants in Silithus, and what else was left of the gear with random endings
+ns.AddGearTypes({ ["Clutch"] = "n Bæltespænde", ["Hacker"] = "c Hakker" })
+ns.AddGearNames({
+    ["Abyssal Cloth"] = "Afgrundens Stof-", ["Abyssal Leather"] = "Afgrundens Læder-",
+    ["Abyssal Mail"] = "Afgrundens Brynje-", ["Abyssal Plate"] = "Afgrundens Plade-",
+    ["Multicolored"] = "Mangefarvet/Mangefarvet/Mangefarvede", ["Heavy Silver"] = "Tung/Tungt/Tunge Sølv-",
+    ["Sapphire"] = "Safir-", ["Cogspinner"] = "Tandhjulsdrejerens", ["Zulian"] = "Zuliansk/Zuliansk/Zulianske",
 })
