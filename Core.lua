@@ -90,7 +90,7 @@ function ns.ClearCache()
 end
 
 -- One name in one place: {Hunter} or {hunter} in any Danish text becomes the word from
--- Data/Words.lua, and {Aimed Shot} becomes the Danish name of that ability. The English
+-- Data/Words.lua, and {Aimed Shot} becomes the Danish name of that ability or item. The English
 -- word decides the first letter: {Hunter} = "Jæger", {hunter} = "jæger".
 local LOWER = { ["Æ"] = "æ", ["Ø"] = "ø", ["Å"] = "å" }
 local function LowerFirst(s)
@@ -101,7 +101,7 @@ local function Resolve(danish)
     for _ = 1, 3 do -- an ability's name may itself hold a shared word
         local n
         danish, n = danish:gsub("{(%a[^{}]*)}", function(name)
-            local word = ns.words[name:lower()] or ns.spells[name]
+            local word = ns.words[name:lower()] or ns.spells[name] or ns.items[name]
             return word and (name:find("^%l") and LowerFirst(word) or word)
         end)
         if n == 0 then break end
@@ -339,6 +339,52 @@ local function EnchantEffect(s)
     return table.concat(out, ", ")
 end
 
+-- "1 Min 32 Sec" and "10 Min", in Danish; nil when it is anything but a time
+local function Duration(s)
+    local key, args = Normalise(s)
+    return key:match("^@[ ,@]*$") and table.concat(args, " ")
+end
+
+-- Recipes and books: "Teaches you how to make a Runecloth Bag." and "Teaches Firebolt (Rank 2)."
+local CRAFTS = {
+    make = "lave", craft = "lave", create = "lave", build = "bygge", sew = "sy", cook = "tilberede",
+    prepare = "tilberede", bake = "bage", brew = "brygge", smelt = "smelte",
+}
+local PETS = {
+    ["Imp"] = "din smådjævel", ["Voidwalker"] = "din tomrumsvandrer", ["Succubus"] = "din succubus",
+    ["Succubus or Incubus"] = "din succubus eller incubus", ["Felhunter"] = "din dæmonhund",
+}
+
+local function Teaches(s)
+    if not On("descriptions") then return end
+    local craft, made = s:match("^Teaches you how to (%l+) (.-)%.?$")
+    if craft then
+        if not CRAFTS[craft] then return end
+        local name, n = made, nil
+        repeat -- "a", "some delicious", "your own": all up to the name itself
+            local v = ns.items[name] or ns.items["The " .. name] or GearName(name) or ns.items[(name:gsub("s$", ""))]
+            if v then return "Lærer dig at " .. CRAFTS[craft] .. " " .. v .. "." end
+            name, n = name:gsub("^%l[%l'%-]* ", "")
+        until n == 0
+        return
+    end
+    local ability = s:match("^Teaches (.+)%.$") or s:match("^Learn (Summon .+)%.$")
+    if not ability then return end
+    local name, rank = ability:match("^(.-) %(Rank (%d+)%)$")
+    name = name or ability
+    local who = "dig"
+    if not ns.spells[name] then
+        for pet, danish in pairs(PETS) do
+            if name:sub(1, #pet + 1) == pet .. " " and ns.spells[name:sub(#pet + 2)] then
+                who, name = danish, name:sub(#pet + 2)
+                break
+            end
+        end
+    end
+    local v = ns.spells[name]
+    return v and ("Lærer " .. who .. " " .. v .. (rank and " (rang " .. rank .. ")" or "") .. ".")
+end
+
 local function Composed(s)
     local level, who = s:match("^Level ([%d%?]+) (.+)$") -- "Level 60 Troll (Player)"
     if level then
@@ -353,6 +399,17 @@ local function Composed(s)
     if label then
         local v = Phrase(label)
         return v and (v .. ":")
+    end
+
+    local left = s:match("^Cooldown remaining: (.+)$") -- "1 Min 32 Sec"
+    if left then
+        left = On("ui") and Duration(left)
+        return left and ("Nedkøling tilbage: " .. left .. ".")
+    end
+    local wait = s:match("^(%d.+) cooldown$") -- "1 min 30 sec cooldown" on an ability
+    if wait then
+        wait = On("ui") and Duration(wait)
+        return wait and (wait .. ". nedkøling")
     end
 
     local before, price = s:match("^(%a[%a ]*): (%d[%d%.,]*)$") -- "Sell Price: 29", followed by a coin
@@ -391,12 +448,11 @@ local function Composed(s)
     local main, time = s:match("^(.-) %(([%d%a ,]-) [Cc]ooldown%)$")
     if main then
         local v = Line(main)
-        local key, args = Normalise(time)
-        if v and key:match("^@[ ,@]*$") then
-            return v .. " (" .. table.concat(args, " ") .. " nedkøling)"
-        end
-        return
+        time = Duration(time)
+        return v and time and (v .. " (" .. time .. " nedkøling)")
     end
+
+    if s:find("^Teaches ") or s:find("^Learn Summon ") then return Teaches(s) end
 
     local set, count = s:match("^(.+) (%(%d+/%d+%))$")
     if set then

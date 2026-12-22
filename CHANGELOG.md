@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.0
+
+- More than 1,000 "Use:" texts on items: food, potions, scrolls, poisons, trinkets, gadgets, mounts, toys and quest items, with the new meals and campfires in Forever
+- Recipes and spellbooks: "Teaches you how to sew a Blue Linen Vest." is now "Lærer dig at sy Blå Hørvest."
+- Cooldowns of more than one unit, such as "Cooldown remaining: 1 Min 32 Sec", on all items and abilities
+
 ## 1.1.0
 
 - Set bonuses: all 313 texts on the list for Forever, from the dungeon sets to Naxxramas and the new raid sets
