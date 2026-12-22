@@ -6,6 +6,7 @@ local _, ns = ...
 ns.version = C_AddOns.GetAddOnMetadata("WoWPaaDansk", "Version") or "?"
 ns.ui, ns.text, ns.descriptions, ns.spells, ns.items, ns.quests, ns.titles = {}, {}, {}, {}, {}, {}, {}
 ns.gearTypes, ns.gearNames = {}, {} -- the two parts of a green or white name, see Data/Greens.lua
+ns.enchants = { slots = {}, ranks = {}, powers = {} } -- see Data/Enchants.lua
 ns.words = {} -- lower-case English word -> Danish word, see Data/Words.lua
 ns.wordKinds = {} -- English word -> the setting it belongs to
 
@@ -121,9 +122,17 @@ local function Adder(target, templated)
 end
 ns.AddUI = Adder(ns.ui)
 ns.AddSpells = Adder(ns.spells)
+ns.racials = {} -- the English names of the racials, so ClassTexts.lua can find them
+function ns.AddRacials(entries)
+    for english in pairs(entries) do ns.racials[english] = true end
+    ns.AddSpells(entries)
+end
 ns.AddItems = Adder(ns.items)
 ns.AddGearTypes = Adder(ns.gearTypes) -- see Data/Greens.lua
 ns.AddGearNames = Adder(ns.gearNames)
+function ns.AddEnchants(part, entries)
+    Adder(ns.enchants[part])(entries)
+end
 ns.AddText = Adder(ns.text, true) -- short fixed lines, on the same switch as AddUI
 ns.AddDescriptions = Adder(ns.descriptions, true)
 
@@ -184,13 +193,27 @@ local function GearName(s)
     return danish .. " " .. noun
 end
 
+-- "Enchant Bracer - Lesser Stamina", from the parts in Data/Enchants.lua
+local function EnchantName(s)
+    local slot, power = s:match("^Enchant (.-) ?%- (.+)$")
+    slot = ns.enchants.slots[slot]
+    if not slot then return end
+    local v = ns.enchants.powers[power]
+    if not v then
+        local rank, rest = power:match("^(%S+) (.+)$")
+        rank, rest = ns.enchants.ranks[rank], ns.enchants.powers[rest]
+        v = rank and rest and (rank .. " " .. rest)
+    end
+    return v and ("Fortryl " .. slot .. " - " .. v)
+end
+
 local function ItemName(s)
     if not On("items") then return end
     local v = ns.items[s] or not ns.spells[s] and GearName(s) -- "Lightning Shield" is an ability
     if v then return v end
     local kind, made = s:match("^(%a+): (.+)$")
     if kind and RECIPE[kind] then
-        v = ItemName(made) or ns.spells[made]
+        v = ItemName(made) or ns.spells[made] or EnchantName(made)
         if not v then
             local spell, rank = made:match("^(.+) ([IVX]+)$") -- "Codex: Prayer of Fortitude II"
             v = spell and ns.spells[spell] and (ns.spells[spell] .. " " .. rank)
@@ -212,7 +235,7 @@ local SPELL_PREFIX = { ["Teleport: "] = "Teleportér til ", ["Portal: "] = "Port
 
 local function SpellName(s)
     if not On("spells") then return end
-    local v = ns.spells[s]
+    local v = ns.spells[s] or EnchantName(s)
     if v then return v end
     local base = s:match("^Improved (.+)$")
     if base and ns.spells[base] then return "Forbedret " .. ns.spells[base] end

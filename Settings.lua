@@ -85,7 +85,7 @@ function ns.RegisterSettings()
     for _, c in ipairs(OTHER) do Checkbox(unpack(c)) end
     Button("Status", "Vis status", ShowStatus, "Skriver i chatten, hvad der er oversat, hvad der mangler, og eventuelle fejl.")
     Button("Klassetekster", "Hent tekster", CollectClasses,
-        "Til oversættere: noterer de engelske beskrivelser af alle klassers evner og talenter. Skriv /reload bagefter.")
+        "Til oversættere: noterer de engelske beskrivelser af alle klassers evner og talenter og alle racers evner. Skriv /reload bagefter.")
     Button("Manglende tekster", "Tøm liste", function()
         ns.ForgetMissing()
         Say("listen er tømt. Skriv /reload for at gøre filen mindre.")

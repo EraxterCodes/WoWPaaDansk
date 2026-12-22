@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.13.0
+
+- Danish names for what the professions make, and the recipes for it: gear, gadgets, potions, food, wands and Forever's new crafted sets.
+- Danish names for enchantments, put together from their parts: "Enchant Bracer - Lesser Stamina" is "Fortryl Armskinner - Mindre Udholdenhed".
+- "Hent tekster" in the settings now also notes the descriptions of the racials of every race.
+
 ## 0.12.0
 
 - Danish names for green and white gear, crafted gear and bags. The names are put together from their parts, so "Bandit Boots of the Eagle" is "Banditens Støvler af Ørnen".

@@ -22,3 +22,16 @@ ns.AddSpells({
     ["Well Fed"] = "Velnæret", ["Resurrection Sickness"] = "Genopstandelsessyge", ["Riding"] = "Ridning", ["Apprentice Riding"] = "Ridning for Lærlinge",
     ["Raptor Riding"] = "Raptorridning", ["Armor Proficiency"] = "Rustningskendskab", ["Languages"] = "Sprog",
 })
+
+-- Alchemy
+ns.AddSpells({
+    ["Transmute: Iron to Gold"] = "Forvandl: Jern til Guld",
+    ["Transmute: Mithril to Truesilver"] = "Forvandl: Mithril til Ægtesølv",
+    ["Transmute: Undeath to Water"] = "Forvandl: Udød til Vand",
+    ["Transmute: Earth to Water"] = "Forvandl: Jord til Vand", ["Transmute: Air to Fire"] = "Forvandl: Luft til Ild",
+    ["Transmute: Water to Undeath"] = "Forvandl: Vand til Udød",
+    ["Transmute: Earth to Life"] = "Forvandl: Jord til Liv", ["Transmute: Water to Air"] = "Forvandl: Vand til Luft",
+    ["Transmute: Fire to Earth"] = "Forvandl: Ild til Jord", ["Transmute: Life to Earth"] = "Forvandl: Liv til Jord",
+    ["Transmute: Arcanite"] = "Forvandl: Arcanit", ["Transmute: Legionite"] = "Forvandl: Legionit",
+    ["Transmute: Elemental Fire"] = "Forvandl: Elementarild",
+})
