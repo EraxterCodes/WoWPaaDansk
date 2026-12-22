@@ -73,6 +73,7 @@ Data\Quests\Forever.lua
 Data\Quests\Badlands.lua
 Data\Quests\SwampOfSorrows.lua
 Data\Quests\Alterac.lua
+Data\Quests\Stranglethorn.lua
 Tooltips.lua
 Quests.lua
 Windows.lua
