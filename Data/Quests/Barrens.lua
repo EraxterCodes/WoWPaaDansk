@@ -984,7 +984,7 @@ Agamaggans ånd er med dig. Kom tilbage <grynt> til mig, hvis du vil. Mangletoot
 [5044] = { en = "Wisdom of Agamaggan", title = "Agamaggans visdom",
 progress = [[Vildsvinefolkets shamaner og geomantikere <grynt> påkalder Agamaggans styrke i kamp og i deres ritualer, {race}.
 
-Vil du også have kraften fra Agamaggans velsignelse i dine formularer, så bring mig 4 blodskår, så hjælper Mangletooth dig. <grynt>]],
+Vil du også have kraften fra Agamaggans velsignelse i dine besværgelser, så bring mig 4 blodskår, så hjælper Mangletooth dig. <grynt>]],
 done = [[Dine fjender bør frygte dig endnu mere, {race}. <grynt>
 
 Fortæl Mangletooth om din snuhed i kamp, næste gang vi mødes, enten i dette liv eller det næste. <grynt>]] },
@@ -1286,7 +1286,7 @@ Du har gjort din pligt godt, {klasse}. Det ville være synd, hvis du ikke levede
 objective = "Dræb Nak, Kuz og Lok Orcbane, og bring deres kranier til Mangletooth ved Camp Taurajo i the Barrens.",
 text = [[Tre fra min stamme kom ud af the Kraul for at lede angrebene på Horden, {race}. <grynt> De er hensynsløse og snu, og besejrer du dem, får dit Crossroads og endda det meste af the Barrens fred ... <grynt> i hvert fald fra Razormane-stammen. <grynt>
 
-Nak, Kuz og Lok Orcbane er dem, du søger. De er langt mod syd i the Barrens. En af dem kaster formularer, en anden er sporfinder, og deres leder, ham de kalder Orcbane, <grynt> er kriger. Dræb dem, {race}, ligesom de har dræbt mig.]],
+Nak, Kuz og Lok Orcbane er dem, du søger. De er langt mod syd i the Barrens. En af dem kaster besværgelser, en anden er sporfinder, og deres leder, ham de kalder Orcbane, <grynt> er kriger. Dræb dem, {race}, ligesom de har dræbt mig.]],
 progress = [[Hvordan går jagten, {race}? <grynt>
 
 Thork tror, at han ved, hvem der leder angrebene på hans folk, <grynt> men lykkes det for dig, finder han ud af, hvor meget han tager fejl.
@@ -1401,7 +1401,7 @@ Jeg glemmer ikke din hjælp, {klasse}.]] },
 
 [3514] = { en = "Horde Presence", title = "Horden er her",
 objective = "Dræb lederen af the Talon Den, Rynthariel the Keymaster.",
-text = [[Skriftrullen er fra den rænkefulde dryade Rynthariel, nøglemester for the Talon Den på Stonetalon Peak.
+text = [[Skriftrullen er fra den rænkefulde trænymfe Rynthariel, nøglemester for the Talon Den på Stonetalon Peak.
 
 Hun får ikke mere kontakt med det sendebud, du tog den fra, heh, men vi må stå fast her. Horden finder sig ikke i, at hendes løbere kommer her.
 
@@ -1763,14 +1763,14 @@ done = "Held og lykke, {navn}. Jeg glæder mig til at se dig i fremtiden." },
 objective = "Tag Felhas-rubinen, og brug den på en af de Felhounds, der findes i Desolace. Når det er lykkedes, skal du bringe Felhas-rubinen og den fængslede dæmonhundeånd tilbage til Menara Voidrender i the Barrens.",
 text = [[Så du har valgt at fange sjælen fra en Felhound. Godt.
 
-Tag denne rubin. Med den kan du fange væsnets sjæl. Den virker næsten som formularer, du allerede kender: Når væsnet er tæt på at dø, så brug ædelstenen, så klarer den resten for dig.
+Tag denne rubin. Med den kan du fange væsnets sjæl. Den virker næsten som besværgelser, du allerede kender: Når væsnet er tæt på at dø, så brug ædelstenen, så klarer den resten for dig.
 
 Jeg foreslår, at du tager til Desolace og prøver lykken med en af de Felhounds, der er dér. De burde være helt rigtige.
 
 Når det er lykkedes, så bring både den fangne ånd og din rubin til Menara.]],
 progress = [[Ja, {navn}? Har du valgt? Infernal eller Felhound?
 
-Valget er personligt og bør afspejle dine styrker og svagheder. Det er ikke uhørt, at en heksemester styrker det, der allerede er stærkt, i stedet for at råde bod på det svage. Nogle gange er det en lige så god taktik at overmande fjenden som at blive en mere alsidig formularkaster.]],
+Valget er personligt og bør afspejle dine styrker og svagheder. Det er ikke uhørt, at en heksemester styrker det, der allerede er stærkt, i stedet for at råde bod på det svage. Nogle gange er det en lige så god taktik at overmande fjenden som at blive en mere alsidig besværgelseskaster.]],
 done = [[Ah, ånden fra en Felhound. Godt klaret, {navn}.
 
 Når jeg har både ånden og den rensede kugle, smelter jeg dem sammen for dig, men ikke før.]] },
@@ -1779,14 +1779,14 @@ Når jeg har både ånden og den rensede kugle, smelter jeg dem sammen for dig, 
 objective = "Tag Infus-smaragden, og brug den på en af de Infernals, der findes i Desolace. Når det er lykkedes, skal du bringe Infus-smaragden og den fængslede ånd tilbage til Menara Voidrender i the Barrens.",
 text = [[Så du har valgt at fange sjælen fra en Infernal. Godt.
 
-Tag denne smaragd. Med den kan du fange væsnets sjæl. Den virker næsten som formularer, du allerede kender: Når væsnet er tæt på at dø, så brug ædelstenen, så klarer den resten for dig.
+Tag denne smaragd. Med den kan du fange væsnets sjæl. Den virker næsten som besværgelser, du allerede kender: Når væsnet er tæt på at dø, så brug ædelstenen, så klarer den resten for dig.
 
 Jeg foreslår, at du tager til Desolace og prøver lykken med en af de Infernals, der er dér. De burde være helt rigtige.
 
 Når det er lykkedes, så bring både den fangne ånd og din smaragd til Menara.]],
 progress = [[Ja, {navn}? Har du valgt? Infernal eller Felhound?
 
-Valget er personligt og bør afspejle dine styrker og svagheder. Det er ikke uhørt, at en heksemester styrker det, der allerede er stærkt, i stedet for at råde bod på det svage. Nogle gange er det en lige så god taktik at overmande fjenden som at blive en mere alsidig formularkaster.]],
+Valget er personligt og bør afspejle dine styrker og svagheder. Det er ikke uhørt, at en heksemester styrker det, der allerede er stærkt, i stedet for at råde bod på det svage. Nogle gange er det en lige så god taktik at overmande fjenden som at blive en mere alsidig besværgelseskaster.]],
 done = [[Ah, ånden fra en Infernal. Godt klaret, {navn}.
 
 Når jeg har både ånden og den rensede kugle, smelter jeg dem sammen for dig, men ikke før.]] },

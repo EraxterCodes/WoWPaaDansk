@@ -48,7 +48,7 @@ ns.AddItems({
     ["Rune of Duty"] = "Pligtens Rune", ["Battle Healer's Cloak"] = "Felthealerens Kappe",
     ["Advisor's Gnarled Staff"] = "Rådgiverens Knudrede Stav", ["Berserker Bracers"] = "Bersærkerarmskinner",
     ["Forest Stalker's Bracers"] = "Skovforfølgerens Armskinner",
-    ["Windtalker's Wristguards"] = "Vindtalerens Håndledsværn", ["Dryad's Wrist Bindings"] = "Dryadens Armbind",
+    ["Windtalker's Wristguards"] = "Vindtalerens Håndledsværn", ["Dryad's Wrist Bindings"] = "Trænymfens Armbind",
     ["Talisman of Arathor"] = "Arathors Talisman", ["Cloak of the Honor Guard"] = "Æresgardens Kappe",
     ["Ironbark Staff"] = "Jernbarksstav", ["Sageclaw"] = "Vismandsklo", ["Mindfang"] = "Sindshugtand",
     ["Battle Tabard of the Defilers"] = "Besudlernes Kampvåbenkjortel",

@@ -62,7 +62,7 @@ text = "Mens du hjalp mig, fik jeg denne rune, som jeg skulle give videre til di
 progress = [[Ak! Du nåede frem, {navn}! Vidunderligt!
 
 Jeg var lige ved at miste troen på, at du kom ... er du med, miste troen? Det er en vittighed ... åh, glem det. Du kom jo ikke for mine dårlige vittigheders skyld.]],
-done = [[Det er mig, der kan træne dig, når du begynder at finde rundt i Coldridge Valley. Når du føler dig klar, så kom tilbage til mig, og måske kan jeg lære dig en ny formular eller to, så du kan holde de forbistrede trogger ude af dalen.
+done = [[Det er mig, der kan træne dig, når du begynder at finde rundt i Coldridge Valley. Når du føler dig klar, så kom tilbage til mig, og måske kan jeg lære dig en ny besværgelse eller to, så du kan holde de forbistrede trogger ude af dalen.
 
 Du har Lyset på din side og hele Ironforge med, {navn} ... så der er slet intet pres på dig for at blive til noget særligt.]] },
 
@@ -92,7 +92,7 @@ text = "Mens du hjalp mig, fik jeg dette notat, som jeg skulle give videre til d
 progress = "Ja, hvad er der, gnom? Tal højere, hvis du ikke har noget imod det. Jeg hører ikke så godt efter et par øl.",
 done = [[Åh, ja! De mystiske kunster ... selvfølgelig.
 
-Her er, hvad du skal vide, {navn}: Lav ikke for meget ballade. Spar lidt mønt op, så du kan købe en øl til mig ... eller de formularer, du vil have. Og hold dig så for pokker væk fra Gnomeregan. Bortset fra det: Hav en god dag! Jeg er her, hvis du mangler mig eller vil træne ... eller sådan noget.]] },
+Her er, hvad du skal vide, {navn}: Lav ikke for meget ballade. Spar lidt mønt op, så du kan købe en øl til mig ... eller de besværgelser, du vil have. Og hold dig så for pokker væk fra Gnomeregan. Bortset fra det: Hav en god dag! Jeg er her, hvis du mangler mig eller vil træne ... eller sådan noget.]] },
 
 [3115] = { en = "Tainted Memorandum", title = "Fordærvet notat",
 objective = "Læs det fordærvede notat, og tal med Alamar Grimm inde i Anvilmar oven for Coldridge Valley.",
@@ -104,7 +104,7 @@ progress = [[Vidunderligt! Du fik tydeligvis mit notat.
 Tag dig ikke af tåberne omkring dig, {navn}. Det Hellige Lys?! Sværd og skjold?! Det er ikke veje for folk, der er så åbne i sindet som os. Se, hvad "almindelig" magi gjorde ved vores hjem. Sammen med de forbandede fuskere var den ved at udrydde hele vores race. Og nu må vi stole på dværgene, som hellere vil bruge tid på at slutte forbund med menneskene end på at hjælpe os med at genopbygge vores hjem. Vi er andenrangsborgere. Har du set, hvordan de kigger på os?]],
 done = [[Men intet af det betyder noget. Det, der betyder noget, er, at du har set dit eget Hellige Lys! Du ved, hvor magten virkelig kommer fra. Du har forstået, at det er langt mere ... klogt at have sine egne allierede. Særlige allierede. Allierede, der adlyder til sidste åndedrag, uanset opgaven.
 
-Og det er dér, jeg kommer ind i billedet, {navn}. Jeg kan lære dig de første af de særlige kræfter. Opsøg mig tit, og jeg vil gøre, hvad jeg kan, for at lære dig flere formularer.]] },
+Og det er dér, jeg kommer ind i billedet, {navn}. Jeg kan lære dig de første af de særlige kræfter. Opsøg mig tit, og jeg vil gøre, hvad jeg kan, for at lære dig flere besværgelser.]] },
 
 [7673] = { en = "Frost Ram Exchange", title = "Bytte af frostvædder",
 progress = "Bringer du mig din gamle vædder, bytter jeg den til en fra den nye flok! Den nye vædder er lige så hurtig som den gamle, men ser anderledes ud. Du kan se på de rappe væddere her, så ved du, hvad du kan vælge imellem." },

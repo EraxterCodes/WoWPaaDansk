@@ -114,7 +114,7 @@ ns.AddItems({
     ["Frostwolf Insignia Rank 4"] = "Frostwolf-hæderstegn Rang 4",
     ["Frostwolf Insignia Rank 5"] = "Frostwolf-hæderstegn Rang 5",
     ["Frostwolf Insignia Rank 6"] = "Frostwolf-hæderstegn Rang 6", ["Furen's Favor"] = "Furens Gunst",
-    ["Gallant Flamberge"] = "Galant Flammesværd", ["Gauntlets of Ogre Strength"] = "Ogrestyrkens Handsker",
+    ["Gallant Flamberge"] = "Galant Flammesværd", ["Gauntlets of Ogre Strength"] = "Ogrestyrkens Stridshandsker",
     ["Gazlowe's Charm"] = "Gazlowes Amulet", ["Ghostwalker Rags"] = "Spøgelsesvandrerens Klude",
     ["Ghoul Fingers"] = "Ghulfingre", ["Ghoulfang"] = "Ghulhugtand",
     ["Giant Tarantula Fang"] = "Kæmpefugleedderkoppens Hugtand", ["Girdle of Golem Strength"] = "Golemstyrkens Bælte",

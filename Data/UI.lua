@@ -21,8 +21,8 @@ ns.AddUI({
     ["Confirm"] = "Bekræft", ["Purchase"] = "Køb", ["Buy"] = "Køb",
 
     -- Micro menu and windows
-    ["Character"] = "Karakter", ["Character Info"] = "Karakterinfo", ["Spellbook"] = "Evnebog",
-    ["Spellbook & Professions"] = "Evnebog og erhverv", ["Talents"] = "Talenter",
+    ["Character"] = "Karakter", ["Character Info"] = "Karakterinfo", ["Spellbook"] = "Trolddomsbog",
+    ["Spellbook & Professions"] = "Trolddomsbog og erhverv", ["Talents"] = "Talenter",
     ["Specialization & Talents"] = "Specialisering og talenter", ["Pet Talents"] = "Kæledyrstalenter",
     ["Achievements"] = "Bedrifter", ["Quest Log"] = "Questlog", ["World Map"] = "Verdenskort",
     ["Social"] = "Socialt", ["Group Finder"] = "Gruppesøger", ["Professions"] = "Erhverv",
@@ -72,7 +72,7 @@ ns.AddUI({
     ["Two-Hand"] = "Tohånds", ["Ranged"] = "Afstand", ["Thrown"] = "Kastevåben", ["Ammo"] = "Ammunition",
     ["Relic"] = "Relikvie", ["Held In Off-hand"] = "Holdes i anden hånd", ["Projectile"] = "Projektil",
     ["Cloth"] = "Stof", ["Leather"] = "Læder", ["Mail"] = "Ringbrynje", ["Plate"] = "Plade", ["Shield"] = "Skjold",
-    ["Axe"] = "Økse", ["Mace"] = "Kølle", ["Sword"] = "Sværd", ["Dagger"] = "Dolk", ["Polearm"] = "Stangvåben",
+    ["Axe"] = "Økse", ["Mace"] = "Stridskølle", ["Sword"] = "Sværd", ["Dagger"] = "Dolk", ["Polearm"] = "Stangvåben",
     ["Staff"] = "Stav", ["Bow"] = "Bue", ["Crossbow"] = "Armbrøst", ["Gun"] = "Gevær", ["Wand"] = "Tryllestav",
     ["Fist Weapon"] = "Knovåben", ["Fishing Pole"] = "Fiskestang", ["Arrow"] = "Pil", ["Bullet"] = "Kugle",
     ["Bag"] = "Taske", ["Quiver"] = "Kogger", ["Ammo Pouch"] = "Ammunitionspung",
@@ -149,5 +149,5 @@ ns.AddUI({
 -- Weapon headings in the talents Hack and Slash and Weaponmaster
 ns.AddUI({
     ["Axe/Sword"] = "Økse/Sværd", ["Dagger/Fist"] = "Dolk/Knovåben", ["Axe/Polearm"] = "Økse/Stangvåben",
-    ["Mace/Staff"] = "Kølle/Stav",
+    ["Mace/Staff"] = "Stridskølle/Stav",
 })
