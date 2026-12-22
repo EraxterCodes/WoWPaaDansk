@@ -107,7 +107,8 @@ fields={}
 for i,q in ns.quests.items():
     for k in ('en','title'):
         if not q[k]: bad+=1; print('quest',i,'lacks',k)
-    if not (q.text or q.done): bad+=1; print('quest',i,'has no story')
+    # Mount swaps have only the text shown while handing in.
+    if not (q.text or q.done or q.progress): bad+=1; print('quest',i,'has no text')
     for k in q: 
         for w in re.findall(r'\{(\w+)\}',q[k]):
             if w.lower() not in('navn','klasse','race'): bad+=1; print('quest',i,w)

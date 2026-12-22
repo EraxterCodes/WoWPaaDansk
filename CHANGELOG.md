@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.22.0
+
+- 141 more quests in Danish: Mulgore and Durotar, with the first steps of tauren, orcs and trolls.
+- Better names for the quest items Flatland Prowler Claw and Flatland Cougar Femur.
+
 ## 0.21.0
 
 - 178 more quests in Danish: everything that starts in the Barrens, from Mankrik's wife to the samophlange, with the way into Wailing Caverns, Razorfen Kraul and Razorfen Downs.
