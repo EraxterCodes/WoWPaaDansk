@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.45.0
+
+- 399 quests that several cities and zones share: donations, commendation signets, class quests and holidays
+
 ## 0.44.0
 
 - 48 quests that start in Darnassus
