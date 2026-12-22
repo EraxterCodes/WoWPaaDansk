@@ -81,6 +81,7 @@ Data\Quests\UnGoro.lua
 Data\Quests\Felwood.lua
 Data\Quests\WesternPlaguelands.lua
 Data\Quests\ThunderBluff.lua
+Data\Quests\Darnassus.lua
 Tooltips.lua
 Quests.lua
 Windows.lua
