@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.16.0
+
+- About 1,000 more items in Danish: keys, mounts, pets, lockboxes, junk, food, fish and other odds and ends, and the grimoires and tomes that teach abilities.
+
 ## 0.15.0
 
 - About 2,500 more pieces of gear in Danish, from gray to epic: quest rewards, vendor goods, drops from rare creatures and world drops. The names were found by comparing the addon with a full list of Classic items.

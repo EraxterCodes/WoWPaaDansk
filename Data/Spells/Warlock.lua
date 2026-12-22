@@ -59,3 +59,8 @@ ns.AddSpells({
     ["Tainted Blood"] = "Fordærvet Blod", ["Devour Magic"] = "Fortær Magi", ["Paranoia"] = "Paranoia",
     ["Spell Lock"] = "Magilås",
 })
+
+-- Classic pet abilities that grimoires still teach
+ns.AddSpells({
+    ["Blood Pact"] = "Blodpagt", ["Phase Shift"] = "Faseskift", ["Seduction"] = "Forførelse",
+})

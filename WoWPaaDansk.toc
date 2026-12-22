@@ -39,6 +39,7 @@ Data\Gear.lua
 Data\Raids.lua
 Data\Consumables.lua
 Data\Materials.lua
+Data\Misc.lua
 Data\Crafted.lua
 Data\Rewards.lua
 Data\World.lua

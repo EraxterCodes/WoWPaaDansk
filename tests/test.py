@@ -91,7 +91,7 @@ read=lambda f:open(A+'Data/'+f,encoding='utf8').read()
 SP=''.join(open(f,encoding='utf8').read() for f in sorted(glob.glob(A+'Data/Spells/*.lua')))
 DE=''.join(open(f,encoding='utf8').read() for f in sorted(glob.glob(A+'Data/Descriptions/*.lua')))
 for f in ('Spells','Items','UI','Text'):
-    ks=re.findall(r'\["((?:[^"\\]|\\.)*)"\] = "((?:[^"\\]|\\.)*)"',SP if f=='Spells' else ''.join(map(read,('Items.lua','Sets.lua','Gear.lua','Raids.lua','Consumables.lua','Materials.lua','Crafted.lua','Rewards.lua','World.lua')))+read('Greens.lua').split('ns.AddItems(')[-1] if f=='Items' else read(f+'.lua')+(DE if f=='Text' else ''))
+    ks=re.findall(r'\["((?:[^"\\]|\\.)*)"\] = "((?:[^"\\]|\\.)*)"',SP if f=='Spells' else ''.join(map(read,('Items.lua','Sets.lua','Gear.lua','Raids.lua','Consumables.lua','Materials.lua','Crafted.lua','Rewards.lua','World.lua','Misc.lua')))+read('Greens.lua').split('ns.AddItems(')[-1] if f=='Items' else read(f+'.lua')+(DE if f=='Text' else ''))
     d={}
     for k,v in ks:
         if k in d and d[k]!=v: print('DUP',f,k,d[k],v); bad+=1
