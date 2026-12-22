@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.33.0
+
+- The last racials: Eureka!, Elune's Light, Read Leyline, Skysight, Will to Survive, Shatter Curse and more, and the list of languages
+- 13 quests from the latest list of missing texts, 5 of them new in Forever, such as Shrewd Negotiations and Stop the Screeching
+- 6 items from the same list
+- Dragonflight is now *drageflok* everywhere
+
 ## 0.32.0
 
 - 71 quests in Arathi Highlands and 67 in Dustwallow Marsh: the seals of Trol'kalar, Myzrael, the pirates of Faldir's Cove, Arathi Basin, the Shady Rest Inn, the ogres of Brackenwall and Tabetha's wands

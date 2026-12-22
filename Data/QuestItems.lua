@@ -639,7 +639,7 @@ ns.AddItems({
     ["Nori's Mug"] = "Noris Krus", ["Notched Rib"] = "Hakket Ribben", ["Note from Neeru"] = "Seddel fra Neeru",
     ["Nugget Slug"] = "Metalprop", ["OOX-09/HL Distress Beacon"] = "OOX-09/HL-nødsender",
     ["OOX-17/TN Distress Beacon"] = "OOX-17/TN-nødsender", ["OOX-22/FE Distress Beacon"] = "OOX-22/FE-nødsender",
-    ["Oathstone of Ysera's Dragonflight"] = "Yseras Drageflugts Edssten",
+    ["Oathstone of Ysera's Dragonflight"] = "Yseras Dragefloks Edssten",
     ["Obsidian Power Source"] = "Obsidiankraftkilde", ["Of Love and Family"] = "Om Kærlighed og Familie",
     ["Oglethorpe's Pledge of Secrecy"] = "Oglethorpes Tavshedsløfte",
     ["Oglethorpe's Signed Pledge"] = "Oglethorpes Underskrevne Løfte", ["Ogre's Monocle"] = "Ogrens Monokel",

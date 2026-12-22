@@ -22,7 +22,7 @@ ns.AddSpells({
     ["Redemption"] = "Frelse", ["Purify"] = "Rens", ["Cleanse"] = "Lutr", ["Judgement"] = "Dom",
     ["Holy Strike"] = "Helligt Hug", ["Hammer of Justice"] = "Retfærdighedens Hammer",
     ["Hammer of Wrath"] = "Vredens Hammer", ["Consecration"] = "Indvi Jorden",
-    ["Exorcism"] = "Djævleuddrivelse", ["Turn Undead"] = "Bortman Udøde", ["Holy Wrath"] = "Hellig Vrede",
+    ["Exorcism"] = "Djævleuddrivelse", ["Sense Undead"] = "Fornem Udøde", ["Turn Undead"] = "Bortman Udøde", ["Holy Wrath"] = "Hellig Vrede",
     ["Light's Vigil"] = "Lysets Nattevagt", ["Divine Protection"] = "Guddommelig Beskyttelse",
     ["Divine Shield"] = "Guddommeligt Skjold", ["Divine Intervention"] = "Guddommelig Indgriben",
     ["Righteous Fury"] = "Retfærdig Harme", ["Holy Shield"] = "Helligt Skjold",

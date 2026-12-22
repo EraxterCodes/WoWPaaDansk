@@ -122,7 +122,9 @@ ns.AddUI({
     ["Movement Speed"] = "Bevægelseshastighed", ["Crit"] = "Krit", ["Player"] = "Spiller", ["Corpse"] = "Lig",
     ["Elite"] = "Elite", ["Boss"] = "Boss", ["Rare"] = "Sjælden", ["Beast"] = "Bæst", ["Humanoid"] = "Humanoid",
     ["Demon"] = "Dæmon", ["Giant"] = "Kæmpe", ["Dragonkin"] = "Dragevæsen", ["Mechanical"] = "Mekanisk",
-    ["Critter"] = "Smådyr", ["Totem"] = "Totem", ["Orcish"] = "Orkisk", ["Common"] = "Fællessprog",
+    ["Critter"] = "Smådyr", ["Totem"] = "Totem", ["Orcish"] = "Orkisk", ["Gutterspeak"] = "Rendestenssprog",
+    ["Darnassian"] = "Darnassisk", ["Dwarvish"] = "Dværgisk", ["Gnomish"] = "Gnomisk", ["Taurahe"] = "Taurahe",
+    ["Zandali"] = "Zandalisk", ["Common"] = "Fællessprog",
     ["Known abilities:"] = "Kendte evner:",
 })
 
