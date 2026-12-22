@@ -62,6 +62,8 @@ Data\Quests\LochModan.lua
 Data\Quests\Redridge.lua
 Data\Quests\Stonetalon.lua
 Data\Quests\Ashenvale.lua
+Data\Quests\Duskwood.lua
+Data\Quests\Wetlands.lua
 Tooltips.lua
 Quests.lua
 Windows.lua
