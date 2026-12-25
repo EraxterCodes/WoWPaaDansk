@@ -11,7 +11,7 @@ ns.AddSpells({
     ["Slice and Dice"] = "Skær i Skiver", ["Sprint"] = "Sprint", ["Kick"] = "Spark",
     ["Expose Armor"] = "Blotlæg Rustning", ["Garrote"] = "Kvælertråd", ["Feint"] = "Finte",
     ["Poisons"] = "Giftblanding", ["Crippling Poison"] = "Lammende Gift",
-    ["Mind-numbing Poison"] = "Sløvende Gift", ["Instant Poison"] = "Lyngift",
+    ["Mind-numbing Poison"] = "Sløvende Gift", ["Instant Poison"] = "Øjeblikkelig Gift",
     ["Deadly Poison"] = "Dødelig Gift", ["Wound Poison"] = "Sårgift", ["Rupture"] = "Blodsprøjt",
     ["Distract"] = "Afled", ["Shank"] = "Knivstik", ["Cheap Shot"] = "Under Bæltestedet",
     ["Disarm Trap"] = "Desarmér Fælde", ["Detect Traps"] = "Find Fælder", ["Pick Lock"] = "Dirk Lås Op",
