@@ -80,7 +80,7 @@ ns.AddItems({
     ["Mageweave Bandage"] = "Forbinding af Magivævet Stof",
     ["Heavy Mageweave Bandage"] = "Tung Forbinding af Magivævet Stof", ["Anti-Venom"] = "Modgift",
     ["Strong Anti-Venom"] = "Stærk Modgift", ["Powerful Anti-Venom"] = "Kraftig Modgift",
-    ["Crippling Poison"] = "Lammende Gift", ["Deadly Poison"] = "Dødelig Gift", ["Instant Poison"] = "Lyngift",
+    ["Crippling Poison"] = "Lammende Gift", ["Deadly Poison"] = "Dødelig Gift", ["Instant Poison"] = "Øjeblikkelig Gift",
     ["Mind-numbing Poison"] = "Sløvende Gift", ["Wound Poison"] = "Sårgift", ["Flash Powder"] = "Blitzpulver",
     ["Blinding Powder"] = "Blændpulver",
 })

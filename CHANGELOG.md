@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.5
+
+- Instant Poison is now called "Øjeblikkelig Gift", both the ability and the item, in all ranks
+
 ## 1.2.4
 
 - Rupture is now called "Blodsprøjt" and Vanish is "Forsvind", also in the texts that mention them
