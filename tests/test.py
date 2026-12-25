@@ -176,6 +176,7 @@ for en,da in {"Use: Reach into the bag and hope for the best. (10 Min Cooldown)"
  "Use: Teaches Firebolt (Rank 2).":"Brug: Lærer dig Ildlyn (rang 2).","Teaches Voidwalker Torment (Rank 3).":"Lærer din tomrumsvandrer Pinsel (rang 3).",
  "Use: Restores 58 health over 18 sec.  Must remain seated while eating. (1 |4Sec:Sec; Cooldown)":"Brug: Giver 58 liv over 18 sek. Du skal blive siddende, mens du spiser. (1 sek nedkøling)"}.items(): eq('use '+en,T(en),da)
 eq('improved',T("Improved Arcane Shot",'spell'),"Forbedret Mystisk Skud")
+for en,da in {"Backstab":"Rygstik","Shoot Bow":"Skyd med Bue","Shoot Gun":"Skyd med Gevær","Shoot Crossbow":"Skyd med Armbrøst"}.items(): eq(en,T(en,'spell'),da)
 eq('secret',ns.Translate(g.SECRET,'line'),None)
 # every trainer ability, talent and racial has a Danish name, and all {words} exist
 RACIALS="Stoneform|Find Treasure|Artisan's Precision|Big Game Hunter|Escape Artist|Eureka!|Expansive Mind|Engineering Specialization|Will to Survive|Perception|Ruthless|The Human Spirit|Elune's Light|Shadowmeld|Quickness|Wisp Spirit|Walk on Air|Read Ley Line|Wind Blessed|Elemental Insight|Blood Fury|Shatter Curse|Command|Hardiness|War Stomp|Cultivation|Plainsrunning|Endurance|Berserking|Rapid Regeneration|Beast Slaying|Regeneration|Will of the Forsaken|Cannibalize|Underwater Breathing|Touch of the Grave|Skysight".split('|')

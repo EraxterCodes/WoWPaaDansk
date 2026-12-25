@@ -5,7 +5,7 @@ local _, ns = ...
 
 -- Abilities
 ns.AddSpells({
-    ["Stealth"] = "Listefod", ["Vanish"] = "Op i Røg", ["Backstab"] = "Dolkestød", ["Ambush"] = "Baghold",
+    ["Stealth"] = "Listefod", ["Vanish"] = "Op i Røg", ["Backstab"] = "Rygstik", ["Ambush"] = "Baghold",
     ["Pick Pocket"] = "Lommetyveri", ["Gouge"] = "Stik i Øjet", ["Sinister Strike"] = "Lumsk Hug",
     ["Evasion"] = "Undvigelse", ["Eviscerate"] = "Spræt Op", ["Sap"] = "Godnatslag",
     ["Slice and Dice"] = "Skær i Skiver", ["Sprint"] = "Sprint", ["Kick"] = "Spark",

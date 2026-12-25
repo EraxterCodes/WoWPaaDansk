@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.3
+
+- Backstab is now called "Rygstik", also in the texts that mention it
+- Shoot Bow, Shoot Gun and Shoot Crossbow are now "Skyd med Bue", "Skyd med Gevær" and "Skyd med Armbrøst"
+
 ## 1.2.2
 
 - The reputation tab: Friendly, Honored, Exalted and the other standings are now "Venlig", "Hædret", "Ophøjet" and so on, also in quest texts and in "Requires Argent Dawn - Honored" on items
