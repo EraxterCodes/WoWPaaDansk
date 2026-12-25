@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.4
+
+- Rupture is now called "Blodsprøjt" and Vanish is "Forsvind", also in the texts that mention them
+
 ## 1.2.3
 
 - Backstab is now called "Rygstik", also in the texts that mention it
