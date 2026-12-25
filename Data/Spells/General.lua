@@ -6,6 +6,7 @@ local _, ns = ...
 -- Weapons, armor and professions
 ns.AddSpells({
     ["Attack"] = "Angrib", ["Auto Attack"] = "Automatisk Angreb", ["Shoot"] = "Skyd", ["Throw"] = "Kast",
+    ["Shoot Bow"] = "Skyd med Bue", ["Shoot Gun"] = "Skyd med Gevær", ["Shoot Crossbow"] = "Skyd med Armbrøst",
     ["Dodge"] = "Undvig", ["Parry"] = "Parér", ["Block"] = "Blokér", ["Dual Wield"] = "To Våben",
     ["Axes"] = "Økser", ["Two-Handed Axes"] = "Tohåndsøkser", ["Swords"] = "Sværd",
     ["Two-Handed Swords"] = "Tohåndssværd", ["Maces"] = "Stridskøller", ["Two-Handed Maces"] = "Tohåndsstridskøller",
