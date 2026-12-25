@@ -111,7 +111,7 @@ ns.AddDescriptions({
     ["Allows the rogue to sneak around, but reduces your speed by #%."] = "Lader {rogue}en liste rundt, men {1}% langsommere.",
     ["Lasts until cancelled."] = "Varer, indtil du stopper.",
     ["When your Rupture ability deals periodic damage, the Energy cost of your next Hemorrhage or Backstab ability within @ is reduced by #, stacking up to # times."] = "Når {Rupture} giver skade over tid, koster dit næste {Hemorrhage} eller {Backstab} inden for {1} {2} mindre energi, op til {3} gange.",
-    ["Allows the rogue to vanish from sight, entering an improved stealth mode for @."] = "Lader {rogue}en gå op i røg og snige sig endnu bedre i {1}.",
+    ["Allows the rogue to vanish from sight, entering an improved stealth mode for @."] = "Lader {rogue}en forsvinde og snige sig endnu bedre i {1}.",
     ["Also breaks movement impairing effects."] = "Bryder også bevægelseshæmmende virkninger.",
     ["More effective than Vanish (Rank #)."] = "Mere effektiv end {Vanish} (rang {1}).",
     ["Increases the damage of your Poisons by #% and your chance to apply Poisons by #%."] = "Dine gifte giver {1}% mere skade og har {2}% større chance for at virke.",

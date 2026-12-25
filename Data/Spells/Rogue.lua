@@ -5,14 +5,14 @@ local _, ns = ...
 
 -- Abilities
 ns.AddSpells({
-    ["Stealth"] = "Listefod", ["Vanish"] = "Op i Røg", ["Backstab"] = "Rygstik", ["Ambush"] = "Baghold",
+    ["Stealth"] = "Listefod", ["Vanish"] = "Forsvind", ["Backstab"] = "Rygstik", ["Ambush"] = "Baghold",
     ["Pick Pocket"] = "Lommetyveri", ["Gouge"] = "Stik i Øjet", ["Sinister Strike"] = "Lumsk Hug",
     ["Evasion"] = "Undvigelse", ["Eviscerate"] = "Spræt Op", ["Sap"] = "Godnatslag",
     ["Slice and Dice"] = "Skær i Skiver", ["Sprint"] = "Sprint", ["Kick"] = "Spark",
     ["Expose Armor"] = "Blotlæg Rustning", ["Garrote"] = "Kvælertråd", ["Feint"] = "Finte",
     ["Poisons"] = "Giftblanding", ["Crippling Poison"] = "Lammende Gift",
     ["Mind-numbing Poison"] = "Sløvende Gift", ["Instant Poison"] = "Lyngift",
-    ["Deadly Poison"] = "Dødelig Gift", ["Wound Poison"] = "Sårgift", ["Rupture"] = "Åreflænger",
+    ["Deadly Poison"] = "Dødelig Gift", ["Wound Poison"] = "Sårgift", ["Rupture"] = "Blodsprøjt",
     ["Distract"] = "Afled", ["Shank"] = "Knivstik", ["Cheap Shot"] = "Under Bæltestedet",
     ["Disarm Trap"] = "Desarmér Fælde", ["Detect Traps"] = "Find Fælder", ["Pick Lock"] = "Dirk Lås Op",
     ["Safe Fall"] = "Blød Landing", ["Kidney Shot"] = "Nyrestød", ["Blind"] = "Blænd",
